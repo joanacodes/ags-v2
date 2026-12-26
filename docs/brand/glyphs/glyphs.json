@@ -1,0 +1,289 @@
+[
+  {
+    "id": "planet-sun",
+    "name": "Sun",
+    "category": "planet",
+    "grammarRole": "Verb",
+    "unicode": "U+2609"
+  },
+  {
+    "id": "planet-moon",
+    "name": "Moon",
+    "category": "planet",
+    "grammarRole": "Verb",
+    "unicode": "U+263D"
+  },
+  {
+    "id": "planet-mercury",
+    "name": "Mercury",
+    "category": "planet",
+    "grammarRole": "Verb",
+    "unicode": "U+263F"
+  },
+  {
+    "id": "planet-venus",
+    "name": "Venus",
+    "category": "planet",
+    "grammarRole": "Verb",
+    "unicode": "U+2640"
+  },
+  {
+    "id": "planet-mars",
+    "name": "Mars",
+    "category": "planet",
+    "grammarRole": "Verb",
+    "unicode": "U+2642"
+  },
+  {
+    "id": "planet-jupiter",
+    "name": "Jupiter",
+    "category": "planet",
+    "grammarRole": "Verb",
+    "unicode": "U+2643"
+  },
+  {
+    "id": "planet-saturn",
+    "name": "Saturn",
+    "category": "planet",
+    "grammarRole": "Verb",
+    "unicode": "U+2644"
+  },
+  {
+    "id": "planet-uranus",
+    "name": "Uranus",
+    "category": "planet",
+    "grammarRole": "Verb",
+    "unicode": "U+2645"
+  },
+  {
+    "id": "planet-neptune",
+    "name": "Neptune",
+    "category": "planet",
+    "grammarRole": "Verb",
+    "unicode": "U+2646"
+  },
+  {
+    "id": "planet-pluto",
+    "name": "Pluto",
+    "category": "planet",
+    "grammarRole": "Verb",
+    "unicode": "U+2BD3"
+  },
+  {
+    "id": "sign-aries",
+    "name": "Aries",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+2648"
+  },
+  {
+    "id": "sign-taurus",
+    "name": "Taurus",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+2649"
+  },
+  {
+    "id": "sign-gemini",
+    "name": "Gemini",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+264A"
+  },
+  {
+    "id": "sign-cancer",
+    "name": "Cancer",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+264B"
+  },
+  {
+    "id": "sign-leo",
+    "name": "Leo",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+264C"
+  },
+  {
+    "id": "sign-virgo",
+    "name": "Virgo",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+264D"
+  },
+  {
+    "id": "sign-libra",
+    "name": "Libra",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+264E"
+  },
+  {
+    "id": "sign-scorpio",
+    "name": "Scorpio",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+264F"
+  },
+  {
+    "id": "sign-sagittarius",
+    "name": "Sagittarius",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+2650"
+  },
+  {
+    "id": "sign-capricorn",
+    "name": "Capricorn",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+2651"
+  },
+  {
+    "id": "sign-aquarius",
+    "name": "Aquarius",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+2652"
+  },
+  {
+    "id": "sign-pisces",
+    "name": "Pisces",
+    "category": "sign",
+    "grammarRole": "Modifier",
+    "unicode": "U+2653"
+  },
+  {
+    "id": "aspect-conjunction",
+    "name": "Conjunction",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": "U+260C"
+  },
+  {
+    "id": "aspect-opposition",
+    "name": "Opposition",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": "U+260D"
+  },
+  {
+    "id": "aspect-trine",
+    "name": "Trine",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": "U+25B3"
+  },
+  {
+    "id": "aspect-square",
+    "name": "Square",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": "U+25A1"
+  },
+  {
+    "id": "aspect-sextile",
+    "name": "Sextile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": "U+26B9"
+  },
+  {
+    "id": "aspect-quincunx",
+    "name": "Quincunx",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": "U+26BB"
+  },
+  {
+    "id": "aspect-semisextile",
+    "name": "Semisextile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": "U+26BA"
+  },
+  {
+    "id": "aspect-semisquare",
+    "name": "Semisquare",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": "U+2220"
+  },
+  {
+    "id": "aspect-sesquiquadrate",
+    "name": "Sesquiquadrate",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": "U+26BC"
+  },
+  {
+    "id": "aspect-quintile",
+    "name": "Quintile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null
+  },
+  {
+    "id": "aspect-biquintile",
+    "name": "Biquintile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null
+  },
+  {
+    "id": "angle-asc",
+    "name": "Ascendant",
+    "category": "angle",
+    "grammarRole": "Frame",
+    "unicode": null
+  },
+  {
+    "id": "angle-dsc",
+    "name": "Descendant",
+    "category": "angle",
+    "grammarRole": "Frame",
+    "unicode": null
+  },
+  {
+    "id": "angle-mc",
+    "name": "Midheaven",
+    "category": "angle",
+    "grammarRole": "Frame",
+    "unicode": null
+  },
+  {
+    "id": "angle-ic",
+    "name": "Imum Coeli",
+    "category": "angle",
+    "grammarRole": "Frame",
+    "unicode": null
+  },
+  {
+    "id": "point-north-node",
+    "name": "North Node",
+    "category": "point",
+    "grammarRole": "Direction",
+    "unicode": "U+260A"
+  },
+  {
+    "id": "point-south-node",
+    "name": "South Node",
+    "category": "point",
+    "grammarRole": "Direction",
+    "unicode": "U+260B"
+  },
+  {
+    "id": "point-chiron",
+    "name": "Chiron",
+    "category": "point",
+    "grammarRole": "Point",
+    "unicode": "U+26B7"
+  },
+  {
+    "id": "point-lilith",
+    "name": "Black Moon Lilith",
+    "category": "point",
+    "grammarRole": "Point",
+    "unicode": "U+26B8"
+  }
+]
