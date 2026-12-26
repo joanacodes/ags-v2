@@ -348,14 +348,18 @@ footer{padding-block:34px 60px;color:var(--muted);font-size:14.5px}
 
 /* your notes */
 .notehint{margin-top:18px!important;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--rule);font-size:15.5px;max-width:40em}
-.mynote{margin-top:30px;border:2px dashed light-dark(rgba(52,4,4,.32),rgba(255,243,231,.32));border-radius:16px;padding:14px 16px 10px;background:var(--card);color:var(--fg)}
-.mynote.has{border-style:solid;border-color:light-dark(#340404,#C4BBFE)}
-.sum-grid>.mynote{grid-column:1/-1;margin-top:4px}
-.board .mynote{max-width:1080px;margin-left:auto;margin-right:auto}
-.mn-lab{display:flex;align-items:center;gap:10px;flex-wrap:wrap;cursor:text}
-.mn-k{font:500 12px/1 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;background:#D7DC38;color:#340404;padding:5px 9px;border-radius:99px}
-.mn-t{font-weight:800;font-size:17px;letter-spacing:-.01em}
-.mn-ta{display:block;width:100%;margin-top:10px;min-height:66px;resize:vertical;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--fg);font:400 16px/1.5 'Bricolage Grotesque',system-ui,sans-serif;overflow:hidden}
+.hn-btn{display:inline-flex;align-items:center;margin-left:.45em;vertical-align:middle;transform:translateY(-.08em);font:500 12px/1 'JetBrains Mono',monospace;letter-spacing:.02em;text-transform:none;white-space:nowrap;padding:5px 9px;border-radius:99px;border:1.5px solid light-dark(rgba(52,4,4,.4),rgba(255,243,231,.45));background:transparent;color:var(--muted);cursor:pointer}
+.hn-btn:hover{border-color:var(--fg);color:var(--fg)}
+.hn-btn.has{background:#D7DC38;border-color:#D7DC38;color:#340404}
+.hn-btn:focus-visible{outline:3px solid var(--dpurple);outline-offset:2px}
+.hn-demo{font:500 12px/1 'JetBrains Mono',monospace;padding:3px 8px;border-radius:99px;border:1.5px solid light-dark(rgba(52,4,4,.4),rgba(255,243,231,.45));white-space:nowrap}
+.hn-row{margin:12px 0 0!important;text-align:center}.hn-row .hn-btn{margin-left:0}
+.board .hn-btn{color:rgba(52,4,4,.75);border-color:rgba(52,4,4,.4)}
+.hnote{margin:10px 0 16px;border:2px dashed light-dark(rgba(52,4,4,.32),rgba(255,243,231,.32));border-radius:14px;padding:8px 10px 4px;background:var(--card);color:var(--fg);max-width:46em;font-size:16px;letter-spacing:0;line-height:1.5;text-align:left}
+.hnote.has{border-style:solid;border-color:light-dark(#340404,#C4BBFE)}
+.sum-grid .hnote{grid-column:1/-1}
+.board .hnote{max-width:720px;margin-left:auto;margin-right:auto}
+.mn-ta{display:block;width:100%;margin-top:2px;min-height:62px;resize:vertical;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--fg);font:400 16px/1.5 'Bricolage Grotesque',system-ui,sans-serif;overflow:hidden}
 .mn-ta::placeholder{color:var(--muted);opacity:1}
 .mn-ta:focus-visible{outline:3px solid var(--dpurple);outline-offset:1px}
 .mn-st{min-height:1.4em;margin-top:6px!important;font:500 12.5px/1.4 'JetBrains Mono',monospace;color:var(--muted)}
@@ -377,7 +381,7 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 .sh-btn[disabled]{opacity:.45;cursor:not-allowed}
 .sh-msg{min-height:1.4em;font-size:15px;font-weight:600}
 .sh-fine{font-size:13.5px;color:var(--muted)}
-@media print{.sendfab,.mynote,.notehint{display:none}}
+@media print{.sendfab,.hnote,.hn-btn,.notehint{display:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -462,7 +466,7 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 <div class="fact"><dt>Palette</dt><dd><div class="chips"><span class="sw"><b style="background:#F1EAE0"></b>Oat</span><span class="sw"><b style="background:#FFF3E7"></b>Cream</span><span class="sw"><b style="background:#340404"></b>Oxblood #340404</span><span class="sw"><b style="background:#D7DC38"></b>Chartreuse #D7DC38</span><span class="sw"><b style="background:#C4BBFE"></b>Purple #C4BBFE</span><span class="sw"><b style="background:#8F69AF"></b>Deep purple</span><span class="sw"><b style="background:#9FBBDA"></b>Sky</span><span class="sw"><b style="background:#F14141"></b>Red</span></div></dd></div>
 <div class="fact"><dt>Fonts</dt><dd><div class="fontline"><span class="f1">Bricolage Grotesque</span><span class="f4">Source Serif 4</span><span class="f3">JetBrains Mono</span></div></dd></div>
 </dl>
-<p class="notehint"><strong>Your notes:</strong> every section now ends with a box for your notes. It saves as you type. When you’ve been through everything, press <strong>Send to Claude</strong> at the bottom right.</p>
+<p class="notehint"><strong>Your notes:</strong> every heading has a <span class="hn-demo">+ Note</span> button. Tap it to write right there; it saves as you type. When you’ve been through everything, press <strong>Send to Claude</strong> at the bottom right.</p>
 </div>
 <figure class="sum-pic"><div class="art r45 cream"><span class="folio">No. 001 · A1</span><span class="tag tg-red">Red pen</span>
 <div class="mid"><p class="h">Venus <span class="x">= love.<svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M1 13 C 22 8, 48 15, 70 9 S 92 8, 99 7"/></svg></span></p><p class="note-red">A keyword, not a sentence.</p>
@@ -1185,7 +1189,7 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 <li><strong>Sign-off:</strong> "Read the whole sentence. The editor." It becomes your first name once you've decided on it.</li>
 </ul></div></div></section>
 
-<section id="copy"><div class="wrap"><span class="stag">Copy bank</span><h2>Copy bank</h2><p class="intro">Taglines, bios for every platform, hooks, calls to engage, hot takes, sample posts, the welcome email, YouTube titles, replies and rewrites, all in voice. Every meaning was checked against the AGS definitions library.</p><div class="prose"><h2>AGS copy bank</h2>
+<section id="copy"><div class="wrap"><span class="stag">Copy bank</span><h2>Copy bank</h2><p class="intro">Taglines, bios for every platform, hooks, calls to engage, hot takes, sample posts, the welcome email, YouTube titles, replies and rewrites, all in voice. Every meaning was checked against the AGS definitions library.</p><div class="prose">
 <p><strong>AGS | Astrology Grammar System</strong> · Copy bank, version 1 · December 2026</p>
 <p>Sections: 1 Taglines · 2 Bios · 3 Hooks · 4 Calls to engage · 5 Hot takes · 6 Sample posts · 7 Welcome email · 8 YouTube · 9 Replies · 10 Before and after · 11 Is this on-brand? · Assumptions</p>
 <h3>How to use this bank</h3>
@@ -1472,7 +1476,7 @@ Lisez la phrase entière.</code></p>
 <p>Mercury is the verb: it processes information and makes meaning. Scorpio is the modifier: it changes how, never what. The 3rd house is the context: everyday talk, nearby people, daily learning.</p>
 <p>No verdict on anyone. Every word traces back to the chart.</p>
 <p>Your turn: your own Mercury, as one sentence, in the comments. Verb, modifier, context.</p>
-<h2>astrology #birthchart #mercury</h2>
+<p>#astrology #birthchart #mercury</p>
 </blockquote>
 <p><strong>Alt text, slide by slide</strong></p>
 <ol>
@@ -1511,7 +1515,7 @@ Lisez la phrase entière.</code></p>
 </ol>
 <p>The rewrite, for a Sun in Gemini: the Sun organizes identity by comparing, connecting and exchanging. Where? That needs the house, so we don't guess.</p>
 <p>Your turn: red-pen another Gemini line you've heard. One sentence, with a planet in it.</p>
-<h2>astrology #gemini #birthchart</h2>
+<p>#astrology #gemini #birthchart</p>
 </blockquote>
 <p><strong>Alt text</strong></p>
 <blockquote>
@@ -1560,7 +1564,7 @@ Lisez la phrase entière.</code></p>
 <p>Venus is the verb: she evaluates and chooses what she values. Taurus is the modifier: it makes her steady and built to last. The 7th house is the context: one-to-one partnership.</p>
 <p>Read whole: values steadily, to make it last, in one-to-one partnership.</p>
 <p>Your Venus has a sentence too. Write it below: verb, modifier, context.</p>
-<h2>astrology #venus #birthchart</h2>
+<p>#astrology #venus #birthchart</p>
 </blockquote>
 <p><strong>Alt text</strong> (where a platform takes no alt text on video, use this as the description and switch captions on)</p>
 <blockquote>
@@ -1591,7 +1595,7 @@ Lisez la phrase entière.</code></p>
 <p>What missed: <code>[Y]</code> picked someone else's. <code>[Z]</code> said all three fitted, which means those sentences were too general. That's on us, not on them.</p>
 <p>What we change next: <code>[one change]</code>.</p>
 <p>Small sample, one round, self-report. A field note, not a proof. Try the blind test yourself: <code>[link]</code></p>
-<h2>astrology #moon #birthchart</h2>
+<p>#astrology #moon #birthchart</p>
 </blockquote>
 <p><strong>Alt text</strong></p>
 <blockquote>
@@ -1622,7 +1626,7 @@ Lisez la phrase entière.</code></p>
 <p>No birth time? Then there's no house, so no context. Write the sentence without it, and say so. No birth time, no full reading.</p>
 <p>Read your sentence to your friend. Ask what held and what didn't.</p>
 <p>Then post it below: your sentence, plus one thing that missed. No names, no birth data.</p>
-<h2>astrology #moon #birthchart</h2>
+<p>#astrology #moon #birthchart</p>
 </blockquote>
 <p><strong>Alt text</strong></p>
 <blockquote>
@@ -2463,16 +2467,16 @@ Before finishing: does every line parse? Could any astrology account have posted
 </script>
 <script>
 {
-  // Your notes: one box per section, saved as you type, sent to Claude in one go.
-  // Storage: the kit's database, in the viewer's private space (data/users/<id>/note-<section>),
-  // with a copy on this device. Sending: one comment sent to Claude, with a copy button as fallback.
-  const NAMES = {summary: 'The kit in 30 seconds', board: 'The brand board', notes: 'Reading notes', goal: 'Goal', enemy: 'Enemy',
+  // Notes under every heading: "+ Note" next to a heading opens a box right under it.
+  // Saved as you type in the viewer's private space (data/users/<id>/note-<key>), with a copy
+  // on this device. "Send to Claude" posts every note as one comment, with a copy fallback.
+  const SEC_NAMES = {summary: 'The kit in 30 seconds', board: 'The brand board', notes: 'Reading notes', goal: 'Goal', enemy: 'Enemy',
     voice: 'Voice', copy: 'Copy bank', marks: 'Logo', colours: 'Colours', type: 'Fonts', images: 'Images', library: 'Illustrations',
     icons: 'Icons', layout: 'Layout', templates: 'Templates', profiles: 'Profiles', prompt: 'Brand prompt', files: 'Files',
     appendix: 'Appendix', questions: 'Open questions'};
   const LS = 'ags-kit-notes-v1';
   const $ = id => document.getElementById(id);
-  const notes = {}, order = [];
+  const notes = {}, order = [], orphans = {};
   const store = {db: null, uid: null, ready: false, mode: 'pending'}; // pending | cloud | local | readonly
   const use = (window.claude && typeof window.claude.use === 'function')
     ? n => Promise.resolve().then(() => window.claude.use(n)).catch(() => null) : null;
@@ -2483,38 +2487,70 @@ Before finishing: does every line parse? Could any astrology account have posted
     if (!lsOK) return;
     try {
       const o = {};
-      for (const id of order) if (notes[id].t) o[id] = {text: notes[id].text, t: notes[id].t};
+      for (const k of order) if (notes[k].t) o[k] = {text: notes[k].text, t: notes[k].t, title: notes[k].title};
+      for (const [k, v] of Object.entries(orphans)) if (v.t) o[k] = v;
       localStorage.setItem(LS, JSON.stringify(o));
     } catch (e) { lsOK = false; }
   };
   const two = x => String(x).padStart(2, '0');
   const hhmm = t => { const d = new Date(t); return two(d.getHours()) + ':' + two(d.getMinutes()); };
   const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-GB', {day: 'numeric', month: 'short'}) + ', ' + hhmm(d); };
-  const grow = ta => { ta.style.height = 'auto'; ta.style.height = Math.max(66, ta.scrollHeight + 2) + 'px'; };
+  const grow = ta => { ta.style.height = 'auto'; ta.style.height = Math.max(62, ta.scrollHeight + 2) + 'px'; };
+  const slug = s => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 48) || 'part';
 
-  // one box at the end of every section
-  document.querySelectorAll('body > section[id]').forEach(sec => {
-    const id = sec.id, wrap = sec.querySelector(':scope > .wrap') || sec;
-    const h = sec.querySelector('h2, h1');
-    const name = NAMES[id] || (h ? h.textContent.trim() : id);
-    const box = document.createElement('div'); box.className = 'mynote'; box.dataset.sec = id;
-    const lab = document.createElement('label'); lab.className = 'mn-lab'; lab.htmlFor = 'mn-' + id;
-    const k = document.createElement('span'); k.className = 'mn-k'; k.textContent = 'Your notes';
-    const t = document.createElement('span'); t.className = 'mn-t'; t.textContent = name;
-    lab.append(k, t);
-    const ta = document.createElement('textarea'); ta.className = 'mn-ta'; ta.id = 'mn-' + id; ta.rows = 2;
-    ta.placeholder = 'What you love, what to change, questions… It saves as you type.';
+  // ---------- one note per heading ----------
+  const makeNote = (key, sec, secName, heading, label, pillHost, after) => {
+    const btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'hn-btn'; btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', 'hn-' + key); btn.setAttribute('aria-label', 'Note on ' + label);
+    btn.textContent = '+ Note';
+    pillHost.appendChild(btn);
+    const box = document.createElement('div'); box.className = 'hnote'; box.id = 'hn-' + key; box.hidden = true;
+    const ta = document.createElement('textarea'); ta.className = 'mn-ta'; ta.id = 'nt-' + key; ta.rows = 2;
+    ta.setAttribute('aria-label', 'Your note on ' + label);
+    ta.placeholder = 'Your note on “' + label + '”. It saves as you type.';
     const st = document.createElement('p'); st.className = 'mn-st'; st.setAttribute('aria-live', 'polite');
-    box.append(lab, ta, st); wrap.appendChild(box);
-    notes[id] = {name, ta, st, box, text: '', t: 0, syncedT: 0, inflight: false, again: false, timer: 0, retried: false, pending: null};
-    order.push(id);
+    box.append(ta, st); after.insertAdjacentElement('afterend', box);
+    const title = heading ? secName + ' › ' + heading : secName;
+    notes[key] = {key, sec, secName, heading, title, btn, box, ta, st, text: '', t: 0, syncedT: 0, inflight: false, again: false, timer: 0, retried: false, pending: null};
+    order.push(key);
+    btn.addEventListener('click', () => {
+      const open = box.hidden;
+      box.hidden = !open; btn.setAttribute('aria-expanded', String(open));
+      if (open) { grow(ta); ta.focus(); }
+    });
+  };
+  document.querySelectorAll('body > section[id]').forEach(sec => {
+    const id = sec.id, used = {};
+    const hs = [...sec.querySelectorAll('h1, h2, h3, h4')].filter(h => !h.closest('.art, .hnote, dialog'));
+    const top = hs[0];
+    const secName = SEC_NAMES[id] || (top ? top.textContent.trim() : id);
+    if (!hs.length) {
+      const anchor = sec.querySelector('.cap') || sec.querySelector('.wrap') || sec;
+      const row = document.createElement('p'); row.className = 'hn-row';
+      anchor.insertAdjacentElement('afterend', row);
+      makeNote(id, id, secName, '', secName, row, row);
+      return;
+    }
+    hs.forEach((h, i) => {
+      const text = h.textContent.trim();
+      if (i === 0) { makeNote(id, id, secName, '', secName, h, h); return; }
+      let k = id + '--' + slug(text);
+      if (used[k]) { used[k]++; k += '-' + used[k]; } else used[k] = 1;
+      makeNote(k, id, secName, text, text, h, h);
+    });
   });
 
-  const count = () => order.filter(id => notes[id].text.trim()).length;
-  const mark = id => notes[id].box.classList.toggle('has', !!notes[id].text.trim());
-  const updCount = () => { const c = count(); $('send-count').textContent = String(c); $('send-fab').setAttribute('aria-label', 'Send to Claude, ' + c + ' section' + (c === 1 ? '' : 's') + ' with notes'); };
-  const status = (id, kind) => {
-    const n = notes[id];
+  const has = n => !!n.text.trim();
+  const show = n => {
+    n.btn.classList.toggle('has', has(n)); n.btn.textContent = has(n) ? 'Note ✓' : '+ Note';
+    n.box.classList.toggle('has', has(n));
+    if (has(n) && n.box.hidden) { n.box.hidden = false; n.btn.setAttribute('aria-expanded', 'true'); grow(n.ta); }
+  };
+  const count = () => order.filter(k => has(notes[k])).length + Object.values(orphans).filter(o => (o.text || '').trim()).length;
+  const updCount = () => { const c = count(); $('send-count').textContent = String(c); $('send-fab').setAttribute('aria-label', 'Send to Claude, ' + c + ' note' + (c === 1 ? '' : 's')); };
+  const status = (k, kind) => {
+    const n = notes[k];
     const msg = {
       saving: 'Saving…',
       saved: 'Saved ' + hhmm(n.t),
@@ -2527,56 +2563,59 @@ Before finishing: does every line parse? Could any astrology account have posted
     if (msg !== undefined) n.st.textContent = msg;
   };
 
-  // restore this device's copy first; the account's copy wins when it is newer
+  // this device's copy first; the account's copy wins when it is newer
   const cached = lsRead();
-  for (const id of order) {
-    const c = cached[id];
-    if (c && typeof c.text === 'string') { const n = notes[id]; n.text = c.text; n.t = +c.t || 0; n.ta.value = c.text; grow(n.ta); mark(id); }
+  for (const [k, c] of Object.entries(cached)) {
+    if (!c || typeof c.text !== 'string') continue;
+    const n = notes[k];
+    if (n) { n.text = c.text; n.t = +c.t || 0; n.ta.value = c.text; show(n); }
+    else orphans[k] = {text: c.text, t: +c.t || 0, title: c.title || k};
   }
   updCount();
 
-  const save = async id => {
-    const n = notes[id]; clearTimeout(n.timer);
-    if (!store.ready) { status(id, store.mode === 'pending' ? 'waiting' : store.mode === 'readonly' ? 'readonly' : 'local'); return; }
-    if (n.t <= n.syncedT) { if (n.text) status(id, 'saved'); else status(id, 'typing'); return; }
+  const save = async k => {
+    const n = notes[k]; clearTimeout(n.timer);
+    if (!store.ready) { status(k, store.mode === 'pending' ? 'waiting' : store.mode === 'readonly' ? 'readonly' : 'local'); return; }
+    if (n.t <= n.syncedT) { status(k, has(n) ? 'saved' : 'typing'); return; }
     if (n.inflight) { n.again = true; return; }
-    n.inflight = true; status(id, 'saving');
+    n.inflight = true; status(k, 'saving');
     const t = n.t, text = n.text;
     try {
-      await store.db.doc('data/users/' + store.uid + '/note-' + id).set({sec: id, title: n.name, text, t, updatedAt: new Date(t).toISOString()});
+      await store.db.doc('data/users/' + store.uid + '/note-' + k).set({key: k, sec: n.sec, title: n.title, text, t, updatedAt: new Date(t).toISOString()});
       n.syncedT = Math.max(n.syncedT, t); n.retried = false;
-      if (n.t <= n.syncedT) status(id, text ? 'saved' : 'typing');
+      if (n.t <= n.syncedT) status(k, text.trim() ? 'saved' : 'typing');
     } catch (e) {
       const code = e && e.code;
-      if (code === 'invalid_argument') status(id, 'readonly');
-      else if (code === 'unavailable' && !n.retried) { n.retried = true; setTimeout(() => save(id), 2000 + Math.random() * 2000); }
-      else status(id, 'error');
+      if (code === 'invalid_argument') status(k, 'readonly');
+      else if (code === 'unavailable' && !n.retried) { n.retried = true; setTimeout(() => save(k), 2000 + Math.random() * 2000); }
+      else status(k, 'error');
     } finally {
       n.inflight = false;
-      if (n.again) { n.again = false; save(id); }
-      else if (n.pending) applyPending(id);
+      if (n.again) { n.again = false; save(k); }
+      else if (n.pending) applyPending(k);
     }
   };
-  const merge = (id, data) => {
-    const n = notes[id]; if (!n) return;
+  const merge = (k, data) => {
     const rt = Number(data.t) || 0, rtext = typeof data.text === 'string' ? data.text : '';
+    const n = notes[k];
+    if (!n) { if (!orphans[k] || rt > orphans[k].t) orphans[k] = {text: rtext, t: rt, title: String(data.title || k)}; return; }
     if (rt > n.t) {
       if (document.activeElement === n.ta || n.inflight) { n.pending = {t: rt, text: rtext}; return; }
-      n.text = rtext; n.t = rt; n.syncedT = Math.max(n.syncedT, rt); n.ta.value = rtext; grow(n.ta); mark(id); lsWrite();
-      status(id, rtext ? 'saved' : 'typing');
+      n.text = rtext; n.t = rt; n.syncedT = Math.max(n.syncedT, rt); n.ta.value = rtext; show(n); grow(n.ta); lsWrite();
+      status(k, rtext.trim() ? 'saved' : 'typing');
     } else n.syncedT = Math.max(n.syncedT, rt);
   };
-  const applyPending = id => { const n = notes[id], p = n.pending; n.pending = null; if (p && p.t > n.t) merge(id, p); updCount(); };
+  const applyPending = k => { const n = notes[k], p = n.pending; n.pending = null; if (p && p.t > n.t) merge(k, p); updCount(); };
 
-  for (const id of order) {
-    const n = notes[id];
+  for (const k of order) {
+    const n = notes[k];
     n.ta.addEventListener('input', () => {
-      n.text = n.ta.value; n.t = Date.now(); n.pending = null; lsWrite(); grow(n.ta); mark(id); updCount(); status(id, 'typing');
-      clearTimeout(n.timer); n.timer = setTimeout(() => save(id), 700);
+      n.text = n.ta.value; n.t = Date.now(); n.pending = null; lsWrite(); grow(n.ta); show(n); updCount(); status(k, 'typing');
+      clearTimeout(n.timer); n.timer = setTimeout(() => save(k), 700);
     });
-    n.ta.addEventListener('blur', () => { if (n.t > n.syncedT) save(id); else if (n.pending) applyPending(id); });
+    n.ta.addEventListener('blur', () => { if (n.t > n.syncedT) save(k); else if (n.pending) applyPending(k); });
   }
-  const flushAll = () => order.forEach(id => { if (notes[id].t > notes[id].syncedT) save(id); });
+  const flushAll = () => order.forEach(k => { if (notes[k].t > notes[k].syncedT) save(k); });
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flushAll(); });
   window.addEventListener('pagehide', flushAll);
 
@@ -2584,9 +2623,9 @@ Before finishing: does every line parse? Could any astrology account have posted
   if (use) Promise.all([use('db'), use('user')]).then(async ([db, user]) => {
     let uid = null;
     try { uid = user ? await user.id() : null; } catch (e) { uid = null; }
-    if (!db || !uid) { store.mode = 'local'; order.forEach(id => { if (notes[id].st.textContent) status(id, 'local'); }); return; }
+    if (!db || !uid) { store.mode = 'local'; order.forEach(k => { if (notes[k].st.textContent) status(k, 'local'); }); return; }
     store.db = db; store.uid = uid;
-    const slow = setTimeout(() => { if (!store.ready) order.forEach(id => { if (notes[id].st.textContent) status(id, 'waiting'); }); }, 10000);
+    const slow = setTimeout(() => { if (!store.ready) order.forEach(k => { if (notes[k].st.textContent) status(k, 'waiting'); }); }, 10000);
     try {
       db.collection('data/users/' + uid).onSnapshot(snap => {
         for (const d of snap.docs) {
@@ -2596,7 +2635,7 @@ Before finishing: does every line parse? Could any astrology account have posted
         }
         if (!snap.metadata.fromCache && !store.ready) {
           clearTimeout(slow); store.ready = true; store.mode = 'cloud';
-          order.forEach(id => { const n = notes[id]; if (n.t > n.syncedT) save(id); else if (n.text) status(id, 'saved'); });
+          order.forEach(k => { const n = notes[k]; if (n.t > n.syncedT) save(k); else if (has(n)) status(k, 'saved'); });
         }
         updCount();
       }, () => { clearTimeout(slow); store.ready = false; store.mode = 'local'; });
@@ -2609,24 +2648,38 @@ Before finishing: does every line parse? Could any astrology account have posted
   const anchorEl = document.querySelector('#summary h1') || document.body;
   let comments = null;
   if (use) use('comments').then(c => { comments = c; });
-  const parts = () => order.filter(id => notes[id].text.trim()).map(id => ({id, name: notes[id].name, text: notes[id].text.trim()}));
   const clean = s => s.replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '');
   const bytes = s => new TextEncoder().encode(s).length;
   const plural = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
-  const fullText = ps => ps.length ? clean('My notes on the AGS brand kit (' + plural(ps.length, 'section') + '):\n\n' + ps.map(p => '## ' + p.name + '\n' + p.text).join('\n\n')) : '';
+  // blocks in page order: a section line, then its notes
+  const blocks = () => {
+    const out = []; let cur = '';
+    for (const k of order) {
+      const n = notes[k]; if (!has(n)) continue;
+      const head = n.sec !== cur ? '## ' + n.secName + '\n' : '';
+      cur = n.sec;
+      out.push(head + (n.heading ? '### ' + n.heading + '\n' : '') + n.text.trim());
+    }
+    const extra = Object.values(orphans).filter(o => (o.text || '').trim());
+    if (extra.length) out.push('## Other notes\n' + extra.map(o => '### ' + o.title + '\n' + o.text.trim()).join('\n\n'));
+    return out;
+  };
+  const intro = c => 'My notes on the AGS brand kit (' + plural(c, 'note') + '):\n\n';
+  const fullText = () => { const b = blocks(); return b.length ? clean(intro(count()) + b.join('\n\n')) : ''; };
   const LIMIT = 3900; // a comment holds 4 KiB
-  const fit = ps => {
-    const full = fullText(ps);
+  const fit = () => {
+    const full = fullText();
     if (bytes(full) <= LIMIT) return full;
-    let out = clean('My notes on the AGS brand kit (' + plural(ps.length, 'section') + '). The full text is saved in the kit.\n\n');
-    for (let i = 0; i < ps.length; i++) {
-      const block = clean('## ' + ps[i].name + '\n' + ps[i].text + '\n\n');
-      const rest = '(' + plural(ps.length - i, 'more section') + ' saved in the kit: read them there.)';
+    const b = blocks();
+    let out = clean('My notes on the AGS brand kit (' + plural(count(), 'note') + '). The full text is saved in the kit.\n\n');
+    for (let i = 0; i < b.length; i++) {
+      const block = clean(b[i] + '\n\n');
+      const rest = '(More notes are saved in the kit: read them there.)';
       if (bytes(out + block) + bytes(rest) > LIMIT) {
         if (i === 0) {
-          let b = block;
-          while (b.length && bytes(out + b) + 60 > LIMIT) b = b.slice(0, Math.floor(b.length * 0.92));
-          return out + b.trimEnd() + '…\n\n(The rest is saved in the kit: read it there.)';
+          let x = block;
+          while (x.length && bytes(out + x) + 60 > LIMIT) x = x.slice(0, Math.floor(x.length * 0.92));
+          return out + x.trimEnd() + '…\n\n(The rest is saved in the kit: read it there.)';
         }
         return out + rest;
       }
@@ -2635,13 +2688,13 @@ Before finishing: does every line parse? Could any astrology account have posted
     return out.trimEnd();
   };
   const refresh = async () => {
-    const ps = parts();
-    pre.value = ps.length ? fullText(ps) : 'No notes yet. Write in any “Your notes” box: it saves as you type.';
-    sumEl.textContent = (ps.length ? plural(ps.length, 'section') + ' with notes' : 'Nothing to send yet') + (lastSent ? ' · last sent ' + when(lastSent) : '');
+    const c = count(), full = fullText();
+    pre.value = full || 'No notes yet. Tap “+ Note” next to any heading: it saves as you type.';
+    sumEl.textContent = (c ? plural(c, 'note') : 'Nothing to send yet') + (lastSent ? ' · last sent ' + when(lastSent) : '');
     let can = 'off';
     if (comments) { try { can = await comments.canSendToClaude(); } catch (e) { can = 'off'; } }
     const ok = can === 'available';
-    sendBtn.hidden = !ok; sendBtn.disabled = !ps.length; copyBtn.disabled = !ps.length;
+    sendBtn.hidden = !ok; sendBtn.disabled = !c; copyBtn.disabled = !c;
     copyBtn.classList.toggle('pri', !ok);
     const saved = store.ready ? ' Or just tell Claude “read my notes”: they’re saved in the kit.' : '';
     fine.textContent = ok
@@ -2657,15 +2710,15 @@ Before finishing: does every line parse? Could any astrology account have posted
   });
   $('sh-close').addEventListener('click', () => { if (typeof sheet.close === 'function') sheet.close(); else sheet.removeAttribute('open'); });
   sendBtn.addEventListener('click', async () => {
-    const ps = parts(); if (!ps.length || !comments) return;
+    if (!count() || !comments) return;
     sendBtn.disabled = true; msgEl.textContent = 'Sending…';
     try {
       const anchor = await comments.anchorFor(anchorEl);
-      await comments.sendToClaude({anchor, text: fit(ps)});
+      await comments.sendToClaude({anchor, text: fit()});
       lastSent = new Date().toISOString();
       msgEl.textContent = 'Sent. Claude will reply in the comment thread and in your chat.';
-      sumEl.textContent = plural(ps.length, 'section') + ' with notes · last sent ' + when(lastSent);
-      if (store.ready) store.db.doc('data/users/' + store.uid + '/sent-latest').set({sentAt: lastSent, sections: ps.map(p => p.id), text: fullText(ps)}).catch(() => {});
+      sumEl.textContent = plural(count(), 'note') + ' · last sent ' + when(lastSent);
+      if (store.ready) store.db.doc('data/users/' + store.uid + '/sent-latest').set({sentAt: lastSent, count: count(), text: fullText()}).catch(() => {});
     } catch (e) {
       const c = e && e.code;
       const full = 'Not sent: the kit holds as many comment threads as it can. Copy your notes and paste them into your chat.';
@@ -2679,10 +2732,10 @@ Before finishing: does every line parse? Could any astrology account have posted
         upstream_error: 'It may not have gone through. If no new comment appears in the kit’s comments, press Send again.'
       })[c] || 'Not sent just now. Your notes are safe: try again, or copy them.';
       if (['forbidden', 'not_granted', 'capability_disabled', 'capability_removed'].includes(c)) { sendBtn.hidden = true; copyBtn.classList.add('pri'); }
-    } finally { sendBtn.disabled = !parts().length; }
+    } finally { sendBtn.disabled = !count(); }
   });
   copyBtn.addEventListener('click', async () => {
-    const full = fullText(parts()); if (!full) return;
+    const full = fullText(); if (!full) return;
     try { await navigator.clipboard.writeText(full); msgEl.textContent = 'Copied. Paste it into your chat with Claude.'; }
     catch (e) {
       pre.value = full; pre.focus(); pre.select();

@@ -19,7 +19,8 @@ The brand book for AGS | Astrology Grammar System, version 1, 26 December 2026.
 
 | Path | What it is |
 | --- | --- |
-| `kit/index.html` | The whole kit as one page: open it in a browser. The illustration library and the icons are built into it. Every section ends with a notes box: inside the Claude artifact, notes save to your account as you type and a Send to Claude button sends them all; opened elsewhere, they stay on that device. |
+| `kit/index.html` | The whole kit as one page: open it in a browser. The illustration library and the icons are built into it. Every heading has a + Note button: inside the Claude artifact, notes save to your account as you type and a Send to Claude button sends them all; opened elsewhere, they stay on that device. |
+| `tests/index.html` | AGS tests: the open choices (colours, the serif, the logo), each with its options in the same posts, a pick, a note and Send to Claude. |
 | `book/` | The brand book chapters: reading notes and territories, goal, enemy, voice and stylebook, type, images, illustration and layout, the brand prompt, and the assumptions and open questions. |
 | `copy-bank.md` | Taglines, bios, hooks, calls to engage, hot takes, sample posts, the welcome email, YouTube titles, replies, rewrites and the on-brand checklist. |
 | `brand-prompt.txt` | The brand in one prompt, under 600 words, for future threads. |

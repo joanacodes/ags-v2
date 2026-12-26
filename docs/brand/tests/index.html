@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AGS tests</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+<meta name="claude:search" content="AGS tests: the open choices for the AGS (Astrology Grammar System) brand kit on one page, each with the options side by side. Colours: add a pastel warm yellow (Butter #FBE38E) or make the chartreuse more yellow (#E3D83C). Serif: Source Serif 4 or Newsreader. Logo: capitals AGS or lowercase ags. Pick one per test, add notes that save as you type, and send everything to Claude.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--oat:#F1EAE0;--cream:#FFF3E7;--ink:#340404;--char:#D7DC38;--purple:#C4BBFE;--dpurple:#8F69AF;
+--bg:light-dark(#F1EAE0,#340404);--fg:light-dark(#340404,#FFF3E7);--muted:light-dark(rgba(52,4,4,.75),rgba(255,243,231,.78));--card:light-dark(#FFF3E7,#441716);--rule:light-dark(rgba(52,4,4,.14),rgba(255,243,231,.16))}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.55 'Bricolage Grotesque',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:820px;margin:0 auto;padding:0 max(16px,4vw,env(safe-area-inset-right,0px)) 0 max(16px,4vw,env(safe-area-inset-left,0px))}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+header{padding:34px 0 10px}
+.kick{font:500 12.5px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+h1{font-weight:800;font-size:clamp(46px,9vw,76px);letter-spacing:-.035em;line-height:.95;margin-top:8px;display:flex;align-items:center;gap:.18em;font-variation-settings:"opsz" 12}
+h1 i{width:.16em;height:.8em;background:var(--char);border:.045em solid var(--ink);border-radius:.08em;display:inline-block}
+.lead{margin-top:14px;font-size:18px;color:var(--muted);max-width:36em}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding:0;list-style:none}
+.steps li{font:500 13px 'JetBrains Mono',monospace;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 12px}
+.progress{margin-top:16px;font-weight:700}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.toc a{color:var(--fg);text-decoration:none;font-weight:700;font-size:15px;border-bottom:2px solid var(--char)}
+.test{margin:30px 0 0;padding:22px 0 8px;border-top:2px solid var(--rule)}
+.test .kick{display:flex;align-items:center;gap:10px}
+.test .kick b{font:500 12px 'JetBrains Mono',monospace;background:var(--fg);color:var(--bg);padding:4px 9px;border-radius:99px;letter-spacing:.04em}
+.test h2{font-weight:800;font-size:clamp(28px,5.4vw,40px);letter-spacing:-.025em;line-height:1.04;margin-top:10px}
+.test .why{margin-top:8px;color:var(--muted);max-width:38em}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.tab{appearance:none;border:2px solid var(--fg);background:transparent;color:var(--fg);border-radius:99px;padding:10px 16px;font:800 15px/1 'Bricolage Grotesque',sans-serif;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--fg);color:var(--bg)}
+.tab:focus-visible,.pick:focus-visible,.zoom:focus-visible,.sendfab:focus-visible,.sh-btn:focus-visible,.sh-x:focus-visible{outline:3px solid var(--dpurple);outline-offset:3px}
+.viewer{margin-top:12px;position:relative}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:18px;overflow:hidden}
+.zoom img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 0 0 1px var(--rule)}
+.zhint{position:absolute;right:10px;bottom:10px;font:500 11.5px 'JetBrains Mono',monospace;background:rgba(52,4,4,.78);color:#FFF3E7;padding:5px 9px;border-radius:99px;pointer-events:none}
+.desc{margin-top:12px;font-size:16.5px;max-width:40em}
+.desc strong{font-weight:800}
+.warn{margin-top:10px;padding:10px 14px;border-radius:14px;background:light-dark(#FFF3E7,#441716);border:2px solid #F14141;font-size:15.5px;max-width:40em}
+.pickrow{margin-top:18px}
+.pickrow .lab{font:500 12.5px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pick{appearance:none;border:2px solid var(--rule);background:var(--card);color:var(--fg);border-radius:14px;padding:11px 14px;font:700 15.5px/1.15 'Bricolage Grotesque',sans-serif;cursor:pointer;text-align:left;display:inline-flex;align-items:center;gap:9px}
+.pick::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid currentColor;flex:none;opacity:.55}
+.pick[aria-checked="true"]{border-color:var(--fg);background:var(--char);color:#340404}
+.pick[aria-checked="true"]::before{opacity:1;background:#340404;box-shadow:inset 0 0 0 3px var(--char)}
+.note{margin-top:16px}
+.note label{font:500 12.5px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.note textarea{display:block;width:100%;margin-top:8px;min-height:72px;resize:vertical;border:1px solid var(--rule);border-radius:12px;padding:11px 13px;background:var(--card);color:var(--fg);font:400 16px/1.5 'Bricolage Grotesque',system-ui,sans-serif;overflow:hidden}
+.note textarea:focus-visible{outline:3px solid var(--dpurple);outline-offset:1px}
+.note textarea::placeholder{color:var(--muted);opacity:1}
+.st{min-height:1.4em;margin-top:6px!important;font:500 12.5px/1.4 'JetBrains Mono',monospace;color:var(--muted)}
+footer{margin:40px 0 0;padding:20px 0 110px;border-top:2px solid var(--rule);color:var(--muted);font-size:14.5px}
+.sendfab{position:fixed;z-index:60;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;padding:12px 14px 12px 18px;border-radius:99px;border:2px solid light-dark(#340404,#FFF3E7);background:light-dark(#340404,#FFF3E7);color:light-dark(#FFF3E7,#340404);font:800 16px/1 'Bricolage Grotesque',system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 0 light-dark(rgba(52,4,4,.25),rgba(0,0,0,.4))}
+.sendfab .cnt{font:500 13px/1 'JetBrains Mono',monospace;background:#D7DC38;color:#340404;border-radius:99px;padding:5px 8px}
+dialog{border:2px solid var(--fg);border-radius:20px;padding:0;background:var(--card);color:var(--fg)}
+dialog::backdrop{background:rgba(52,4,4,.55)}
+dialog.sheet{width:min(560px,calc(100vw - 24px));max-height:min(86vh,760px)}
+.sh-in{display:flex;flex-direction:column;gap:12px;padding:20px 20px 16px;max-height:min(86vh,760px)}
+.sh-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.sh-top h2{font-weight:800;font-size:clamp(24px,5vw,30px);letter-spacing:-.02em;line-height:1.05}
+.sh-sum{color:var(--muted);font-size:15px;margin-top:6px!important}
+.sh-x{flex:none;border:0;background:transparent;color:var(--fg);font:800 28px/1 'Bricolage Grotesque',sans-serif;cursor:pointer;padding:2px 8px;border-radius:10px}
+.sh-pre{flex:1 1 auto;min-height:170px;width:100%;resize:none;border:1px solid var(--rule);border-radius:12px;padding:12px;background:var(--bg);color:var(--fg);font:400 13.5px/1.55 'JetBrains Mono',monospace}
+.sh-act{display:flex;flex-wrap:wrap;gap:8px}
+.sh-btn{border:2px solid var(--fg);border-radius:99px;padding:11px 18px;font:800 15px/1 'Bricolage Grotesque',sans-serif;cursor:pointer;background:transparent;color:var(--fg)}
+.sh-btn.pri{background:light-dark(#340404,#FFF3E7);color:light-dark(#FFF3E7,#340404)}
+.sh-btn[disabled]{opacity:.45;cursor:not-allowed}
+.sh-msg{min-height:1.4em;font-size:15px;font-weight:600}
+.sh-fine{font-size:13.5px;color:var(--muted)}
+dialog.zbox{width:min(1200px,calc(100vw - 16px));max-height:calc(100vh - 16px);overflow:auto;background:#F1EAE0}
+.zbox img{display:block;width:100%;height:auto}
+.zbar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px;background:#340404;color:#FFF3E7;font:500 13px 'JetBrains Mono',monospace}
+.zbar button{border:0;background:#FFF3E7;color:#340404;border-radius:99px;padding:7px 12px;font:800 14px/1 'Bricolage Grotesque',sans-serif;cursor:pointer}
+@media (prefers-reduced-motion:no-preference){.zoom img{transition:opacity .15s}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p class="kick">AGS brand kit · decisions · 26 December 2026</p>
+<h1>AGS tests<i aria-hidden="true"></i></h1>
+<p class="lead">The choices waiting on you, in one place and nothing else. Each test shows the options in the same posts, so you only look at what changes.</p>
+<ol class="steps"><li>1 · Tap an option to see it</li><li>2 · Tap your pick</li><li>3 · Add a note if you like</li><li>4 · Send to Claude</li></ol>
+<p class="progress" id="progress" aria-live="polite">0 of 3 picked</p>
+<nav class="toc" aria-label="Tests"><a href="#t-colours">1 · Colours</a><a href="#t-serif">2 · The serif</a><a href="#t-logo">3 · The logo</a></nav>
+</div></header>
+
+<main class="wrap">
+<section class="test" id="t-colours" data-test="colours" data-name="Colours" aria-labelledby="h-colours">
+<p class="kick"><b>Test 1</b>Colours</p>
+<h2 id="h-colours">Add a warm yellow, or make the green more yellow?</h2>
+<p class="why">The same six posts in each version. Flip between them; only the colours change.</p>
+<div class="tabs" role="tablist" aria-label="Colour versions">
+<button class="tab" role="tab" data-opt="now" aria-selected="false">Now</button>
+<button class="tab" role="tab" data-opt="a" aria-selected="true">A · Butter added</button>
+<button class="tab" role="tab" data-opt="b" aria-selected="false">B · Yellower green</button>
+</div>
+<div class="viewer" role="tabpanel">
+<button class="zoom" type="button" data-opt="now" hidden aria-label="Open the current palette full size"><img src="img/colours-now.jpg" width="1800" height="1490" alt="Six AGS posts in the current palette: chartreuse #D7DC38 and purple in the lead, with cream and oxblood."></button>
+<button class="zoom" type="button" data-opt="a" aria-label="Open option A full size"><img src="img/colours-a.jpg" width="1800" height="1490" alt="The same six posts with Butter #FBE38E added: the quote card and homework card are butter yellow, and the Practised and Hot take stickers are butter."></button>
+<button class="zoom" type="button" data-opt="b" hidden aria-label="Open option B full size"><img src="img/colours-b.jpg" width="1800" height="1490" alt="The same six posts with the green moved towards yellow, #E3D83C, on the carousel cover, the first cover and every green detail."></button>
+<span class="zhint" aria-hidden="true">Tap to zoom</span>
+</div>
+<p class="desc" data-for="now" hidden><strong>Now.</strong> Chartreuse #D7DC38 and Purple #C4BBFE share the lead, with Cream, Oat and Oxblood.</p>
+<p class="desc" data-for="a"><strong>A · Butter added.</strong> A pastel warm yellow, Butter #FBE38E, joins the palette. Here it fills the quote card and the homework card, plus two stickers. Everything else stays as it is.</p>
+<p class="desc" data-for="b" hidden><strong>B · Yellower green.</strong> The green moves a little towards yellow, from #D7DC38 to #E3D83C, everywhere it appears. Text on it stays just as readable.</p>
+<div class="pickrow"><p class="lab" id="pl-colours">Your pick</p>
+<div class="picks" role="radiogroup" aria-labelledby="pl-colours">
+<button class="pick" role="radio" aria-checked="false" data-val="A · Butter added">A · Butter added</button>
+<button class="pick" role="radio" aria-checked="false" data-val="B · Yellower green">B · Yellower green</button>
+<button class="pick" role="radio" aria-checked="false" data-val="Both A and B">Both A and B</button>
+<button class="pick" role="radio" aria-checked="false" data-val="Keep it as it is">Keep it as it is</button>
+</div></div>
+<div class="note"><label for="note-colours">Your note on the colours</label><textarea id="note-colours" placeholder="Anything to add? It saves as you type."></textarea><p class="st" aria-live="polite"></p></div>
+</section>
+
+<section class="test" id="t-serif" data-test="serif" data-name="The serif" aria-labelledby="h-serif">
+<p class="kick"><b>Test 2</b>The serif</p>
+<h2 id="h-serif">Which serif speaks for the editor?</h2>
+<p class="why">The serif sets statements, quotes and the newsletter’s name, next to the bold Bricolage label, like your Confession picture.</p>
+<div class="tabs" role="tablist" aria-label="Serif options">
+<button class="tab" role="tab" data-opt="source" aria-selected="true">Source Serif 4 · in the kit now</button>
+<button class="tab" role="tab" data-opt="news" aria-selected="false">Newsreader · your picture</button>
+</div>
+<div class="viewer" role="tabpanel">
+<button class="zoom" type="button" data-opt="source" aria-label="Open Source Serif 4 full size"><img src="img/serif-source.jpg" width="1800" height="1036" alt="A Correction post, the newsletter masthead The Proof and a specimen, all set in Source Serif 4 italic."></button>
+<button class="zoom" type="button" data-opt="news" hidden aria-label="Open Newsreader full size"><img src="img/serif-newsreader.jpg" width="1800" height="1036" alt="The same Correction post, masthead and specimen set in Newsreader italic."></button>
+<span class="zhint" aria-hidden="true">Tap to zoom</span>
+</div>
+<p class="desc" data-for="source"><strong>Source Serif 4.</strong> The closest free cousin of Newsreader, slim and sharp at large sizes. Maison Tarot doesn’t use it.</p>
+<p class="desc" data-for="news" hidden><strong>Newsreader.</strong> The exact serif in your Confession picture.</p>
+<p class="warn" data-for="news" hidden>Maison Tarot already uses Newsreader for its titles. If AGS takes it, Maison Tarot needs a different serif, or the two brands share it.</p>
+<div class="pickrow"><p class="lab" id="pl-serif">Your pick</p>
+<div class="picks" role="radiogroup" aria-labelledby="pl-serif">
+<button class="pick" role="radio" aria-checked="false" data-val="Source Serif 4">Source Serif 4</button>
+<button class="pick" role="radio" aria-checked="false" data-val="Newsreader">Newsreader</button>
+</div></div>
+<div class="note"><label for="note-serif">Your note on the serif</label><textarea id="note-serif" placeholder="Anything to add? It saves as you type."></textarea><p class="st" aria-live="polite"></p></div>
+</section>
+
+<section class="test" id="t-logo" data-test="logo" data-name="The logo" aria-labelledby="h-logo">
+<p class="kick"><b>Test 3</b>The logo</p>
+<h2 id="h-logo">Capitals or lowercase?</h2>
+<p class="why">Still open from the first kit. The wordmark on its own, then on a cover and two posts.</p>
+<div class="tabs" role="tablist" aria-label="Logo options">
+<button class="tab" role="tab" data-opt="caps" aria-selected="true">AGS · capitals</button>
+<button class="tab" role="tab" data-opt="lower" aria-selected="false">ags · lowercase</button>
+</div>
+<div class="viewer" role="tabpanel">
+<button class="zoom" type="button" data-opt="caps" aria-label="Open the capitals logo full size"><img src="img/logo-caps.jpg" width="1800" height="1148" alt="The AGS wordmark in capitals with its chartreuse bar, then on a cover, a Red Pen post and a Correction post."></button>
+<button class="zoom" type="button" data-opt="lower" hidden aria-label="Open the lowercase logo full size"><img src="img/logo-lower.jpg" width="1800" height="1148" alt="The ags wordmark in lowercase with its chartreuse bar, then on the same cover and posts."></button>
+<span class="zhint" aria-hidden="true">Tap to zoom</span>
+</div>
+<p class="desc" data-for="caps"><strong>AGS, capitals.</strong> In the kit now. It reads as an acronym, like the full name says.</p>
+<p class="desc" data-for="lower" hidden><strong>ags, lowercase.</strong> Softer and closer to your reference board. The tail of the g needs a little more room on covers.</p>
+<div class="pickrow"><p class="lab" id="pl-logo">Your pick</p>
+<div class="picks" role="radiogroup" aria-labelledby="pl-logo">
+<button class="pick" role="radio" aria-checked="false" data-val="Capitals (AGS)">Capitals (AGS)</button>
+<button class="pick" role="radio" aria-checked="false" data-val="Lowercase (ags)">Lowercase (ags)</button>
+</div></div>
+<div class="note"><label for="note-logo">Your note on the logo</label><textarea id="note-logo" placeholder="Anything to add? It saves as you type."></textarea><p class="st" aria-live="polite"></p></div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>Nothing in the brand kit changes until you pick. Your picks and notes are private to you and save as you type; Send to Claude passes them on in one go.</p></div></footer>
+
+<button type="button" class="sendfab" id="send-fab" aria-haspopup="dialog">Send to Claude <span class="cnt" id="send-count">0/3</span></button>
+<dialog class="sheet" id="send-sheet" aria-labelledby="sh-title"><div class="sh-in">
+<div class="sh-top"><div><h2 id="sh-title">Send your picks to Claude</h2><p class="sh-sum" id="sh-sum"></p></div><button type="button" class="sh-x" id="sh-close" aria-label="Close">×</button></div>
+<textarea class="sh-pre" id="sh-pre" readonly aria-label="Your picks and notes, as they will be sent"></textarea>
+<div class="sh-act"><button type="button" class="sh-btn pri" id="sh-send" hidden>Send to Claude</button><button type="button" class="sh-btn" id="sh-copy">Copy</button></div>
+<p class="sh-msg" id="sh-msg" aria-live="polite"></p>
+<p class="sh-fine" id="sh-fine"></p>
+</div></dialog>
+<dialog class="zbox" id="zbox" aria-label="Full size picture"><div class="zbar"><span id="zcap"></span><button type="button" id="zclose">Close</button></div><img id="zimg" alt=""></dialog>
+
+<script>
+{
+  const TESTS = [...document.querySelectorAll('.test')];
+  const $ = id => document.getElementById(id);
+  const LS = 'ags-tests-v1';
+  const use = (window.claude && typeof window.claude.use === 'function')
+    ? n => Promise.resolve().then(() => window.claude.use(n)).catch(() => null) : null;
+  const store = {db: null, uid: null, ready: false, mode: use ? 'pending' : 'local'};
+  const fields = {}; // key -> {key, val, t, syncedT, inflight, again, timer, retried, pending, apply, st, focusEl}
+  let lsOK = true, lastSent = '';
+  const lsRead = () => { try { return JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch (e) { lsOK = false; return {}; } };
+  const lsWrite = () => {
+    if (!lsOK) return;
+    try { const o = {}; for (const f of Object.values(fields)) if (f.t) o[f.key] = {val: f.val, t: f.t}; localStorage.setItem(LS, JSON.stringify(o)); }
+    catch (e) { lsOK = false; }
+  };
+  const two = x => String(x).padStart(2, '0');
+  const hhmm = t => { const d = new Date(t); return two(d.getHours()) + ':' + two(d.getMinutes()); };
+  const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-GB', {day: 'numeric', month: 'short'}) + ', ' + hhmm(d); };
+  const grow = ta => { ta.style.height = 'auto'; ta.style.height = Math.max(72, ta.scrollHeight + 2) + 'px'; };
+
+  // ---------- tabs and zoom ----------
+  TESTS.forEach(sec => {
+    const tabs = [...sec.querySelectorAll('.tab')];
+    const select = opt => {
+      tabs.forEach(t => { const on = t.dataset.opt === opt; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+      sec.querySelectorAll('.zoom').forEach(z => { z.hidden = z.dataset.opt !== opt; });
+      sec.querySelectorAll('[data-for]').forEach(d => { d.hidden = d.dataset.for !== opt; });
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => select(t.dataset.opt));
+      t.addEventListener('keydown', e => {
+        const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (d) { e.preventDefault(); const n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); select(n.dataset.opt); }
+      });
+    });
+    select((tabs.find(t => t.getAttribute('aria-selected') === 'true') || tabs[0]).dataset.opt);
+  });
+  const zbox = $('zbox');
+  document.querySelectorAll('.zoom').forEach(z => z.addEventListener('click', () => {
+    const img = z.querySelector('img');
+    $('zimg').src = img.src; $('zimg').alt = img.alt;
+    $('zcap').textContent = z.closest('.test').dataset.name + ' · ' + z.closest('.test').querySelector('.tab[aria-selected="true"]').textContent;
+    if (typeof zbox.showModal === 'function') zbox.showModal(); else zbox.setAttribute('open', '');
+  }));
+  $('zclose').addEventListener('click', () => zbox.close ? zbox.close() : zbox.removeAttribute('open'));
+  zbox.addEventListener('click', e => { if (e.target === zbox) zbox.close(); });
+
+  // ---------- picks and notes, saved as you go ----------
+  const status = (f, kind) => {
+    if (!f.st) return;
+    const msg = {saving: 'Saving…', saved: 'Saved ' + hhmm(f.t), local: lsOK ? 'Saved on this device' : 'Not saved: copy your note before you leave.',
+      waiting: 'Saved on this device. Syncing…', error: 'Not synced yet, but kept on this device. Type again to retry.', typing: ''}[kind];
+    if (msg !== undefined) f.st.textContent = msg;
+  };
+  const progress = () => {
+    const n = TESTS.filter(s => fields['pick-' + s.dataset.test].val).length;
+    $('progress').textContent = n + ' of ' + TESTS.length + ' picked';
+    $('send-count').textContent = n + '/' + TESTS.length;
+    $('send-fab').setAttribute('aria-label', 'Send to Claude, ' + n + ' of ' + TESTS.length + ' picked');
+  };
+  TESTS.forEach(sec => {
+    const id = sec.dataset.test, picks = [...sec.querySelectorAll('.pick')], ta = sec.querySelector('textarea'), st = sec.querySelector('.st');
+    const pf = fields['pick-' + id] = {key: 'pick-' + id, val: '', t: 0, syncedT: 0, st: null, focusEl: null,
+      apply: v => picks.forEach(p => { const on = p.dataset.val === v; p.setAttribute('aria-checked', String(on)); p.tabIndex = on || (!v && p === picks[0]) ? 0 : -1; })};
+    const nf = fields['note-' + id] = {key: 'note-' + id, val: '', t: 0, syncedT: 0, st, focusEl: ta, apply: v => { ta.value = v; grow(ta); }};
+    pf.apply('');
+    picks.forEach((p, i) => {
+      p.addEventListener('click', () => { const v = pf.val === p.dataset.val ? '' : p.dataset.val; pf.val = v; pf.t = Date.now(); pf.apply(v); lsWrite(); progress(); save(pf.key); });
+      p.addEventListener('keydown', e => {
+        const d = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : (e.key === 'ArrowLeft' || e.key === 'ArrowUp') ? -1 : 0;
+        if (d) { e.preventDefault(); const n = picks[(i + d + picks.length) % picks.length]; n.focus(); n.click(); }
+      });
+    });
+    ta.addEventListener('input', () => { nf.val = ta.value; nf.t = Date.now(); nf.pending = null; lsWrite(); grow(ta); status(nf, 'typing'); clearTimeout(nf.timer); nf.timer = setTimeout(() => save(nf.key), 700); });
+    ta.addEventListener('blur', () => { if (nf.t > nf.syncedT) save(nf.key); else if (nf.pending) applyPending(nf.key); });
+  });
+  for (const [k, c] of Object.entries(lsRead())) { const f = fields[k]; if (f && c && typeof c.val === 'string') { f.val = c.val; f.t = +c.t || 0; f.apply(f.val); } }
+  progress();
+
+  const save = async k => {
+    const f = fields[k]; clearTimeout(f.timer);
+    if (!store.ready) { status(f, store.mode === 'pending' ? 'waiting' : 'local'); return; }
+    if (f.t <= f.syncedT) { status(f, f.val ? 'saved' : 'typing'); return; }
+    if (f.inflight) { f.again = true; return; }
+    f.inflight = true; status(f, 'saving');
+    const t = f.t, val = f.val;
+    try {
+      await store.db.doc('data/users/' + store.uid + '/' + k).set({key: k, val, t, updatedAt: new Date(t).toISOString()});
+      f.syncedT = Math.max(f.syncedT, t); f.retried = false;
+      if (f.t <= f.syncedT) status(f, val ? 'saved' : 'typing');
+    } catch (e) {
+      if (e && e.code === 'unavailable' && !f.retried) { f.retried = true; setTimeout(() => save(k), 2000 + Math.random() * 2000); }
+      else status(f, 'error');
+    } finally {
+      f.inflight = false;
+      if (f.again) { f.again = false; save(k); } else if (f.pending) applyPending(k);
+    }
+  };
+  const merge = (k, data) => {
+    const f = fields[k]; if (!f) return;
+    const rt = Number(data.t) || 0, rv = typeof data.val === 'string' ? data.val : '';
+    if (rt > f.t) {
+      if ((f.focusEl && document.activeElement === f.focusEl) || f.inflight) { f.pending = {t: rt, val: rv}; return; }
+      f.val = rv; f.t = rt; f.syncedT = Math.max(f.syncedT, rt); f.apply(rv); lsWrite(); status(f, rv ? 'saved' : 'typing');
+    } else f.syncedT = Math.max(f.syncedT, rt);
+  };
+  const applyPending = k => { const f = fields[k], p = f.pending; f.pending = null; if (p && p.t > f.t) merge(k, p); progress(); };
+  const flushAll = () => Object.keys(fields).forEach(k => { if (fields[k].t > fields[k].syncedT) save(k); });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flushAll(); });
+  window.addEventListener('pagehide', flushAll);
+
+  if (use) Promise.all([use('db'), use('user')]).then(async ([db, user]) => {
+    let uid = null;
+    try { uid = user ? await user.id() : null; } catch (e) { uid = null; }
+    if (!db || !uid) { store.mode = 'local'; Object.values(fields).forEach(f => { if (f.st && f.st.textContent) status(f, 'local'); }); return; }
+    store.db = db; store.uid = uid;
+    const slow = setTimeout(() => { if (!store.ready) Object.values(fields).forEach(f => { if (f.st && f.st.textContent) status(f, 'waiting'); }); }, 10000);
+    try {
+      db.collection('data/users/' + uid).onSnapshot(snap => {
+        for (const d of snap.docs) {
+          if (!d.exists) continue;
+          if (fields[d.id]) merge(d.id, d.data() || {});
+          else if (d.id === 'sent-latest') lastSent = String((d.data() || {}).sentAt || lastSent);
+        }
+        if (!snap.metadata.fromCache && !store.ready) {
+          clearTimeout(slow); store.ready = true; store.mode = 'cloud';
+          Object.values(fields).forEach(f => { if (f.t > f.syncedT) save(f.key); else if (f.val && f.st) status(f, 'saved'); });
+        }
+        progress();
+      }, () => { clearTimeout(slow); store.ready = false; store.mode = 'local'; });
+    } catch (e) { clearTimeout(slow); store.mode = 'local'; }
+  });
+
+  // ---------- send to Claude ----------
+  const sheet = $('send-sheet'), pre = $('sh-pre'), sendBtn = $('sh-send'), copyBtn = $('sh-copy'), msgEl = $('sh-msg'), sumEl = $('sh-sum'), fine = $('sh-fine');
+  let comments = null;
+  if (use) use('comments').then(c => { comments = c; });
+  const clean = s => s.replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '');
+  const bytes = s => new TextEncoder().encode(s).length;
+  const picked = () => TESTS.filter(s => fields['pick-' + s.dataset.test].val).length;
+  const anything = () => Object.values(fields).some(f => f.val.trim());
+  const compose = noteCap => clean('My AGS test picks (' + picked() + ' of ' + TESTS.length + '):\n\n' + TESTS.map((s, i) => {
+    const id = s.dataset.test, p = fields['pick-' + id].val, n = fields['note-' + id].val.trim();
+    let note = n;
+    if (noteCap && bytes(note) > noteCap) { while (note.length && bytes(note) > noteCap) note = note.slice(0, Math.floor(note.length * 0.9)); note = note.trimEnd() + '… (the full note is saved in AGS tests)'; }
+    return (i + 1) + '. ' + s.dataset.name + ': ' + (p || 'not picked yet') + (note ? '\n   Note: ' + note.replace(/\n/g, '\n   ') : '');
+  }).join('\n\n'));
+  const fit = () => { let cap = 0, t = compose(0); if (bytes(t) <= 3900) return t; cap = 1100; t = compose(cap); while (bytes(t) > 3900 && cap > 100) { cap -= 150; t = compose(cap); } return t; };
+  const refresh = async () => {
+    pre.value = compose(0); const n = picked();
+    sumEl.textContent = n + ' of ' + TESTS.length + ' picked' + (lastSent ? ' · last sent ' + when(lastSent) : '');
+    let can = 'off';
+    if (comments) { try { can = await comments.canSendToClaude(); } catch (e) { can = 'off'; } }
+    const ok = can === 'available';
+    sendBtn.hidden = !ok; sendBtn.disabled = !anything(); copyBtn.disabled = !anything(); copyBtn.classList.toggle('pri', !ok);
+    const saved = store.ready ? ' Or just tell Claude “read my AGS tests”: your picks are saved here.' : '';
+    fine.textContent = ok ? 'Your picks and notes are private to you. Send posts them to Claude as one comment.'
+      : (can === 'no_session' ? 'Claude can’t receive them from here right now. Copy them and paste them into your chat with Claude.'
+        : 'Sending isn’t available in this view. Copy them and paste them into your chat with Claude.') + saved;
+  };
+  $('send-fab').addEventListener('click', () => { msgEl.textContent = ''; if (typeof sheet.showModal === 'function') { if (!sheet.open) sheet.showModal(); } else sheet.setAttribute('open', ''); refresh(); });
+  $('sh-close').addEventListener('click', () => sheet.close ? sheet.close() : sheet.removeAttribute('open'));
+  sendBtn.addEventListener('click', async () => {
+    if (!anything() || !comments) return;
+    sendBtn.disabled = true; msgEl.textContent = 'Sending…';
+    try {
+      const anchor = await comments.anchorFor(document.querySelector('h1'));
+      await comments.sendToClaude({anchor, text: fit()});
+      lastSent = new Date().toISOString();
+      msgEl.textContent = 'Sent. Claude will reply in the comment thread and in your chat.';
+      sumEl.textContent = picked() + ' of ' + TESTS.length + ' picked · last sent ' + when(lastSent);
+      if (store.ready) store.db.doc('data/users/' + store.uid + '/sent-latest').set({sentAt: lastSent, text: compose(0)}).catch(() => {});
+    } catch (e) {
+      const c = e && e.code, full = 'Not sent: this page holds as many comment threads as it can. Copy your picks and paste them into your chat.';
+      msgEl.textContent = ({
+        consent_required: 'Not sent: the page needs your OK to post a comment as you. Press Send again and allow it, or copy instead.',
+        rate_limited: 'Not sent: too many tries at once. Wait a minute, then press Send again.',
+        claude_unavailable: 'Not sent: Claude can’t receive it right now. Copy your picks and paste them into your chat.',
+        thread_limit: full, reply_limit: full,
+        forbidden: 'Not sent: this view can’t send to Claude. Copy instead.',
+        unavailable: 'It may not have gone through. If no new comment appears in the comments, press Send again.',
+        upstream_error: 'It may not have gone through. If no new comment appears in the comments, press Send again.'
+      })[c] || 'Not sent just now. Your picks are safe: try again, or copy them.';
+      if (['forbidden', 'not_granted', 'capability_disabled', 'capability_removed'].includes(c)) { sendBtn.hidden = true; copyBtn.classList.add('pri'); }
+    } finally { sendBtn.disabled = !anything(); }
+  });
+  copyBtn.addEventListener('click', async () => {
+    const full = compose(0);
+    try { await navigator.clipboard.writeText(full); msgEl.textContent = 'Copied. Paste it into your chat with Claude.'; }
+    catch (e) { pre.value = full; pre.focus(); pre.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e2) { ok = false; } msgEl.textContent = ok ? 'Copied. Paste it into your chat with Claude.' : 'Select the text above and copy it.'; }
+  });
+}
+</script>
+</body>
+</html>
