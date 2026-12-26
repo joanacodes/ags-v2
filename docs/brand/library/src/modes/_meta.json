@@ -1,0 +1,20 @@
+{
+ "cardinal": {
+  "title": "Cardinal: the mode that initiates",
+  "caption": "A sailboat sets off with the wind behind it, wearing the cardinal arrow: cardinal signs start things moving and open each season (Aries, Cancer, Libra, Capricorn).",
+  "symbol": "mode-cardinal",
+  "role": "mode"
+ },
+ "fixed": {
+  "title": "Fixed: the mode that sustains",
+  "caption": "An anchor holds steady on the seabed, wearing the fixed square: fixed signs keep things going and make them last (Taurus, Leo, Scorpio, Aquarius).",
+  "symbol": "mode-fixed",
+  "role": "mode"
+ },
+ "mutable": {
+  "title": "Mutable: the mode that adapts",
+  "caption": "A chameleon on a branch, its colours already shifting, wearing the mutable wave: mutable signs adjust, refine and carry each season into the next (Gemini, Virgo, Sagittarius, Pisces).",
+  "symbol": "mode-mutable",
+  "role": "mode"
+ }
+}

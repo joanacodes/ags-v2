@@ -1,10 +1,10 @@
 ## The chosen direction, in five lines
 
-1. **Grammar Club:** the parts of speech are a cast of characters, and AGS is their club.
+1. **Grammar Club:** astrology's own cast acts out the grammar: planets do their verbs, signs show how, houses are where.
 2. **The enemy:** phrasebook astrology, keywords with no grammar.
 3. **The voice:** a friend who corrects the sentence, never the person.
 4. **The look:** your main reference's world, with AGS's own cast. Exactly its colours: oat and cream, oxblood, chartreuse and purple in the lead, deep purple, sky and a red pen. Chunky Bricolage Grotesque. Hand-drawn characters.
-5. **The signature:** brackets that parse every sentence, and Parsley, the bar with a face.
+5. **The signature:** brackets that parse every sentence, and an illustration library where every picture teaches the system.
 
 ## [ASSUMPTION]s
 
@@ -14,12 +14,12 @@
 4. British English first; French later, with "vous".
 5. AGS teaches modern tropical astrology, as the Studio's writing rule says.
 6. Bricolage Grotesque is the closest free match to your reference's chunky type. The logo is in capitals because AGS is an acronym; a lowercase option is shown next to it.
-7. The mascot is called Parsley: the one who parses.
+7. The first illustrations and their mascot, Parsley, are retired. The new library draws only astrology: planets acting out their verbs from the AGS definitions library, the signs' emblems, the houses as rooms, the aspects as two planets working together.
 8. Connectors are drawn in Oxblood, so the palette stays exactly the reference's colours. No colour is invented: captions use Oxblood (at 75% on screen), and red and deep purple are used only at large sizes.
 9. Headlines are in sentence case, like your reference, not all lowercase.
 10. The levels A1 to C2 mark how advanced a piece is. They are not certificates.
 11. The newsletter runs on Substack, as you said on 19 December, and it's called The Proof.
-12. The old woodcut-family symbols stay as found art for single tiles, while the new glyphs and the cast do the daily work.
+12. The old woodcut-family symbols stay as found art for single tiles, while the new glyphs and the illustration library do the daily work.
 13. Platform image sizes are the ones found in December 2026. The sources are listed with the profile kit.
 14. Readers practise on friends only with their OK, and every reader is an adult.
 15. The templates leave marked spaces for your own photos; no face is invented. AI images never show a face.
@@ -29,16 +29,17 @@
 ## Open questions
 
 1. **The logo:** capitals (AGS) or lowercase (ags), which is closer to your reference?
-2. **The mascot's name:** Parsley, or Barry, Dash or Cursor?
+2. **Faces:** the planets and sign animals have small, simple faces. Keep them, or go face-free?
 3. **The website:** does astrostudy.co.uk become AGS, and do you want an AGS domain?
 4. **The editor's name:** your first name, or "The editor" for good?
-5. **The woodcut symbols:** do they still appear in AGS posts, or does the cast replace them?
+5. **The woodcut symbols:** do they still appear in AGS posts, or does the new library replace them?
 6. **Your face:** on camera for YouTube? The old kit said "your face sometimes".
 7. **Your handwriting:** will you send a sample, so the red-pen notes are in your real hand?
 8. **"Demystify mysticism":** does AGS keep it, or does it go to Maison Tarot? Right now both use it, and both about pages open with the same origin story.
 9. **The names:** do you like readers, Conversation Class, Fluency Club and The Proof?
 10. **The levels:** are A1 to C2 right, or are plain words (beginner, middle, fluent) friendlier?
 11. **The AGS app:** it uses Inter today. Should it move to Bricolage Grotesque so the brand and the product look the same?
+12. **Gaps in the definitions library:** five harmonic aspects (decile, duodecile, quindecile, vigintile, novemseptile) have no angle, and tredecile is defined as 1/13 of the circle (27.7°), where most astrologers mean 108°. Their icons use lettered AGS forms (S7, N9, D10…) until the library settles them.
 
 ## What I'll need from you for the social media strategy
 
@@ -47,4 +48,4 @@
 - Which platform comes first: YouTube, Pinterest, or Instagram and TikTok cross-posted.
 - Your filming set-up (phone, tripod, mic) and how often you can film.
 - When you want the first post to go out.
-- Your yes or no on the logo, the mascot's name, the names and the levels above.
+- Your yes or no on the logo, the faces, the names and the levels above.

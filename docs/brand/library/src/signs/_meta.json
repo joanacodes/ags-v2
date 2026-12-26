@@ -1,0 +1,74 @@
+{
+ "aries": {
+  "title": "Aries: decisively",
+  "caption": "The ram steps first through an open door, flag in hand: Aries modifies an action toward initiation and a decisive first move.",
+  "symbol": "sign-aries",
+  "role": "modifier"
+ },
+ "taurus": {
+  "title": "Taurus: steadily",
+  "caption": "A calm bull keeps watering a sturdy potted tree: Taurus modifies an action toward continuity, durability and steady pacing.",
+  "symbol": "sign-taurus",
+  "role": "modifier"
+ },
+ "gemini": {
+  "title": "Gemini: responsively",
+  "caption": "Twins talk through a tin-can telephone: Gemini modifies an action through connection, comparison and exchange.",
+  "symbol": "sign-gemini",
+  "role": "modifier"
+ },
+ "cancer": {
+  "title": "Cancer: protectively",
+  "caption": "The crab holds a claw over a seedling to keep the rain off: Cancer modifies an action through protection, nurturance and shelter.",
+  "symbol": "sign-cancer",
+  "role": "modifier"
+ },
+ "leo": {
+  "title": "Leo: expressively",
+  "caption": "The lion paints a bright sun at the easel: Leo modifies an action through expression, visibility and creative actualisation.",
+  "symbol": "sign-leo",
+  "role": "modifier"
+ },
+ "virgo": {
+  "title": "Virgo: precisely",
+  "caption": "The maiden holds a wheat sheaf and sorts its grains into neat jars: Virgo modifies an action through refinement, discernment and precision.",
+  "symbol": "sign-virgo",
+  "role": "modifier"
+ },
+ "libra": {
+  "title": "Libra: harmoniously",
+  "caption": "A friendly figure holds the scales level, a sun in one pan and a moon in the other: Libra modifies an action through balance, reciprocity and fairness.",
+  "symbol": "sign-libra",
+  "role": "modifier"
+ },
+ "scorpio": {
+  "title": "Scorpio: deeply",
+  "caption": "The scorpion carries a lantern into a cave to see what is really there: Scorpio modifies an action through depth, truth seeking and transformation.",
+  "symbol": "sign-scorpio",
+  "role": "modifier"
+ },
+ "sagittarius": {
+  "title": "Sagittarius: expansively",
+  "caption": "The centaur archer aims an arrow past the far horizon: Sagittarius modifies an action through exploration, learning and perspective.",
+  "symbol": "sign-sagittarius",
+  "role": "modifier"
+ },
+ "capricorn": {
+  "title": "Capricorn: systematically",
+  "caption": "The sea-goat climbs a switchback mountain path toward the summit flag: Capricorn modifies an action through structure, achievement and endurance.",
+  "symbol": "sign-capricorn",
+  "role": "modifier"
+ },
+ "aquarius": {
+  "title": "Aquarius: innovatively",
+  "caption": "The water bearer pours water that turns into a network of connected points: Aquarius modifies an action through innovation, networks and collective progress.",
+  "symbol": "sign-aquarius",
+  "role": "modifier"
+ },
+ "pisces": {
+  "title": "Pisces: compassionately",
+  "caption": "Two fish swim in a circle, joined by one ribbon: Pisces modifies an action through integration, compassion and imagination.",
+  "symbol": "sign-pisces",
+  "role": "modifier"
+ }
+}

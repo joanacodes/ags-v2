@@ -1,0 +1,20 @@
+{
+ "glyph-scatter": {
+  "title": "Glyph scatter",
+  "caption": "The twelve sign glyphs and ten planet glyphs of the AGS glyph set, scattered over a seamless tile, some on small glyph badges: the alphabet the grammar is written in.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "orbits": {
+  "title": "Orbits",
+  "caption": "Concentric orbits with small planets around two suns, on a seamless tile: the planets, the verbs of the grammar, each on its own path.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "constellations": {
+  "title": "Constellations",
+  "caption": "Stylised zodiac constellations (Leo, Scorpius, Gemini, Aries, Cancer, Libra) as dots joined by thin lines, with three planets wandering between them; Antares is the red star. A seamless tile.",
+  "symbol": null,
+  "role": "scene"
+ }
+}

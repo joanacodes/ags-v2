@@ -4,7 +4,7 @@ The brand book for AGS | Astrology Grammar System, version 1, 26 December 2026.
 
 ## The direction, in five lines
 
-1. **Grammar Club:** the parts of speech are a cast of characters, and AGS is their club.
+1. **Grammar Club:** astrology's own cast acts out the grammar: planets do their verbs, signs show how, houses are where.
 2. **The enemy:** phrasebook astrology, keywords with no grammar.
 3. **The voice:** a friend who corrects the sentence, never the person.
 4. **The look:** the main reference board's exact colours, with AGS's own cast:
@@ -13,21 +13,23 @@ The brand book for AGS | Astrology Grammar System, version 1, 26 December 2026.
    - Deep purple #8F69AF, Sky #9FBBDA and Red #F14141, used small.
 
    Type is Bricolage Grotesque, and the characters are hand-drawn.
-5. **The signature:** brackets that parse every sentence, and Parsley, the bar with a face.
+5. **The signature:** brackets that parse every sentence, and an illustration library where every picture teaches the system.
 
 ## What's here
 
 | Path | What it is |
 | --- | --- |
-| `kit/index.html` | The whole kit as one page. Open it in a browser; it needs the `kit/illos` folder next to it. |
+| `kit/index.html` | The whole kit as one page: open it in a browser. The illustration library and the icons are built into it. |
 | `book/` | The brand book chapters: reading notes and territories, goal, enemy, voice and stylebook, type, images, illustration and layout, the brand prompt, and the assumptions and open questions. |
 | `copy-bank.md` | Taglines, bios, hooks, calls to engage, hot takes, sample posts, the welcome email, YouTube titles, replies, rewrites and the on-brand checklist. |
 | `brand-prompt.txt` | The brand in one prompt, under 600 words, for future threads. |
 | `tokens.json` | Colours, themes, measured contrast, fonts, type scale, spacing and line weights. |
 | `contrast.json` | Every colour pair's WCAG contrast ratio. |
 | `marks/` | Logo lockups (light and dark), the lowercase option, avatars (Purple, Chartreuse, Oxblood, Oat) and the bar, all outlined to paths. |
-| `glyphs/` | The AGS glyph set: 41 SVG glyphs, `sprite.svg` and `glyphs.json`. |
-| `illustrations/` | The cast (Parsley, the Verb, the Modifier, the Context, the Connector), the dictionary, the stamp, two patterns and six stickers. |
+| `glyphs/` | The AGS glyph set: 62 symbols (planets, signs, 23 aspects, angles, points, elements, modes, retrograde), `sprite.svg` and `glyphs.json`. |
+| `assets/illustrations/` | 90 illustrations in 10 sets (scenes, planets, signs, aspects, houses, angles, points, elements, modes, techniques), plus stickers and patterns, each as `<name>--chartreuse/purple/sky/mono.svg`. |
+| `assets/icons/` | `basic/` (48 everyday icons), `houses/` (the twelve houses), `symbols/` (every glyph, plain and `--tile`). |
+| `library/` | The sources: `STYLE.md` (the illustration rules), `src/` (one template per illustration, colours as tokens), `src-icons/`, and `tools/build.cjs`, which rebuilds every colourway (`node library/tools/build.cjs --contact`). |
 
 ## Rules that matter most
 

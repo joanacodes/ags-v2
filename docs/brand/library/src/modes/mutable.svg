@@ -1,0 +1,30 @@
+<svg viewBox="0 0 240 240" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- sky dots -->
+  <g fill="#K#">
+    <circle cx="40" cy="62" r="1.8"/><circle cx="64" cy="34" r="1.4"/><circle cx="156" cy="40" r="1.8"/><circle cx="206" cy="70" r="1.4"/>
+  </g>
+  <path d="M112 30v12M106 36h12" stroke="#K#" stroke-width="1.75"/>
+  <!-- the branch, and its leaves -->
+  <path d="M176 156 C182 142 188 132 198 124" stroke="#K#" stroke-width="2.5"/>
+  <path d="M198 124 C200 110 212 104 222 106 C220 118 208 126 198 124 Z" fill="#C#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M60 178 C56 190 60 200 68 206 C72 196 70 186 60 178 Z" fill="#B#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M24 170 C80 166 150 160 206 148 C212 147 216 150 214 154 C150 168 80 178 24 180 Z" fill="#D#" stroke="#K#" stroke-width="2.5"/>
+  <!-- the chameleon, already changing its colours -->
+  <path d="M170 134 C186 138 194 154 188 168 C182 180 166 180 164 170 C162 162 172 158 176 164" stroke="#K#" stroke-width="8"/>
+  <path d="M170 134 C186 138 194 154 188 168 C182 180 166 180 164 170 C162 162 172 158 176 164" stroke="#A#" stroke-width="4.5"/>
+  <path d="M88 146 L84 161 M100 148 L104 160 M146 144 L142 155 M158 142 L162 153" stroke="#K#" stroke-width="2.5"/>
+  <ellipse cx="82" cy="162.5" rx="5" ry="3" fill="#K#"/>
+  <ellipse cx="105" cy="160.5" rx="5" ry="3" fill="#K#"/>
+  <ellipse cx="140" cy="156" rx="5" ry="3" fill="#K#"/>
+  <ellipse cx="163" cy="153.5" rx="5" ry="3" fill="#K#"/>
+  <path d="M46 128 C46 114 58 102 74 100 C78 92 84 88 90 92 C102 88 120 86 136 88 C162 92 176 108 174 128 C173 138 166 144 156 144 L96 148 C86 148 80 144 74 140 C64 140 50 138 46 128 Z" fill="#A#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M123 92 C119 106 119 128 123 144 L131 143.5 C127 128 127 106 131 91 Z M145 95 C142 108 142 126 145 141.5 L152 141 C149 126 149 110 152 97.5 Z" fill="#C#" stroke="#K#" stroke-width="1.75"/>
+  <path d="M96 98 q14 -6 26 -6" stroke="#K#" stroke-width="1.75"/>
+  <!-- face: a turret eye, a long smile -->
+  <circle cx="68" cy="112" r="8.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+  <circle cx="65" cy="112" r="2.8" fill="#K#"/>
+  <path d="M49 130 C57 134 67 134 77 130" stroke="#K#" stroke-width="2"/>
+  <!-- mode badge: mutable, a wave -->
+  <circle cx="104" cy="122" r="11" fill="#W#" stroke="#K#" stroke-width="2"/>
+  <path d="M97.5 122 C99.5 117.5 102 117.5 104 122 C106 126.5 108.5 126.5 110.5 122" stroke="#K#" stroke-width="1.75"/>
+</svg>

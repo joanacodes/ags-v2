@@ -44,7 +44,7 @@ LOOK
   - Small text is always Oxblood. Never Chartreuse, Purple or Sky text on Oat or Cream.
 - Fonts: Bricolage Grotesque (ExtraBold for headlines and logo, Regular for text), JetBrains Mono for tags and notation.
 - Layout: rounded tiles, one tight headline, small logo bottom left.
-- Illustration: hand-drawn characters, thick Oxblood outlines, flat fills, closed happy eyes, noodle limbs, white die-cut edges on coloured tiles. Cast: Parsley (the bar as a character), Verb, Modifier, Context, Connector.
+- Illustration: astrology only, thin Oxblood lines, flat fills. Planets act out their verbs; signs show their mode; houses are rooms; aspects are two planets working together. Four colourways.
 - Photos: bright daylight, plain colourful backgrounds, consenting adults, props in the palette.
 
 Before finishing: does every line parse? Could any astrology account have posted it? If so, rewrite.

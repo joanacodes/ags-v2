@@ -4,286 +4,551 @@
     "name": "Sun",
     "category": "planet",
     "grammarRole": "Verb",
-    "unicode": "U+2609"
+    "unicode": "U+2609",
+    "conventional": true
   },
   {
     "id": "planet-moon",
     "name": "Moon",
     "category": "planet",
     "grammarRole": "Verb",
-    "unicode": "U+263D"
+    "unicode": "U+263D",
+    "conventional": true
   },
   {
     "id": "planet-mercury",
     "name": "Mercury",
     "category": "planet",
     "grammarRole": "Verb",
-    "unicode": "U+263F"
+    "unicode": "U+263F",
+    "conventional": true
   },
   {
     "id": "planet-venus",
     "name": "Venus",
     "category": "planet",
     "grammarRole": "Verb",
-    "unicode": "U+2640"
+    "unicode": "U+2640",
+    "conventional": true
   },
   {
     "id": "planet-mars",
     "name": "Mars",
     "category": "planet",
     "grammarRole": "Verb",
-    "unicode": "U+2642"
+    "unicode": "U+2642",
+    "conventional": true
   },
   {
     "id": "planet-jupiter",
     "name": "Jupiter",
     "category": "planet",
     "grammarRole": "Verb",
-    "unicode": "U+2643"
+    "unicode": "U+2643",
+    "conventional": true
   },
   {
     "id": "planet-saturn",
     "name": "Saturn",
     "category": "planet",
     "grammarRole": "Verb",
-    "unicode": "U+2644"
+    "unicode": "U+2644",
+    "conventional": true
   },
   {
     "id": "planet-uranus",
     "name": "Uranus",
     "category": "planet",
     "grammarRole": "Verb",
-    "unicode": "U+2645"
+    "unicode": "U+2645",
+    "conventional": true
   },
   {
     "id": "planet-neptune",
     "name": "Neptune",
     "category": "planet",
     "grammarRole": "Verb",
-    "unicode": "U+2646"
+    "unicode": "U+2646",
+    "conventional": true
   },
   {
     "id": "planet-pluto",
     "name": "Pluto",
     "category": "planet",
     "grammarRole": "Verb",
-    "unicode": "U+2BD3"
+    "unicode": "U+2BD3",
+    "conventional": true
   },
   {
     "id": "sign-aries",
     "name": "Aries",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+2648"
+    "unicode": "U+2648",
+    "conventional": true
   },
   {
     "id": "sign-taurus",
     "name": "Taurus",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+2649"
+    "unicode": "U+2649",
+    "conventional": true
   },
   {
     "id": "sign-gemini",
     "name": "Gemini",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+264A"
+    "unicode": "U+264A",
+    "conventional": true
   },
   {
     "id": "sign-cancer",
     "name": "Cancer",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+264B"
+    "unicode": "U+264B",
+    "conventional": true
   },
   {
     "id": "sign-leo",
     "name": "Leo",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+264C"
+    "unicode": "U+264C",
+    "conventional": true
   },
   {
     "id": "sign-virgo",
     "name": "Virgo",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+264D"
+    "unicode": "U+264D",
+    "conventional": true
   },
   {
     "id": "sign-libra",
     "name": "Libra",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+264E"
+    "unicode": "U+264E",
+    "conventional": true
   },
   {
     "id": "sign-scorpio",
     "name": "Scorpio",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+264F"
+    "unicode": "U+264F",
+    "conventional": true
   },
   {
     "id": "sign-sagittarius",
     "name": "Sagittarius",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+2650"
+    "unicode": "U+2650",
+    "conventional": true
   },
   {
     "id": "sign-capricorn",
     "name": "Capricorn",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+2651"
+    "unicode": "U+2651",
+    "conventional": true
   },
   {
     "id": "sign-aquarius",
     "name": "Aquarius",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+2652"
+    "unicode": "U+2652",
+    "conventional": true
   },
   {
     "id": "sign-pisces",
     "name": "Pisces",
     "category": "sign",
     "grammarRole": "Modifier",
-    "unicode": "U+2653"
+    "unicode": "U+2653",
+    "conventional": true
+  },
+  {
+    "id": "element-fire",
+    "name": "Fire",
+    "category": "element",
+    "grammarRole": "Modifier",
+    "unicode": "U+1F702",
+    "conventional": true
+  },
+  {
+    "id": "element-earth",
+    "name": "Earth",
+    "category": "element",
+    "grammarRole": "Modifier",
+    "unicode": "U+1F703",
+    "conventional": true
+  },
+  {
+    "id": "element-air",
+    "name": "Air",
+    "category": "element",
+    "grammarRole": "Modifier",
+    "unicode": "U+1F701",
+    "conventional": true
+  },
+  {
+    "id": "element-water",
+    "name": "Water",
+    "category": "element",
+    "grammarRole": "Modifier",
+    "unicode": "U+1F704",
+    "conventional": true
+  },
+  {
+    "id": "mode-cardinal",
+    "name": "Cardinal",
+    "category": "mode",
+    "grammarRole": "Modifier",
+    "unicode": null,
+    "conventional": false
+  },
+  {
+    "id": "mode-fixed",
+    "name": "Fixed",
+    "category": "mode",
+    "grammarRole": "Modifier",
+    "unicode": null,
+    "conventional": false
+  },
+  {
+    "id": "mode-mutable",
+    "name": "Mutable",
+    "category": "mode",
+    "grammarRole": "Modifier",
+    "unicode": null,
+    "conventional": false
   },
   {
     "id": "aspect-conjunction",
     "name": "Conjunction",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": "U+260C"
+    "unicode": "U+260C",
+    "conventional": true,
+    "angle": 0
   },
   {
     "id": "aspect-opposition",
     "name": "Opposition",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": "U+260D"
+    "unicode": "U+260D",
+    "conventional": true,
+    "angle": 180
   },
   {
     "id": "aspect-trine",
     "name": "Trine",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": "U+25B3"
+    "unicode": "U+25B3",
+    "conventional": true,
+    "angle": 120
   },
   {
     "id": "aspect-square",
     "name": "Square",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": "U+25A1"
+    "unicode": "U+25A1",
+    "conventional": true,
+    "angle": 90
   },
   {
     "id": "aspect-sextile",
     "name": "Sextile",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": "U+26B9"
+    "unicode": "U+26B9",
+    "conventional": true,
+    "angle": 60
   },
   {
     "id": "aspect-quincunx",
     "name": "Quincunx",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": "U+26BB"
+    "unicode": "U+26BB",
+    "conventional": true,
+    "angle": 150
   },
   {
     "id": "aspect-semisextile",
     "name": "Semisextile",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": "U+26BA"
+    "unicode": "U+26BA",
+    "conventional": true,
+    "angle": 30,
+    "aliases": [
+      {
+        "id": "aspect-duodecile",
+        "name": "Duodecile",
+        "basis": "No angle in the AGS library; its name means 1/12 of the circle (30°), the library's own harmonic naming (undecile 1/11, tredecile 1/13, quattuordecile 1/14) and common usage agree. Inferred alias."
+      }
+    ]
   },
   {
     "id": "aspect-semisquare",
     "name": "Semisquare",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": "U+2220"
+    "unicode": "U+2220",
+    "conventional": true,
+    "angle": 45
   },
   {
     "id": "aspect-sesquiquadrate",
     "name": "Sesquiquadrate",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": "U+26BC"
+    "unicode": "U+26BC",
+    "conventional": true,
+    "angle": 135
   },
   {
     "id": "aspect-quintile",
     "name": "Quintile",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": null
+    "unicode": null,
+    "conventional": true,
+    "angle": 72,
+    "aliases": [
+      {
+        "id": "aspect-pentile",
+        "name": "Pentile",
+        "basis": "AGS library pentile_family: pentile = 72°, the quintile angle."
+      }
+    ]
   },
   {
     "id": "aspect-biquintile",
     "name": "Biquintile",
     "category": "aspect",
     "grammarRole": "Connector",
-    "unicode": null
+    "unicode": null,
+    "conventional": true,
+    "angle": 144,
+    "aliases": [
+      {
+        "id": "aspect-bipentile",
+        "name": "Bipentile",
+        "basis": "AGS library pentile_family: bipentile = 144°, the biquintile angle."
+      }
+    ]
+  },
+  {
+    "id": "aspect-septile",
+    "name": "Septile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "S7",
+    "angle": 51.428
+  },
+  {
+    "id": "aspect-biseptile",
+    "name": "Biseptile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "bS7",
+    "angle": 102.857
+  },
+  {
+    "id": "aspect-triseptile",
+    "name": "Triseptile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "tS7",
+    "angle": 154.286
+  },
+  {
+    "id": "aspect-novemseptile",
+    "name": "Novemseptile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "nS7",
+    "angle": null
+  },
+  {
+    "id": "aspect-novile",
+    "name": "Novile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "N9",
+    "angle": 40
+  },
+  {
+    "id": "aspect-binovile",
+    "name": "Binovile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "bN9",
+    "angle": 80
+  },
+  {
+    "id": "aspect-decile",
+    "name": "Decile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "D10",
+    "angle": null
+  },
+  {
+    "id": "aspect-undecile",
+    "name": "Undecile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "U11",
+    "angle": 32.727
+  },
+  {
+    "id": "aspect-tredecile",
+    "name": "Tredecile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "T13",
+    "angle": 27.692
+  },
+  {
+    "id": "aspect-quattuordecile",
+    "name": "Quattuordecile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "Q14",
+    "angle": 25.714
+  },
+  {
+    "id": "aspect-quindecile",
+    "name": "Quindecile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "Q15",
+    "angle": null
+  },
+  {
+    "id": "aspect-vigintile",
+    "name": "Vigintile",
+    "category": "aspect",
+    "grammarRole": "Connector",
+    "unicode": null,
+    "conventional": false,
+    "label": "V20",
+    "angle": null
   },
   {
     "id": "angle-asc",
     "name": "Ascendant",
     "category": "angle",
     "grammarRole": "Frame",
-    "unicode": null
+    "unicode": null,
+    "conventional": true
   },
   {
     "id": "angle-dsc",
     "name": "Descendant",
     "category": "angle",
     "grammarRole": "Frame",
-    "unicode": null
+    "unicode": null,
+    "conventional": true
   },
   {
     "id": "angle-mc",
     "name": "Midheaven",
     "category": "angle",
     "grammarRole": "Frame",
-    "unicode": null
+    "unicode": null,
+    "conventional": true
   },
   {
     "id": "angle-ic",
     "name": "Imum Coeli",
     "category": "angle",
     "grammarRole": "Frame",
-    "unicode": null
+    "unicode": null,
+    "conventional": true
+  },
+  {
+    "id": "angle-vertex",
+    "name": "Vertex",
+    "category": "angle",
+    "grammarRole": "Frame",
+    "unicode": null,
+    "conventional": true
   },
   {
     "id": "point-north-node",
     "name": "North Node",
     "category": "point",
     "grammarRole": "Direction",
-    "unicode": "U+260A"
+    "unicode": "U+260A",
+    "conventional": true
   },
   {
     "id": "point-south-node",
     "name": "South Node",
     "category": "point",
     "grammarRole": "Direction",
-    "unicode": "U+260B"
+    "unicode": "U+260B",
+    "conventional": true
   },
   {
     "id": "point-chiron",
     "name": "Chiron",
     "category": "point",
     "grammarRole": "Point",
-    "unicode": "U+26B7"
+    "unicode": "U+26B7",
+    "conventional": true
   },
   {
     "id": "point-lilith",
     "name": "Black Moon Lilith",
     "category": "point",
     "grammarRole": "Point",
-    "unicode": "U+26B8"
+    "unicode": "U+26B8",
+    "conventional": true
+  },
+  {
+    "id": "marker-retrograde",
+    "name": "Retrograde",
+    "category": "marker",
+    "grammarRole": "Condition",
+    "unicode": "U+211E",
+    "conventional": true
   }
 ]

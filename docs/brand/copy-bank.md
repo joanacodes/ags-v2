@@ -11,7 +11,6 @@ Sections: 1 Taglines · 2 Bios · 3 Hooks · 4 Calls to engage · 5 Hot takes ·
 - **Capitals.** Headlines and overlays use sentence case, like the rest of this bank: "Venus isn't love." After the bar, the plain sentence carries on in lower case: "♀︎ ♉︎ 7 | values steadily, in one-to-one partnership."
 - **Glyphs.** Glyphs are notation: left of the bar, or beside their word. Each glyph in this file carries the invisible character U+FE0E, so phones show a symbol, not an emoji. Keep it when you copy. In captions and alt text, write the words: screen readers read the Venus glyph as "female sign".
 - **Colours.** Design notes use the current palette, taken exactly from the reference: Chartreuse for verbs, Purple for modifiers, Sky for contexts, Oxblood for connectors, Red for corrections.
-- **Parsley.** The bar from the logo, drawn as a tall chartreuse capsule with a happy face. It appears in alt text and in two playful lines: hook 24 and the Homework post. It never speaks for the editor and never reads a chart.
 - **Struck lines.** Text in ~~strike-through~~ is the habit being corrected. It is never our voice.
 - **Meanings.** Sample sentences put signs and houses in plain English (Scorpio: "probing beneath the surface"). Each one was checked against the AGS definitions library on 26 December; check new ones the same way before they go out.
 - **Levels.** A1 one term · A2 one placement · B1 a placement plus a connector · B2 several placements · C1 a whole chart as a paragraph · C2 fluent, read live. [ASSUMPTION]
@@ -147,7 +146,7 @@ Thirty hooks, nine words or fewer each. They open captions and work as on-image 
 **Curiosity**
 
 23. Two people, same Venus sign, different sentences. Why?
-24. Meet Parsley: the bar between symbol and sentence.
+24. Every planet has a job. Meet the verbs.
 25. Glossary: the one word Sun-sign posts are missing.
 26. Swap one sign. Watch the whole sentence change.
 
@@ -378,7 +377,7 @@ Nine slides, 1080 × 1350. The brackets build up from slide 3 to slide 5, each n
 
 **0:26 to 0:30**
 
-- On screen: Your Venus has a sentence too. Then the end card: the AGS| mark and "Astrology, parsed." The bar in the mark turns into Parsley and smiles.
+- On screen: Your Venus has a sentence too. Then the end card: the AGS| mark and "Astrology, parsed." The bar in the mark blinks twice.
 - Voice: Your Venus has a sentence too. Write it in the comments.
 
 The voice is 71 words: about 28 seconds at a calm pace.
@@ -397,7 +396,7 @@ The voice is 71 words: about 28 seconds at a calm pace.
 
 **Alt text** (where a platform takes no alt text on video, use this as the description and switch captions on)
 
-> Animated type on a page. "Venus = love." appears, and a red pen strikes out "= love". The line is rebuilt in square brackets, one at a time. First "Venus", swiped chartreuse, with "evaluates." Then "in Taurus", swiped purple, with "steadily, to make it last." Then "in the 7th", swiped sky, with "one-to-one partnership." It ends on the Venus glyph, the Taurus glyph, 7 and a bar, then "values steadily, to make it last, in one-to-one partnership." On the end card, the bar of the AGS mark becomes Parsley, a tall chartreuse capsule with a happy face, beside "Astrology, parsed."
+> Animated type on a page. "Venus = love." appears, and a red pen strikes out "= love". The line is rebuilt in square brackets, one at a time. First "Venus", swiped chartreuse, with "evaluates." Then "in Taurus", swiped purple, with "steadily, to make it last." Then "in the 7th", swiped sky, with "one-to-one partnership." It ends on the Venus glyph, the Taurus glyph, 7 and a bar, then "values steadily, to make it last, in one-to-one partnership." On the end card, the AGS mark, its bar blinking, beside "Astrology, parsed."
 
 ### Post 4 · Single image · FIELD NOTES · B1 · No. `[000]`
 
@@ -449,8 +448,8 @@ The voice is 71 words: about 28 seconds at a calm pace.
   3. Find the context: its house says where. No birth time? Leave it out, and say so.
   4. Write the sentence.
   5. Check it with the person: what held, what didn't?
-- Example strip: [The Moon] [in Libra] [in the 11th] | regulates its needs by seeking balance, among friends and groups. The brackets are swiped chartreuse, purple and sky, and Parsley stands in as the bar.
-- Beside Parsley, small: Parsley holds the line. You write the sentence.
+- Example strip: [The Moon] [in Libra] [in the 11th] | regulates its needs by seeking balance, among friends and groups. The brackets are swiped chartreuse, purple and sky, and the chartreuse bar stands between the notation and the sentence.
+- Beside the strip, small: the Moon from the AGS illustration library.
 - Round stamp: Practised on a real person.
 - Small print: Adults only. With their OK. No names or birth data in the comments.
 
@@ -472,7 +471,7 @@ The voice is 71 words: about 28 seconds at a calm pace.
 
 **Alt text**
 
-> A worksheet headed "Homework: parse a friend's Moon (ask first)." It lists five steps with tick boxes. Find the verb: the Moon, which regulates needs and feelings. Find the modifier, its sign. Find the context, its house. Write the sentence. Check it with the person. The example reads "The Moon", "in Libra" and "in the 11th" in square brackets, then a bar, then "regulates its needs by seeking balance, among friends and groups." The bar is Parsley, a tall chartreuse capsule with a happy face. Beside it: "Parsley holds the line. You write the sentence." A round stamp reads "Practised on a real person."
+> A worksheet headed "Homework: parse a friend's Moon (ask first)." It lists five steps with tick boxes. Find the verb: the Moon, which regulates needs and feelings. Find the modifier, its sign. Find the context, its house. Write the sentence. Check it with the person. The example reads "The Moon", "in Libra" and "in the 11th" in square brackets, then a bar, then "regulates its needs by seeking balance, among friends and groups." Beside the strip, the Moon from the AGS illustration library. A round stamp reads "Practised on a real person."
 
 ## 7. Welcome email for The Proof
 
@@ -602,7 +601,6 @@ Ten questions. Every answer should be yes.
 - "Sun sign" takes a capital S, like every planet; the brand book now does the same.
 - [ASSUMPTION] After the bar, the plain sentence carries on in lower case, as in the thread's own example.
 - [ASSUMPTION] "Astrology, parsed." is the tagline everywhere; "Read the whole sentence." stays as the closing instruction of lessons and of the welcome email.
-- [ASSUMPTION] Parsley has no voice in this bank: it stands in as the bar, holds the red pen, and smiles.
 - [ASSUMPTION] The hashtags are placeholders until the strategy step.
 - [ASSUMPTION] The reel uses the editor's voice, and the face is optional.
 - [ASSUMPTION] The Proof goes out weekly, as the brand book's arc says.

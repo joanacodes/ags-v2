@@ -130,7 +130,6 @@ colour, practise (the verb), organise, centre.
 | What | Recommended | Other options |
 | --- | --- | --- |
 | Readers | **readers** (it's a magazine) | parsers, classmates |
-| The mascot | **Parsley**: the bar from the name, drawn as a character. The one who parses. [ASSUMPTION] | Barry (the bar), Dash, Cursor |
 | Practice sessions | **Conversation Class** (people practise speaking astrology on real charts, with consent) | Parse Night, Office Hours |
 | The future club | **Fluency Club** | AGS Society, The Reading Room |
 | The newsletter | **The Proof**: a printer's proof, and the evidence | Margin Notes, Fluent |
@@ -158,13 +157,3 @@ What each recurring format is:
 - **Section tags:** PARSE THIS · RED PEN · FALSE FRIENDS · CONJUGATE · FIELD NOTES · HOMEWORK · GLOSSARY · HOT TAKE.
 - **Editor's letter:** opens the newsletter in the first person, and ends with one thing to try this week.
 - **Sign-off:** "Read the whole sentence. The editor." It becomes your first name once you've decided on it.
-
-## Parsley, the mascot
-
-- **Who:** the bar from "AGS | Astrology Grammar System", drawn as a tall chartreuse capsule with a happy face and noodle limbs.
-- **What Parsley does:** holds the red pen, points at the word that matters, sits on a bracket, stamps finished homework. Parsley stands where the bar would stand: between notation and the sentence.
-- **What Parsley never does:**
-  - speak for you, or sign anything;
-  - give readings or opinions;
-  - appear in a post about a real person's chart.
-- **How often:** about one post in three. Parsley is the host's sidekick, not the host.

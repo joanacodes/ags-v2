@@ -51,7 +51,7 @@ Keep a log of every found image, with the link and its licence.
 
 1. **Brighten it.** Lift exposure a little, keep the whites clean, and warm the white balance slightly. No grain, no fade.
 2. **Pull it into the palette.** Nudge the background towards Sky, Purple or Chartreuse, and keep the shadows warm, towards Oxblood #340404.
-3. **Add one AGS thing.** A Parsley sticker with a white die-cut edge, a bracketed phrase, or one red-pen circle. Only one.
+3. **Add one AGS thing.** A sticker from the kit, a bracketed phrase, or one red-pen circle. Only one.
 
 ## Illustrations
 
@@ -59,29 +59,46 @@ Keep a log of every found image, with the link and its licence.
 
 | | Rule |
 | --- | --- |
-| **Line** | A thick Oxblood outline, about 3% of the artboard's width, with round caps and joins. Lines wobble a little: drawn by hand, never ruled. Glyphs: a 2.0 stroke on a 24 grid. Diagrams: 5 px lines on a 1080 px canvas. |
-| **Characters** | Simple bodies, noodle arms and legs that end in round hands and feet, and faces of two closed happy eyes and a small smile. One idea per character. |
-| **Fills** | Flat palette colours only: Cream for bodies; Chartreuse, Purple and Sky for roles; Deep purple for small accents; Red for the pen. No gradients, no shading, at most a solid Oxblood shadow under the feet. |
-| **Stickers** | On a coloured tile, a character gets a white die-cut edge, like a sticker. |
-| **Accents** | Small bursts, asterisks, motion dashes and square brackets, in Oxblood or Red. |
-| **Detail** | Low: a spot illustration must still read at 96 px. |
-| **Cropping** | Characters may peek in from a tile's edge. They never cover the headline. |
+| **Subject** | Astrology itself, always. The planets, the signs, the houses, the aspects, the angles and the techniques, drawn so that each picture teaches what the thing does. |
+| **Meaning** | Every idea comes from the AGS definitions library. Each planet acts out its verb: the Sun organizes, the Moon regulates, Mercury processes, Venus evaluates, Mars initiates, Jupiter expands, Saturn establishes structure, Uranus innovates, Neptune imagines, Pluto transforms. Signs show their mode, and never a stereotype. |
+| **Line** | Thin Oxblood outlines: 2.5 on a 240-unit canvas (about 1%), details 1.5 to 2, never more than 3. Smooth, confident, gently hand-drawn. |
+| **Fills** | Flat colours from the palette only. No gradients, no shading, no glitter, no sparkles. |
+| **Characters** | Planets are round, with a small glyph badge, a simple face, thin arms with round hands and short legs. Sign emblems use the same friendly face. People are adults, simple, and never recognisable. |
+| **Stars** | Only small dots and tiny plus marks. |
+| **Detail** | Every illustration still reads at 64 px. |
 
-### The cast
+### Four colourways
 
-| Character | What it is | Colour | What it does |
-| --- | --- | --- | --- |
-| **Parsley** | The bar from the name, as a tall capsule with a face | Chartreuse | The host's sidekick: holds the red pen, points, sits on brackets, stamps homework |
-| **The Verb** | A planet: a round body always in motion | Chartreuse | Runs, carries, pushes a cart: planets act |
-| **The Modifier** | A sign: a character with a changing accessory | Purple | Changes hats, scarves and glasses: how, never what |
-| **The Context** | A house: a little house on legs | Sky | Where the action happens |
-| **The Connector** | An aspect: a stretchy noodle | Oxblood | Holds two characters' hands and says how they relate |
+Every illustration comes in four colourways, made automatically from one drawing:
+- **Chartreuse:** chartreuse body, purple and sky accents.
+- **Purple:** purple body, chartreuse and sky accents.
+- **Sky:** sky body, chartreuse and purple accents.
+- **Mono:** oxblood line on cream and oat only, for quiet pages and print.
 
-The cast is AGS's own. Like your reference, it's doodled and joyful, but nothing is copied from it: no character, wordmark, product or line.
+Planets default to Chartreuse (they're verbs), signs to Purple (modifiers) and houses to Sky (contexts). Any colourway works on any tile as long as the body and the tile differ.
+
+### The library
+
+| Set | What's in it |
+| --- | --- |
+| **Planets** | The ten planets, each acting out its verb, plus retrograde: a planet walking backwards to review, not reverse. |
+| **Signs** | The twelve emblems (the ram, the bull, the twins and the rest), each acting out a mode from the library. |
+| **Aspects** | Eleven aspects, drawn as two planets working something out together, from the conjunction's tandem to the square's shared push. |
+| **Angles and points** | The ascendant, descendant, midheaven, IC and vertex as horizon scenes; the nodes, Chiron and Lilith. |
+| **Elements and modes** | Fire, earth, air and water; cardinal, fixed and mutable. |
+| **Houses** | Twelve rooms, one series: the context where each planet acts. |
+| **Techniques** | Synastry, composite, transits, returns, progressions, solar arc, profections, lunations and eclipses. |
+| **Scenes** | Life with AGS: reading a chart, practising with a friend (with their OK), the red pen on a horoscope, the blind test, The Proof, Conversation Class. |
+
+### Icons
+
+- **Basic icons:** a simple, classic set for menus, buttons and posts. 24-unit grid, 2-unit stroke, round caps.
+- **House icons:** the twelve houses as plain pictograms.
+- **Symbol icons:** every astrology symbol in the AGS library, from the AGS glyph set, as plain lines or on a round tile in its role colour.
 
 ### The glyph set
 
-It has every planet, sign, aspect, angle and point the method uses, drawn in one hand, as SVG files and one sprite.
+It holds every planet, sign, aspect, angle, point, element and mode the method uses, drawn in one hand, as SVG files and one sprite.
 - Graphics always use these glyphs, never a font's and never an emoji.
 - One piece never mixes glyph sources.
 - A glyph is as tall as the capital letters next to it.
@@ -102,16 +119,16 @@ It has every planet, sign, aspect, angle and point the method uses, drawn in one
   4. Write the sentence.
   5. Check it with the person.
 
-  The "Practised on a real person" stamp goes at the end.
+  The "Practised" sticker goes at the end.
 
-The old woodcut-family symbols (35 symbols and 25 myths in 8 print styles) can still appear as found art on a single tile. Diagrams and small sizes always use the new glyph set.
+The old woodcut-family symbols (35 symbols and 25 myths in 8 print styles) can still appear as found art on a single tile.
 
 ## Layout
 
 - **The board:** an Oat ground, the logo big at the top, then tiles in a three-column grid with rounded corners (about 7% of a tile's width) and even gutters. Tiles alternate colour, photo and Cream.
 - **Posts** (1080 × 1350): 80 px margins. One headline, set tight, near the top or the middle. The small logo bottom left, a short line bottom right ("Astrology, parsed." or the level tag). A character or one photo fills the rest.
 - **Stories and reel covers** (1080 × 1920): 80 px side margins. Keep the top and bottom bands clear of text, as given in the profile kit.
-- **YouTube thumbnails** (1280 × 720): four words or fewer, on the left half. You or Parsley on the right.
+- **YouTube thumbnails** (1280 × 720): four words or fewer, on the left half. You, or a planet from the library, on the right.
 
 ### Magazine furniture, as design
 
@@ -123,6 +140,6 @@ The old woodcut-family symbols (35 symbols and 25 myths in 8 print styles) can s
 
 ## Motion and sound
 
-- **How things enter:** like a hand-drawn page coming alive. Brackets snap around words one by one, red-pen strokes draw themselves on, and Parsley hops in from the edge with one small bounce.
-- **How fast:** quick and light: 200 to 400 ms per move, easing out, one movement at a time. Only Parsley bounces.
+- **How things enter:** like a hand-drawn page coming alive. Brackets snap around words one by one, red-pen strokes draw themselves on, and a planet hops in from the edge with one small bounce.
+- **How fast:** quick and light: 200 to 400 ms per move, easing out, one movement at a time. Only characters bounce, and only once.
 - **What it sounds like:** pencil and paper, plus one small "pop" when a bracket snaps shut. No whooshes and no mystical chimes. Music, if any, is light and stays low.

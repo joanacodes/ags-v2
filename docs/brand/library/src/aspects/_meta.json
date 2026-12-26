@@ -1,0 +1,13 @@
+{
+ "conjunction": {"title": "Conjunction co-activates", "caption": "Two planets overlap and sing from one songbook: a conjunction fuses two functions into one shared process.", "symbol": "aspect-conjunction", "role": "connector"},
+ "opposition": {"title": "Opposition balances", "caption": "Two planets sit at the two ends of a level see-saw: an opposition relates two functions through polarity, awareness and balance.", "symbol": "aspect-opposition", "role": "connector"},
+ "square": {"title": "Square activates", "caption": "Two planets push one heavy block on two faces set at a right angle, and it slides: a square turns friction into development.", "symbol": "aspect-square", "role": "connector"},
+ "trine": {"title": "Trine facilitates", "caption": "Three planets pass a ball around a triangle in one easy loop: a trine relates functions through facilitative flow.", "symbol": "aspect-trine", "role": "connector"},
+ "sextile": {"title": "Sextile cooperates", "caption": "One planet holds a door open onto the sky while the other steps through: a sextile is opportunity met with cooperation.", "symbol": "aspect-sextile", "role": "connector"},
+ "quincunx": {"title": "Quincunx recalibrates", "caption": "Two planets straighten a crooked picture together: a quincunx relates functions through adjustment and realignment.", "symbol": "aspect-quincunx", "role": "connector"},
+ "semisextile": {"title": "Semisextile coordinates", "caption": "Two neighbours share a bench and one shuffles over: a semisextile is adjacent adjustment and subtle coordination.", "symbol": "aspect-semisextile", "role": "connector"},
+ "semisquare": {"title": "Semisquare refines", "caption": "One planet holds the gear while the other tightens its bolt: a semisquare is localized tension and incremental correction.", "symbol": "aspect-semisquare", "role": "connector"},
+ "sesquiquadrate": {"title": "Sesquiquadrate restructures", "caption": "Two planets rebuild a wobbly block tower together: a sesquiquadrate is compound tension resolved by adaptive restructuring.", "symbol": "aspect-sesquiquadrate", "role": "connector"},
+ "quintile": {"title": "Quintile organizes", "caption": "Two planets paint a repeating five-sided pattern on a wall: a quintile relates functions through creative organization.", "symbol": "aspect-quintile", "role": "connector"},
+ "biquintile": {"title": "Biquintile integrates", "caption": "Two planets fit the last puzzle pieces so whole circles appear: a biquintile integrates parts into a higher-order pattern.", "symbol": "aspect-biquintile", "role": "connector"}
+}

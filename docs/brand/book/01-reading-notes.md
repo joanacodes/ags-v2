@@ -62,11 +62,11 @@
   - the logo bottom left and a short line bottom right;
   - characters that peek in from a tile's edge.
 - **Texture:** flat colour, no gradients, no shading.
-- **Illustration:** loose, hand-drawn characters with thick oxblood outlines, flat fills and closed happy eyes. Noodle limbs. Small bursts and asterisks. A white die-cut edge when a character sits on a coloured tile, like a sticker.
+- **Illustration:** loose, hand-drawn characters with oxblood outlines, flat fills and closed happy eyes. Noodle limbs. Small bursts and asterisks. A white die-cut edge when a character sits on a coloured tile, like a sticker.
 - **Photos:** bright daylight, a plain sky behind a laughing person, and products in the palette's colours.
 - **Mood:** joyful and sure of itself.
 - **What I keep:** all of the above as a *genre*: the palette, the type style, the drawing style, the tile layout, the peeking characters, and the square brackets ("Not Just [Sips] Gifts"). AGS's own sentence patterns already use brackets: "Venus evaluates [domain]".
-- **Not kept:** its mascot, its wordmark, its products and its words. AGS has its own cast (below).
+- **Not kept:** its mascot, its wordmark, its products and its words. AGS draws its own: astrology's planets, signs, houses and aspects.
 
 ### 2. "reasons to follow (or unfollow) me"
 
@@ -112,10 +112,10 @@
 
 ### A. Grammar Club (chosen)
 
-- **The idea:** the parts of speech are a cast of characters, and AGS is their club. The Verb is always doing something. The Modifier changes hats. The Context is a little house. The Connector holds hands. Parsley, the bar from the name, is the host. It reads like a grammar book drawn for adults, and every post still teaches the system.
+- **The idea:** astrology's own cast acts out the grammar. Each planet does its verb: the Sun organizes, Venus evaluates, Saturn builds. The signs show how, the houses are the rooms where it happens, and the aspects are two planets working something out together. It reads like a grammar book drawn for adults, and every picture teaches the system.
 - **Palette, exactly the reference's:** Oat #F1EAE0, Cream #FFF3E7, Oxblood #340404, Chartreuse #D7DC38, Purple #C4BBFE, Deep purple #8F69AF, Sky #9FBBDA, Red #F14141.
 - **Fonts:** Bricolage Grotesque ExtraBold for the logo and headlines, Bricolage for text, JetBrains Mono for notation.
-- **Sample post:** a chartreuse tile with Parsley peeking in from the top. The headline reads "Venus isn't love. She's a [verb]." The word "love" is struck through in red, and the bracketed word is in deep purple.
+- **Sample post:** a cream tile with Venus inspecting a gem through a magnifying glass. The headline reads "Venus isn't love. She [evaluates]." The word "love" is struck through in red, and the bracketed word is in deep purple.
 
 ### B. Red Pen
 
@@ -135,13 +135,13 @@
 ### Why Grammar Club
 
 You chose its world: the colours, the drawings and the type of your main reference. It also suits AGS on four counts:
-- **It makes the method visible.** Every character is a part of speech, coloured by its role, so the posts quietly teach the grammar.
+- **It makes the method visible.** Every planet acts out its verb, coloured by its role, so the pictures quietly teach the grammar.
 - **It's the playfulness first.** You said that's the first thing people should buy into.
 - **It's a club from day one.** That points straight at the arc: magazine, then newsletter, then Fluency Club.
-- **It keeps the enemy in view.** The red pen still strikes the phrasebook line, now held by Parsley.
+- **It keeps the enemy in view.** The red pen still strikes the phrasebook line.
 
 It takes the best pieces of the other two:
 - from B, the red pen and the corrections format;
-- from C, the bar between notation and a sentence, now with a face.
+- from C, the bar between notation and a sentence.
 
 B and C are kept in the appendix.

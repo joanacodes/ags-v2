@@ -1,0 +1,24 @@
+<svg viewBox="0 0 240 240" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- sky dots -->
+  <g fill="#K#">
+    <circle cx="40" cy="62" r="1.8"/><circle cx="66" cy="34" r="1.4"/><circle cx="182" cy="40" r="1.8"/><circle cx="208" cy="96" r="1.4"/>
+  </g>
+  <path d="M160 18v12M154 24h12" stroke="#K#" stroke-width="1.75"/>
+  <!-- the water -->
+  <path d="M24 186 q11 -6 22 0 t22 0 t22 0 t22 0 t22 0 t22 0 t22 0 t22 0 t22 0" stroke="#K#" stroke-width="2"/>
+  <!-- setting off: motion behind it -->
+  <path d="M22 146 h18 M28 158 h14 M22 170 h16" stroke="#K#" stroke-width="2"/>
+  <!-- the boat -->
+  <path d="M50 160 H196 C188 176 176 188 156 190 H82 C66 188 56 176 50 160 Z" fill="#B#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M60 170 H184" stroke="#K#" stroke-width="1.5"/>
+  <path d="M118 160 V40" stroke="#K#" stroke-width="2.5"/>
+  <path d="M118 40 L140 45 L118 50 Z" fill="#R#" stroke="#K#" stroke-width="2"/>
+  <path d="M114 46 V152 H62 C69 112 86 76 114 46 Z" fill="#A#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M122 58 V152 H170 C162 118 146 84 122 58 Z" fill="#W#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M80 140 q2 -16 10 -30" stroke="#K#" stroke-width="1.75"/>
+  <!-- small waves at the bow -->
+  <path d="M196 182 q8 -5 16 0 M168 196 q8 -5 16 0" stroke="#K#" stroke-width="1.75"/>
+  <!-- mode badge: cardinal, an arrow that starts -->
+  <circle cx="96" cy="124" r="11" fill="#W#" stroke="#K#" stroke-width="2"/>
+  <path d="M89.5 124 H102.5 M98 119.5 L102.5 124 L98 128.5" stroke="#K#" stroke-width="1.75"/>
+</svg>

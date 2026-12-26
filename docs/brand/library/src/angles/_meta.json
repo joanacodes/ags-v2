@@ -1,0 +1,32 @@
+{
+ "ascendant": {
+  "title": "The Ascendant orients",
+  "caption": "A door stands open on the eastern horizon as the Sun rises behind it: the Ascendant is the threshold where the chart first meets the world, the orientation from which engagement begins.",
+  "symbol": "angle-asc",
+  "role": "frame"
+ },
+ "descendant": {
+  "title": "The Descendant relates",
+  "caption": "Two chairs face each other across a small table as the Sun sets on the western horizon: the Descendant is the relational frame through which the other person is met.",
+  "symbol": "angle-dsc",
+  "role": "frame"
+ },
+ "midheaven": {
+  "title": "The Midheaven actualizes",
+  "caption": "The noon Sun stands straight above a summit flag: the Midheaven is the chart's highest point, where capacities become visible through role, responsibility and contribution.",
+  "symbol": "angle-mc",
+  "role": "frame"
+ },
+ "imum-coeli": {
+  "title": "The Imum Coeli roots",
+  "caption": "A small house sleeps under the Moon while a tree's roots spread through the ground beneath it: the IC is the chart's lowest point, the foundation of continuity, support and belonging.",
+  "symbol": "angle-ic",
+  "role": "frame"
+ },
+ "vertex": {
+  "title": "The Vertex marks encounters",
+  "caption": "Two paths cross on a patch of ground, under a round sign marked Vx: the Vertex is a derived point linked with significant meetings and receptivity, read through its sign, house and aspects rather than as fate.",
+  "symbol": "angle-vertex",
+  "role": "frame"
+ }
+}
