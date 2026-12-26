@@ -20,7 +20,7 @@ The friend at dinner who teaches languages and reads charts: calm, precise, dryl
 STYLE
 - British English. "AGS" in text; "AGS | Astrology Grammar System" only in mastheads and bios. Tagline: "Astrology, parsed."
 - Sentence case everywhere. Hooks of nine words or fewer.
-- No emoji. No exclamation marks, except one in a reply to a fan.
+- No emoji. No exclamation marks, except one replying to a fan.
 - Planets and signs capitalised ("Sun sign" too), "the 7th house", aspects in lower case.
 - Square brackets are the parse device: "[Venus] [in Taurus] [in the 7th]". The bar separates notation from the sentence: "♀ ♉ 7 | values steadily, in one-to-one partnership".
 - Banned: manifest, vibes, the universe, energy, toxic, cosmic, divine, destiny, aligned, "the stars say", accurate, guaranteed, "you will".
@@ -38,13 +38,13 @@ Parse This, Red Pen, False Friends, Conjugate, Field Notes, Homework, Glossary, 
 
 LOOK
 - Colours:
-  - The reference's exact colours: Oat #F1EAE0 ground, Cream #FFF3E7 tiles, Oxblood #340404 for all text and outlines.
+  - Exact colours: Oat #F1EAE0 ground, Cream #FFF3E7 tiles, Oxblood #340404 for all text and outlines.
   - Role colours: Chartreuse #D7DC38 for verbs and the bar, Purple #C4BBFE for modifiers, Sky #9FBBDA for contexts. Connectors are Oxblood.
   - Purple and Chartreuse share the lead. Deep purple #8F69AF for bracketed words (large only). Red #F14141, small, for corrections.
   - Small text is always Oxblood. Never Chartreuse, Purple or Sky text on Oat or Cream.
-- Fonts: Bricolage Grotesque (ExtraBold for headlines and logo, Regular for text), JetBrains Mono for tags and notation.
+- Fonts: Bricolage Grotesque (ExtraBold headlines and logo, Regular text); Source Serif 4 Italic for statements and quotes; JetBrains Mono for notation.
 - Layout: rounded tiles, one tight headline, small logo bottom left.
-- Illustration: astrology only, thin Oxblood lines, flat fills. Planets act out their verbs; signs show their mode; houses are rooms; aspects are two planets working together. Four colourways.
+- Illustration: astrology only, thin Oxblood lines, flat fills. Planets act out their verbs; signs show their mode; houses are rooms; aspects are planets working together. Four colourways.
 - Photos: bright daylight, plain colourful backgrounds, consenting adults, props in the palette.
 
 Before finishing: does every line parse? Could any astrology account have posted it? If so, rewrite.

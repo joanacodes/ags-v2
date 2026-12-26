@@ -12,14 +12,14 @@ The brand book for AGS | Astrology Grammar System, version 1, 26 December 2026.
    - Chartreuse #D7DC38 and Purple #C4BBFE in the lead;
    - Deep purple #8F69AF, Sky #9FBBDA and Red #F14141, used small.
 
-   Type is Bricolage Grotesque, and the characters are hand-drawn.
+   Type is Bricolage Grotesque, with Source Serif 4 italic for editorial lines (statements, quotes, the newsletter's name), and the illustrations are thin-line drawings.
 5. **The signature:** brackets that parse every sentence, and an illustration library where every picture teaches the system.
 
 ## What's here
 
 | Path | What it is |
 | --- | --- |
-| `kit/index.html` | The whole kit as one page: open it in a browser. The illustration library and the icons are built into it. |
+| `kit/index.html` | The whole kit as one page: open it in a browser. The illustration library and the icons are built into it. Every section ends with a notes box: inside the Claude artifact, notes save to your account as you type and a Send to Claude button sends them all; opened elsewhere, they stay on that device. |
 | `book/` | The brand book chapters: reading notes and territories, goal, enemy, voice and stylebook, type, images, illustration and layout, the brand prompt, and the assumptions and open questions. |
 | `copy-bank.md` | Taglines, bios, hooks, calls to engage, hot takes, sample posts, the welcome email, YouTube titles, replies, rewrites and the on-brand checklist. |
 | `brand-prompt.txt` | The brand in one prompt, under 600 words, for future threads. |

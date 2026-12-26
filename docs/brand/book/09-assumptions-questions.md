@@ -3,7 +3,7 @@
 1. **Grammar Club:** astrology's own cast acts out the grammar: planets do their verbs, signs show how, houses are where.
 2. **The enemy:** phrasebook astrology, keywords with no grammar.
 3. **The voice:** a friend who corrects the sentence, never the person.
-4. **The look:** your main reference's world, with AGS's own cast. Exactly its colours: oat and cream, oxblood, chartreuse and purple in the lead, deep purple, sky and a red pen. Chunky Bricolage Grotesque. Hand-drawn characters.
+4. **The look:** your main reference's world, with AGS's own cast. Exactly its colours: oat and cream, oxblood, chartreuse and purple in the lead, deep purple, sky and a red pen. Chunky Bricolage Grotesque, plus a slim serif italic for the editor's statements. Hand-drawn characters.
 5. **The signature:** brackets that parse every sentence, and an illustration library where every picture teaches the system.
 
 ## [ASSUMPTION]s
@@ -25,6 +25,7 @@
 15. The templates leave marked spaces for your own photos; no face is invented. AI images never show a face.
 16. "No birth time, no full reading": without a birth time, a planet in a sign can still be parsed, but never its house.
 17. Every meaning in the samples comes from the AGS definitions library. They were checked on 26 December, and that check changed "Venus values slowly" to "values steadily", because the library says Taurus never means slow.
+18. The serif from your Confession picture is Newsreader. Maison Tarot already uses it, and the brands never share a font, so AGS uses its closest free cousin, Source Serif 4.
 
 ## Open questions
 
@@ -40,6 +41,7 @@
 10. **The levels:** are A1 to C2 right, or are plain words (beginner, middle, fluent) friendlier?
 11. **The AGS app:** it uses Inter today. Should it move to Bricolage Grotesque so the brand and the product look the same?
 12. **Gaps in the definitions library:** five harmonic aspects (decile, duodecile, quindecile, vigintile, novemseptile) have no angle, and tredecile is defined as 1/13 of the circle (27.7°), where most astrologers mean 108°. Their icons use lettered AGS forms (S7, N9, D10…) until the library settles them.
+13. **The serif:** keep Source Serif 4, or take Newsreader itself for AGS? Newsreader is Maison Tarot's title font, so Maison Tarot would then need a different serif.
 
 ## What I'll need from you for the social media strategy
 
