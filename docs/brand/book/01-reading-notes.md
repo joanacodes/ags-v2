@@ -114,6 +114,7 @@
 
 - **The idea:** astrology's own cast acts out the grammar. Each planet does its verb: the Sun organizes, Venus evaluates, Saturn builds. The signs show how, the houses are the rooms where it happens, and the aspects are two planets working something out together. It reads like a grammar book drawn for adults, and every picture teaches the system.
 - **Palette, exactly the reference's:** Oat #F1EAE0, Cream #FFF3E7, Oxblood #340404, Chartreuse #D7DC38, Purple #C4BBFE, Deep purple #8F69AF, Sky #9FBBDA, Red #F14141.
+- **Added on 30 December, at your request:** Butter #FBE38E, a pastel warm yellow, and Light chartreuse #EDEFA5, Chartreuse mixed half and half with white.
 - **Fonts:** Bricolage Grotesque ExtraBold for the logo and headlines, Bricolage for text, JetBrains Mono for notation.
 - **Sample post:** a cream tile with Venus inspecting a gem through a magnifying glass. The headline reads "Venus isn't love. She [evaluates]." The word "love" is struck through in red, and the bracketed word is in deep purple.
 

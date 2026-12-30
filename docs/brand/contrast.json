@@ -8,7 +8,9 @@
   "Deep purple": "#8F69AF",
   "Sky": "#9FBBDA",
   "Red": "#F14141",
-  "White": "#FFFFFF"
+  "White": "#FFFFFF",
+  "Butter": "#FBE38E",
+  "Light chartreuse": "#EDEFA5"
  },
  "contrast": {
   "Oxblood on Oat": 15.09,
@@ -22,6 +24,10 @@
   "Purple on Oxblood": 10.2,
   "Sky on Oxblood": 9.09,
   "Red on Oxblood": 4.78,
+  "Oxblood on Butter": 14.14,
+  "Oxblood on Light chartreuse": 15.01,
+  "Butter on Oxblood": 14.14,
+  "Light chartreuse on Oxblood": 15.01,
   "Deep purple on Cream": 4.0,
   "Deep purple on Oat": 3.66,
   "Red on Cream": 3.45,
@@ -29,6 +35,9 @@
   "White on Deep purple": 4.37,
   "White on Red": 3.77,
   "Oxblood on Deep purple": 4.13,
+  "Deep purple on Butter": 3.43,
+  "Deep purple on Light chartreuse": 3.64,
+  "Red on Light chartreuse": 3.14,
   "Purple on Cream": 1.62,
   "Chartreuse on Oat": 1.24,
   "Sky on Oat": 1.66,
@@ -36,7 +45,12 @@
   "Red on Chartreuse": 2.55,
   "Red on Purple": 2.13,
   "Deep purple on Purple": 2.47,
-  "Deep purple on Chartreuse": 2.95
+  "Deep purple on Chartreuse": 2.95,
+  "Red on Butter": 2.96,
+  "White on Butter": 1.27,
+  "Purple on Butter": 1.39,
+  "Butter on Cream": 1.17,
+  "Light chartreuse on Oat": 1.01
  },
  "ok": [
   [
@@ -82,6 +96,22 @@
   [
    "Red",
    "Oxblood"
+  ],
+  [
+   "Oxblood",
+   "Butter"
+  ],
+  [
+   "Oxblood",
+   "Light chartreuse"
+  ],
+  [
+   "Butter",
+   "Oxblood"
+  ],
+  [
+   "Light chartreuse",
+   "Oxblood"
   ]
  ],
  "large": [
@@ -112,6 +142,18 @@
   [
    "Oxblood",
    "Deep purple"
+  ],
+  [
+   "Deep purple",
+   "Butter"
+  ],
+  [
+   "Deep purple",
+   "Light chartreuse"
+  ],
+  [
+   "Red",
+   "Light chartreuse"
   ]
  ],
  "banned": [
@@ -146,6 +188,26 @@
   [
    "Deep purple",
    "Chartreuse"
+  ],
+  [
+   "Red",
+   "Butter"
+  ],
+  [
+   "White",
+   "Butter"
+  ],
+  [
+   "Purple",
+   "Butter"
+  ],
+  [
+   "Butter",
+   "Cream"
+  ],
+  [
+   "Light chartreuse",
+   "Oat"
   ]
  ]
 }

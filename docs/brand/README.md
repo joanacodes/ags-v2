@@ -11,6 +11,7 @@ The brand book for AGS | Astrology Grammar System, version 1, 26 December 2026.
    - Oat #F1EAE0, Cream #FFF3E7 and Oxblood #340404;
    - Chartreuse #D7DC38 and Purple #C4BBFE in the lead;
    - Deep purple #8F69AF, Sky #9FBBDA and Red #F14141, used small.
+   - Butter #FBE38E and Light chartreuse #EDEFA5, accents added on 30 December.
 
    Type is Bricolage Grotesque, with Source Serif 4 italic for editorial lines (statements, quotes, the newsletter's name), and the illustrations are thin-line drawings.
 5. **The signature:** brackets that parse every sentence, and an illustration library where every picture teaches the system.
@@ -20,7 +21,7 @@ The brand book for AGS | Astrology Grammar System, version 1, 26 December 2026.
 | Path | What it is |
 | --- | --- |
 | `kit/index.html` | The whole kit as one page: open it in a browser. The illustration library and the icons are built into it. Every heading has a + Note button: inside the Claude artifact, notes save to your account as you type and a Send to Claude button sends them all; opened elsewhere, they stay on that device. |
-| `tests/index.html` | AGS tests: the open choices (colours, the serif, the logo), each with its options in the same posts, a pick, a note and Send to Claude. |
+| `tests/index.html` | AGS tests: the choices on one page, each with a pick, a note and Send to Claude. Colours, the lighter green and the logo are decided and in the kit; the serif font finder is still open. |
 | `book/` | The brand book chapters: reading notes and territories, goal, enemy, voice and stylebook, type, images, illustration and layout, the brand prompt, and the assumptions and open questions. |
 | `copy-bank.md` | Taglines, bios, hooks, calls to engage, hot takes, sample posts, the welcome email, YouTube titles, replies, rewrites and the on-brand checklist. |
 | `brand-prompt.txt` | The brand in one prompt, under 600 words, for future threads. |

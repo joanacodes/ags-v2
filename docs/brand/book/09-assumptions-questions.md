@@ -3,7 +3,7 @@
 1. **Grammar Club:** astrology's own cast acts out the grammar: planets do their verbs, signs show how, houses are where.
 2. **The enemy:** phrasebook astrology, keywords with no grammar.
 3. **The voice:** a friend who corrects the sentence, never the person.
-4. **The look:** your main reference's world, with AGS's own cast. Exactly its colours: oat and cream, oxblood, chartreuse and purple in the lead, deep purple, sky and a red pen. Chunky Bricolage Grotesque, plus a slim serif italic for the editor's statements. Hand-drawn characters.
+4. **The look:** your main reference's world, with AGS's own cast. Exactly its colours (oat and cream, oxblood, chartreuse and purple in the lead, deep purple, sky and a red pen), plus Butter and Light chartreuse, added on 30 December. Chunky Bricolage Grotesque, plus a slim serif italic for the editor's statements. Hand-drawn characters.
 5. **The signature:** brackets that parse every sentence, and an illustration library where every picture teaches the system.
 
 ## [ASSUMPTION]s
@@ -15,7 +15,7 @@
 5. AGS teaches modern tropical astrology, as the Studio's writing rule says.
 6. Bricolage Grotesque is the closest free match to your reference's chunky type. The logo is in capitals because AGS is an acronym; a lowercase option is shown next to it.
 7. The first illustrations and their mascot, Parsley, are retired. The new library draws only astrology: planets acting out their verbs from the AGS definitions library, the signs' emblems, the houses as rooms, the aspects as two planets working together.
-8. Connectors are drawn in Oxblood, so the palette stays exactly the reference's colours. No colour is invented: captions use Oxblood (at 75% on screen), and red and deep purple are used only at large sizes.
+8. Connectors are drawn in Oxblood, so the grammar colours stay exactly the reference's. Captions use Oxblood (at 75% on screen), and red and deep purple are used only at large sizes. The only colours not taken from the reference are Butter and Light chartreuse, which you chose in AGS tests on 26 December and approved on 30 December.
 9. Headlines are in sentence case, like your reference, not all lowercase.
 10. The levels A1 to C2 mark how advanced a piece is. They are not certificates.
 11. The newsletter runs on Substack, as you said on 19 December, and it's called The Proof.

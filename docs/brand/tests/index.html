@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AGS tests</title>
 <link rel="artifact-thumbnail" href="thumb.png">
-<meta name="claude:search" content="AGS tests: the open choices for the AGS (Astrology Grammar System) brand kit on one page, each with the options side by side. Colours: add a pastel warm yellow (Butter #FBE38E) or make the chartreuse more yellow (#E3D83C). Serif: Source Serif 4 or Newsreader. Logo: capitals AGS or lowercase ags. Pick one per test, add notes that save as you type, and send everything to Claude.">
+<meta name="claude:search" content="AGS tests: the open choices for the AGS (Astrology Grammar System) brand kit on one page, each with the options side by side. Colours: add a pastel warm yellow (Butter #FBE38E) or make the chartreuse more yellow (#E3D83C). A lighter chartreuse. Serif: Source Serif 4, Newsreader, Instrument Serif, Fraunces, Playfair Display, Literata or Cormorant Garamond. Logo: capitals AGS or lowercase ags. Pick one per test, add notes that save as you type, and send everything to Claude.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Instrument+Serif:ital@0;1&family=Noto+Serif+Display:ital,wdth,wght@0,62.5..100,400..600;1,62.5..100,400..600&family=Playfair+Display:ital,wght@0,400..600;1,400..600&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Spectral:ital,wght@0,400;0,500;1,400;1,500&family=Petrona:ital,wght@0,400..600;1,400..600&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400..600&family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Cormorant+Garamond:ital,wght@0,400..600;1,400..600&family=Crimson+Pro:ital,wght@0,400..600;1,400..600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--oat:#F1EAE0;--cream:#FFF3E7;--ink:#340404;--char:#D7DC38;--purple:#C4BBFE;--dpurple:#8F69AF;
@@ -26,10 +27,12 @@ h1 i{width:.16em;height:.8em;background:var(--char);border:.045em solid var(--in
 .steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding:0;list-style:none}
 .steps li{font:500 13px 'JetBrains Mono',monospace;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 12px}
 .progress{margin-top:16px;font-weight:700}
+.newbox{margin-top:16px!important;padding:12px 14px;border-radius:14px;background:#D7DC38;color:#340404;font-size:15.5px;max-width:40em}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .toc a{color:var(--fg);text-decoration:none;font-weight:700;font-size:15px;border-bottom:2px solid var(--char)}
 .test{margin:30px 0 0;padding:22px 0 8px;border-top:2px solid var(--rule)}
 .test .kick{display:flex;align-items:center;gap:10px}
+.test .kick .done{font:500 11.5px 'JetBrains Mono',monospace;background:#D7DC38;color:#340404;padding:4px 9px;border-radius:99px}
 .test .kick b{font:500 12px 'JetBrains Mono',monospace;background:var(--fg);color:var(--bg);padding:4px 9px;border-radius:99px;letter-spacing:.04em}
 .test h2{font-weight:800;font-size:clamp(28px,5.4vw,40px);letter-spacing:-.025em;line-height:1.04;margin-top:10px}
 .test .why{margin-top:8px;color:var(--muted);max-width:38em}
@@ -79,6 +82,38 @@ dialog.zbox{width:min(1200px,calc(100vw - 16px));max-height:calc(100vh - 16px);o
 .zbox img{display:block;width:100%;height:auto}
 .zbar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px;background:#340404;color:#FFF3E7;font:500 13px 'JetBrains Mono',monospace}
 .zbar button{border:0;background:#FFF3E7;color:#340404;border-radius:99px;padding:7px 12px;font:800 14px/1 'Bricolage Grotesque',sans-serif;cursor:pointer}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px;margin-top:18px}
+@media(min-width:700px){.fgrid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
+.fcard.pick{display:flex;flex-direction:column;align-items:stretch;gap:6px;text-align:left;padding:12px 12px 12px;border-radius:16px;font:inherit;min-height:140px}
+.fcard.pick::before{display:none}
+.fname{font:700 14px/1.2 'Bricolage Grotesque',sans-serif;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.fbadge{font:500 10.5px/1 'JetBrains Mono',monospace;background:#F14141;color:#fff;border-radius:99px;padding:3px 6px}
+.fspec{font-family:var(--f),Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(19px,5.4vw,27px);line-height:1.04;letter-spacing:-.01em;font-variation-settings:"opsz" 60}
+.fnar .fspec,.fprev.fnar .fp-line,.fprev.fnar .fm-name,.fprev.fnar .fb-h,.fprev.fnar .fb-ab{font-stretch:78%}
+.ftag{font:500 11.5px/1.35 'JetBrains Mono',monospace;color:var(--muted);margin-top:auto}
+.fcard.pick[aria-checked="true"]{background:var(--char);color:#340404;border-color:#340404;box-shadow:0 0 0 2px #340404}
+.fcard.pick[aria-checked="true"] .ftag{color:rgba(52,4,4,.78)}
+.fprev{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:12px;margin-top:16px;--pf:'Source Serif 4'}
+@media(max-width:600px){.fprev{grid-template-columns:minmax(0,1fr)}}
+.fpost{background:#340404;color:#FFF3E7;border-radius:18px;aspect-ratio:4/5;padding:7% 7% 6%;display:flex;flex-direction:column;container-type:inline-size}
+.fp-k{font:500 2.6cqw/1 'JetBrains Mono',monospace;color:#FFF3E7}
+.fp-lab{font-weight:800;font-size:9.2cqw;line-height:1;letter-spacing:-.03em;color:#C4BBFE;margin-top:16cqw!important}
+.fp-line{font-family:var(--pf),Georgia,serif;font-style:italic;font-weight:400;font-size:10.6cqw;line-height:1.02;letter-spacing:-.01em;margin-top:3.4cqw!important;font-variation-settings:"opsz" 60}
+.fp-foot{margin-top:auto!important;display:flex;justify-content:space-between;align-items:flex-end;font-size:3.6cqw;font-weight:600}
+.fp-foot span:first-child{font-weight:800;font-size:5.6cqw;display:flex;align-items:center;gap:1.2cqw;font-variation-settings:"opsz" 12}
+.fp-foot i{width:1.3cqw;height:5.6cqw;background:#D7DC38;border-radius:1cqw;display:inline-block}
+.fside{display:flex;flex-direction:column;gap:12px}
+.fmast{background:#FFF3E7;color:#340404;border-radius:18px;padding:20px 22px;border-bottom:8px solid #D7DC38}
+.fm-name{font-family:var(--pf),Georgia,serif;font-style:italic;font-weight:500;font-size:44px;line-height:1;letter-spacing:-.02em;font-variation-settings:"opsz" 60}
+.fm-sub{font:500 11.5px 'JetBrains Mono',monospace;color:rgba(52,4,4,.75);margin-top:8px!important}
+.fbody{background:#FFF3E7;color:#340404;border-radius:18px;padding:18px 22px;flex:1}
+.fb-h{font-family:var(--pf),Georgia,serif;font-size:26px;line-height:1.12}
+.fb-ab{font-family:var(--pf),Georgia,serif;font-size:15px;line-height:1.5;margin-top:12px!important;color:rgba(52,4,4,.8)}
+.fb-name{font:500 12px 'JetBrains Mono',monospace;margin-top:12px!important;color:rgba(52,4,4,.75)}
+.feel{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.fchip{appearance:none;border:2px solid var(--rule);background:var(--card);color:var(--fg);border-radius:99px;padding:9px 13px;font:700 14.5px/1 'Bricolage Grotesque',sans-serif;cursor:pointer}
+.fchip[aria-pressed="true"]{background:var(--purple);border-color:#340404;color:#340404}
+.fchip:focus-visible{outline:3px solid var(--dpurple);outline-offset:3px}
 @media (prefers-reduced-motion:no-preference){.zoom img{transition:opacity .15s}}
 </style>
 </head>
@@ -88,13 +123,14 @@ dialog.zbox{width:min(1200px,calc(100vw - 16px));max-height:calc(100vh - 16px);o
 <h1>AGS tests<i aria-hidden="true"></i></h1>
 <p class="lead">The choices waiting on you, in one place and nothing else. Each test shows the options in the same posts, so you only look at what changes.</p>
 <ol class="steps"><li>1 · Tap an option to see it</li><li>2 · Tap your pick</li><li>3 · Add a note if you like</li><li>4 · Send to Claude</li></ol>
-<p class="progress" id="progress" aria-live="polite">0 of 3 picked</p>
-<nav class="toc" aria-label="Tests"><a href="#t-colours">1 · Colours</a><a href="#t-serif">2 · The serif</a><a href="#t-logo">3 · The logo</a></nav>
+<p class="newbox"><strong>Done on 30 December:</strong> Butter and the lighter green are now in the brand kit, and the logo stays in capitals. <strong>Still open:</strong> the serif, in the font finder (Test 3).</p>
+<p class="progress" id="progress" aria-live="polite">0 of 4 picked</p>
+<nav class="toc" aria-label="Tests"><a href="#t-colours">1 · Colours</a><a href="#t-green">2 · Lighter green</a><a href="#t-serif">3 · The serif</a><a href="#t-logo">4 · The logo</a></nav>
 </div></header>
 
 <main class="wrap">
 <section class="test" id="t-colours" data-test="colours" data-name="Colours" aria-labelledby="h-colours">
-<p class="kick"><b>Test 1</b>Colours</p>
+<p class="kick"><b>Test 1</b><span class="done">In the kit</span>Colours</p>
 <h2 id="h-colours">Add a warm yellow, or make the green more yellow?</h2>
 <p class="why">The same six posts in each version. Flip between them; only the colours change.</p>
 <div class="tabs" role="tablist" aria-label="Colour versions">
@@ -121,32 +157,67 @@ dialog.zbox{width:min(1200px,calc(100vw - 16px));max-height:calc(100vh - 16px);o
 <div class="note"><label for="note-colours">Your note on the colours</label><textarea id="note-colours" placeholder="Anything to add? It saves as you type."></textarea><p class="st" aria-live="polite"></p></div>
 </section>
 
-<section class="test" id="t-serif" data-test="serif" data-name="The serif" aria-labelledby="h-serif">
-<p class="kick"><b>Test 2</b>The serif</p>
-<h2 id="h-serif">Which serif speaks for the editor?</h2>
-<p class="why">The serif sets statements, quotes and the newsletter’s name, next to the bold Bricolage label, like your Confession picture.</p>
-<div class="tabs" role="tablist" aria-label="Serif options">
-<button class="tab" role="tab" data-opt="source" aria-selected="true">Source Serif 4 · in the kit now</button>
-<button class="tab" role="tab" data-opt="news" aria-selected="false">Newsreader · your picture</button>
+<section class="test" id="t-green" data-test="green" data-name="Lighter green" aria-labelledby="h-green">
+<p class="kick"><b>Test 2</b><span class="done">In the kit</span>Lighter green</p>
+<h2 id="h-green">Which lighter green?</h2>
+<p class="why">From your note: one of the greens lighter, but the same green. Here the carousel cover (top middle) takes the lighter green, next to the full chartreuse of cover No. 001 (bottom middle), on option A.</p>
+<div class="tabs" role="tablist" aria-label="Lighter green options">
+<button class="tab" role="tab" data-opt="light" aria-selected="false">Light</button>
+<button class="tab" role="tab" data-opt="lighter" aria-selected="true">Lighter</button>
+<button class="tab" role="tab" data-opt="palest" aria-selected="false">Palest</button>
+<button class="tab" role="tab" data-opt="none" aria-selected="false">None</button>
 </div>
 <div class="viewer" role="tabpanel">
-<button class="zoom" type="button" data-opt="source" aria-label="Open Source Serif 4 full size"><img src="img/serif-source.jpg" width="1800" height="1036" alt="A Correction post, the newsletter masthead The Proof and a specimen, all set in Source Serif 4 italic."></button>
-<button class="zoom" type="button" data-opt="news" hidden aria-label="Open Newsreader full size"><img src="img/serif-newsreader.jpg" width="1800" height="1036" alt="The same Correction post, masthead and specimen set in Newsreader italic."></button>
+<button class="zoom" type="button" data-opt="light" hidden aria-label="Open the light green full size"><img src="img/green-light.jpg" width="1800" height="1490" alt="Option A with the carousel cover in light green #E5E87E beside the full chartreuse cover."></button>
+<button class="zoom" type="button" data-opt="lighter" aria-label="Open the lighter green full size"><img src="img/green-lighter.jpg" width="1800" height="1490" alt="Option A with the carousel cover in lighter green #EDEFA5 beside the full chartreuse cover."></button>
+<button class="zoom" type="button" data-opt="palest" hidden aria-label="Open the palest green full size"><img src="img/green-palest.jpg" width="1800" height="1490" alt="Option A with the carousel cover in the palest green #F3F5C3 beside the full chartreuse cover."></button>
+<button class="zoom" type="button" data-opt="none" hidden aria-label="Open option A without a lighter green full size"><img src="img/colours-a.jpg" width="1800" height="1490" alt="Option A as it is, with only the full chartreuse."></button>
 <span class="zhint" aria-hidden="true">Tap to zoom</span>
 </div>
-<p class="desc" data-for="source"><strong>Source Serif 4.</strong> The closest free cousin of Newsreader, slim and sharp at large sizes. Maison Tarot doesn’t use it.</p>
-<p class="desc" data-for="news" hidden><strong>Newsreader.</strong> The exact serif in your Confession picture.</p>
-<p class="warn" data-for="news" hidden>Maison Tarot already uses Newsreader for its titles. If AGS takes it, Maison Tarot needs a different serif, or the two brands share it.</p>
-<div class="pickrow"><p class="lab" id="pl-serif">Your pick</p>
-<div class="picks" role="radiogroup" aria-labelledby="pl-serif">
-<button class="pick" role="radio" aria-checked="false" data-val="Source Serif 4">Source Serif 4</button>
-<button class="pick" role="radio" aria-checked="false" data-val="Newsreader">Newsreader</button>
+<p class="desc" data-for="light" hidden><strong>Light · #E5E87E.</strong> Chartreuse with a third of white mixed in: still clearly the same green.</p>
+<p class="desc" data-for="lighter"><strong>Lighter · #EDEFA5.</strong> Half chartreuse, half white: a soft version that sits well beside butter.</p>
+<p class="desc" data-for="palest" hidden><strong>Palest · #F3F5C3.</strong> Mostly white, a whisper of the green: almost a background colour.</p>
+<p class="desc" data-for="none" hidden><strong>None.</strong> Option A as it is, with one green only.</p>
+<div class="pickrow"><p class="lab" id="pl-green">Your pick</p>
+<div class="picks" role="radiogroup" aria-labelledby="pl-green">
+<button class="pick" role="radio" aria-checked="false" data-val="Light #E5E87E">Light</button>
+<button class="pick" role="radio" aria-checked="false" data-val="Lighter #EDEFA5">Lighter</button>
+<button class="pick" role="radio" aria-checked="false" data-val="Palest #F3F5C3">Palest</button>
+<button class="pick" role="radio" aria-checked="false" data-val="No lighter green">No lighter green</button>
 </div></div>
-<div class="note"><label for="note-serif">Your note on the serif</label><textarea id="note-serif" placeholder="Anything to add? It saves as you type."></textarea><p class="st" aria-live="polite"></p></div>
+<div class="note"><label for="note-green">Your note on the lighter green</label><textarea id="note-green" placeholder="Did you mean something else? Say where it should go. It saves as you type."></textarea><p class="st" aria-live="polite"></p></div>
+</section>
+
+<section class="test" id="t-serif" data-test="serif" data-name="The serif" aria-labelledby="h-serif">
+<p class="kick"><b>Test 3</b>The serif · font finder</p>
+<h2 id="h-serif">Find the serif that feels right</h2>
+<p class="why">Twelve serifs side by side. Tap one to try it in the post below; that’s also your pick. Then tell me what’s still off with the buttons underneath. All are free for business use; only Newsreader is already Maison Tarot’s.</p>
+<div class="fgrid" role="radiogroup" aria-label="Serif options">
+<button class="pick fcard" role="radio" aria-checked="false" data-val="Instrument Serif" style="--f:'Instrument Serif'"><span class="fname">Instrument Serif</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Tall, narrow, fashionable · one weight</span></button>
+<button class="pick fcard fnar" role="radio" aria-checked="false" data-val="Noto Serif Display" style="--f:'Noto Serif Display'"><span class="fname">Noto Serif Display</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Narrow, high contrast, with weights</span></button>
+<button class="pick fcard" role="radio" aria-checked="false" data-val="Newsreader" style="--f:'Newsreader'"><span class="fname">Newsreader<span class="fbadge">Maison Tarot’s</span></span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Your Confession picture · Maison Tarot uses it</span></button>
+<button class="pick fcard" role="radio" aria-checked="false" data-val="Spectral" style="--f:'Spectral'"><span class="fname">Spectral</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Fine and elegant · same studio as Newsreader</span></button>
+<button class="pick fcard" role="radio" aria-checked="false" data-val="Source Serif 4" style="--f:'Source Serif 4'"><span class="fname">Source Serif 4</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Classic and crisp · in the kit now</span></button>
+<button class="pick fcard" role="radio" aria-checked="false" data-val="Playfair Display" style="--f:'Playfair Display'"><span class="fname">Playfair Display</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Fashion-magazine contrast</span></button>
+<button class="pick fcard" role="radio" aria-checked="false" data-val="Petrona" style="--f:'Petrona'"><span class="fname">Petrona</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Lively, slightly narrow</span></button>
+<button class="pick fcard" role="radio" aria-checked="false" data-val="Crimson Pro" style="--f:'Crimson Pro'"><span class="fname">Crimson Pro</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Slim book serif, soft italic</span></button>
+<button class="pick fcard" role="radio" aria-checked="false" data-val="Fraunces" style="--f:'Fraunces'"><span class="fname">Fraunces</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Soft and warm, a little wobbly</span></button>
+<button class="pick fcard" role="radio" aria-checked="false" data-val="Literata" style="--f:'Literata'"><span class="fname">Literata</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Calm and bookish, curly italic</span></button>
+<button class="pick fcard" role="radio" aria-checked="false" data-val="EB Garamond" style="--f:'EB Garamond'"><span class="fname">EB Garamond</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Old-style and graceful</span></button>
+<button class="pick fcard" role="radio" aria-checked="false" data-val="Cormorant Garamond" style="--f:'Cormorant Garamond'"><span class="fname">Cormorant Garamond</span><span class="fspec">Your Sun sign was never the whole sentence.</span><span class="ftag">Light, luxe, high contrast</span></button>
+</div>
+<div class="fprev" aria-live="polite">
+<div class="fpost"><p class="fp-k">No. 006 · A1</p><p class="fp-lab">Correction:</p><p class="fp-line">Your Sun sign was never the whole sentence.</p><p class="fp-foot"><span>AGS<i></i></span><span>Read the whole sentence.</span></p></div>
+<div class="fside"><div class="fmast"><p class="fm-name">The Proof</p><p class="fm-sub">No. 001 · from the editor’s desk</p></div>
+<div class="fbody"><p class="fb-h">What is your Venus <i>actually</i> doing?</p><p class="fb-ab">Aa Bb Cc Dd Ee Ff Gg 0123456789<br><i>Aa Bb Cc Dd Ee Ff Gg 0123456789</i></p><p class="fb-name" id="fb-name"></p></div></div>
+</div>
+<div class="pickrow"><p class="lab" id="pl-feel">Compared with your pick, I want it…</p>
+<div class="feel" role="group" aria-labelledby="pl-feel"><button class="fchip" type="button" aria-pressed="false" data-v="Less narrow">Less narrow</button><button class="fchip" type="button" aria-pressed="false" data-v="Even narrower">Even narrower</button><button class="fchip" type="button" aria-pressed="false" data-v="Bolder">Bolder</button><button class="fchip" type="button" aria-pressed="false" data-v="Lighter">Lighter</button><button class="fchip" type="button" aria-pressed="false" data-v="More contrast">More contrast</button><button class="fchip" type="button" aria-pressed="false" data-v="Softer, rounder">Softer, rounder</button><button class="fchip" type="button" aria-pressed="false" data-v="More classic">More classic</button><button class="fchip" type="button" aria-pressed="false" data-v="More modern">More modern</button><button class="fchip" type="button" aria-pressed="false" data-v="Curlier italic">Curlier italic</button><button class="fchip" type="button" aria-pressed="false" data-v="Calmer italic">Calmer italic</button></div></div>
+<div class="note"><label for="note-serif">Your note on the serif</label><textarea id="note-serif" placeholder="Anything else: a font you saw somewhere, a word for the feeling. It saves as you type."></textarea><p class="st" aria-live="polite"></p></div>
 </section>
 
 <section class="test" id="t-logo" data-test="logo" data-name="The logo" aria-labelledby="h-logo">
-<p class="kick"><b>Test 3</b>The logo</p>
+<p class="kick"><b>Test 4</b><span class="done">In the kit</span>The logo</p>
 <h2 id="h-logo">Capitals or lowercase?</h2>
 <p class="why">Still open from the first kit. The wordmark on its own, then on a cover and two posts.</p>
 <div class="tabs" role="tablist" aria-label="Logo options">
@@ -171,7 +242,7 @@ dialog.zbox{width:min(1200px,calc(100vw - 16px));max-height:calc(100vh - 16px);o
 
 <footer><div class="wrap"><p>Nothing in the brand kit changes until you pick. Your picks and notes are private to you and save as you type; Send to Claude passes them on in one go.</p></div></footer>
 
-<button type="button" class="sendfab" id="send-fab" aria-haspopup="dialog">Send to Claude <span class="cnt" id="send-count">0/3</span></button>
+<button type="button" class="sendfab" id="send-fab" aria-haspopup="dialog">Send to Claude <span class="cnt" id="send-count">0/4</span></button>
 <dialog class="sheet" id="send-sheet" aria-labelledby="sh-title"><div class="sh-in">
 <div class="sh-top"><div><h2 id="sh-title">Send your picks to Claude</h2><p class="sh-sum" id="sh-sum"></p></div><button type="button" class="sh-x" id="sh-close" aria-label="Close">×</button></div>
 <textarea class="sh-pre" id="sh-pre" readonly aria-label="Your picks and notes, as they will be sent"></textarea>
@@ -205,6 +276,7 @@ dialog.zbox{width:min(1200px,calc(100vw - 16px));max-height:calc(100vh - 16px);o
   // ---------- tabs and zoom ----------
   TESTS.forEach(sec => {
     const tabs = [...sec.querySelectorAll('.tab')];
+    if (!tabs.length) return;
     const select = opt => {
       tabs.forEach(t => { const on = t.dataset.opt === opt; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
       sec.querySelectorAll('.zoom').forEach(z => { z.hidden = z.dataset.opt !== opt; });
@@ -236,6 +308,14 @@ dialog.zbox{width:min(1200px,calc(100vw - 16px));max-height:calc(100vh - 16px);o
       waiting: 'Saved on this device. Syncing…', error: 'Not synced yet, but kept on this device. Type again to retry.', typing: ''}[kind];
     if (msg !== undefined) f.st.textContent = msg;
   };
+  const preview = (sec, v) => {
+    const prev = sec.querySelector('.fprev'); if (!prev) return;
+    const card = [...sec.querySelectorAll('.fcard')].find(c => c.dataset.val === v) || sec.querySelector('.fcard[data-val="Source Serif 4"]');
+    if (!card) return;
+    prev.style.setProperty('--pf', card.style.getPropertyValue('--f'));
+    prev.classList.toggle('fnar', card.classList.contains('fnar'));
+    const nm = prev.querySelector('#fb-name'); if (nm) nm.textContent = 'Shown in ' + card.dataset.val + (v ? '' : ' (in the kit now)');
+  };
   const progress = () => {
     const n = TESTS.filter(s => fields['pick-' + s.dataset.test].val).length;
     $('progress').textContent = n + ' of ' + TESTS.length + ' picked';
@@ -245,16 +325,26 @@ dialog.zbox{width:min(1200px,calc(100vw - 16px));max-height:calc(100vh - 16px);o
   TESTS.forEach(sec => {
     const id = sec.dataset.test, picks = [...sec.querySelectorAll('.pick')], ta = sec.querySelector('textarea'), st = sec.querySelector('.st');
     const pf = fields['pick-' + id] = {key: 'pick-' + id, val: '', t: 0, syncedT: 0, st: null, focusEl: null,
-      apply: v => picks.forEach(p => { const on = p.dataset.val === v; p.setAttribute('aria-checked', String(on)); p.tabIndex = on || (!v && p === picks[0]) ? 0 : -1; })};
+      apply: v => { picks.forEach(p => { const on = p.dataset.val === v; p.setAttribute('aria-checked', String(on)); p.tabIndex = on || (!v && p === picks[0]) ? 0 : -1; }); preview(sec, v); }};
     const nf = fields['note-' + id] = {key: 'note-' + id, val: '', t: 0, syncedT: 0, st, focusEl: ta, apply: v => { ta.value = v; grow(ta); }};
     pf.apply('');
     picks.forEach((p, i) => {
-      p.addEventListener('click', () => { const v = pf.val === p.dataset.val ? '' : p.dataset.val; pf.val = v; pf.t = Date.now(); pf.apply(v); lsWrite(); progress(); save(pf.key); });
+      p.addEventListener('click', () => { const v = (pf.val === p.dataset.val && !p.classList.contains('fcard')) ? '' : p.dataset.val; pf.val = v; pf.t = Date.now(); pf.apply(v); lsWrite(); progress(); save(pf.key); });
       p.addEventListener('keydown', e => {
         const d = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : (e.key === 'ArrowLeft' || e.key === 'ArrowUp') ? -1 : 0;
         if (d) { e.preventDefault(); const n = picks[(i + d + picks.length) % picks.length]; n.focus(); n.click(); }
       });
     });
+    const chips = [...sec.querySelectorAll('.fchip')];
+    if (chips.length) {
+      const ff = fields['feel-' + id] = {key: 'feel-' + id, val: '', t: 0, syncedT: 0, st: null, focusEl: null,
+        apply: v => { const set = v ? v.split('|') : []; chips.forEach(c => c.setAttribute('aria-pressed', String(set.includes(c.dataset.v)))); }};
+      chips.forEach(c => c.addEventListener('click', () => {
+        const set = ff.val ? ff.val.split('|') : []; const i = set.indexOf(c.dataset.v);
+        if (i >= 0) set.splice(i, 1); else set.push(c.dataset.v);
+        ff.val = set.join('|'); ff.t = Date.now(); ff.apply(ff.val); lsWrite(); save(ff.key);
+      }));
+    }
     ta.addEventListener('input', () => { nf.val = ta.value; nf.t = Date.now(); nf.pending = null; lsWrite(); grow(ta); status(nf, 'typing'); clearTimeout(nf.timer); nf.timer = setTimeout(() => save(nf.key), 700); });
     ta.addEventListener('blur', () => { if (nf.t > nf.syncedT) save(nf.key); else if (nf.pending) applyPending(nf.key); });
   });
@@ -324,10 +414,10 @@ dialog.zbox{width:min(1200px,calc(100vw - 16px));max-height:calc(100vh - 16px);o
   const picked = () => TESTS.filter(s => fields['pick-' + s.dataset.test].val).length;
   const anything = () => Object.values(fields).some(f => f.val.trim());
   const compose = noteCap => clean('My AGS test picks (' + picked() + ' of ' + TESTS.length + '):\n\n' + TESTS.map((s, i) => {
-    const id = s.dataset.test, p = fields['pick-' + id].val, n = fields['note-' + id].val.trim();
+    const id = s.dataset.test, p = fields['pick-' + id].val, n = fields['note-' + id].val.trim(), fe = fields['feel-' + id] ? fields['feel-' + id].val : '';
     let note = n;
     if (noteCap && bytes(note) > noteCap) { while (note.length && bytes(note) > noteCap) note = note.slice(0, Math.floor(note.length * 0.9)); note = note.trimEnd() + '… (the full note is saved in AGS tests)'; }
-    return (i + 1) + '. ' + s.dataset.name + ': ' + (p || 'not picked yet') + (note ? '\n   Note: ' + note.replace(/\n/g, '\n   ') : '');
+    return (i + 1) + '. ' + s.dataset.name + ': ' + (p || 'not picked yet') + (fe ? '\n   I want it: ' + fe.split('|').join(', ').toLowerCase() : '') + (note ? '\n   Note: ' + note.replace(/\n/g, '\n   ') : '');
   }).join('\n\n'));
   const fit = () => { let cap = 0, t = compose(0); if (bytes(t) <= 3900) return t; cap = 1100; t = compose(cap); while (bytes(t) > 3900 && cap > 100) { cap -= 150; t = compose(cap); } return t; };
   const refresh = async () => {

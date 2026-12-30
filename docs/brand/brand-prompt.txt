@@ -38,13 +38,14 @@ Parse This, Red Pen, False Friends, Conjugate, Field Notes, Homework, Glossary, 
 
 LOOK
 - Colours:
-  - Exact colours: Oat #F1EAE0 ground, Cream #FFF3E7 tiles, Oxblood #340404 for all text and outlines.
-  - Role colours: Chartreuse #D7DC38 for verbs and the bar, Purple #C4BBFE for modifiers, Sky #9FBBDA for contexts. Connectors are Oxblood.
+  - Oat #F1EAE0 ground, Cream #FFF3E7 tiles, Oxblood #340404 for all text and outlines.
+  - Roles: Chartreuse #D7DC38 verbs and the bar, Purple #C4BBFE modifiers, Sky #9FBBDA contexts, Oxblood connectors.
   - Purple and Chartreuse share the lead. Deep purple #8F69AF for bracketed words (large only). Red #F14141, small, for corrections.
+  - Accents: Butter #FBE38E, Light chartreuse #EDEFA5; no grammar role.
   - Small text is always Oxblood. Never Chartreuse, Purple or Sky text on Oat or Cream.
 - Fonts: Bricolage Grotesque (ExtraBold headlines and logo, Regular text); Source Serif 4 Italic for statements and quotes; JetBrains Mono for notation.
 - Layout: rounded tiles, one tight headline, small logo bottom left.
-- Illustration: astrology only, thin Oxblood lines, flat fills. Planets act out their verbs; signs show their mode; houses are rooms; aspects are planets working together. Four colourways.
+- Illustration: astrology only, thin Oxblood lines, flat fills. Planets act out their verbs; signs show their mode; houses are rooms; aspects are planets working together.
 - Photos: bright daylight, plain colourful backgrounds, consenting adults, props in the palette.
 
 Before finishing: does every line parse? Could any astrology account have posted it? If so, rewrite.
