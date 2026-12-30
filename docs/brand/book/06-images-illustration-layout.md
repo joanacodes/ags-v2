@@ -47,6 +47,36 @@ Keep a log of every found image, with the link and its licence.
 
 **Label it.** An AI image posted on Instagram, TikTok or YouTube gets the platform's AI label, and it's never captioned as your real life. AI images never show a face that could pass for you or for a real reader: hands, objects, and people from behind or turned away.
 
+### Wellbeing and people
+
+Smiling people, rest and meditation, families and friends. In AGS these pictures still connect to the chart's own words: the Moon (regulation and wellbeing), the 6th house (routines and wellbeing practices), the 4th (home and family), the 7th (partners) and the 11th (friends).
+
+| | Rule |
+| --- | --- |
+| **Faces** | Only in real photos: your own, with each person's written OK, or stock that comes with a model release. AI pictures never show a face. For a smiling face without a photo, use the people illustrations. |
+| **Smiles** | Real laughter mid-moment: eyes creased, heads tipped back, a hand on a friend's arm. Not a posed grin at the camera. |
+| **Rest and meditation** | Daylight by a window, a Butter or Purple cushion, eyes closed, shoulders loose, a plant and a cup of tea. No candles, incense, statues or crystals. |
+| **Families** | Adults only: grown-up siblings, parents with grown-up children, three generations of adults, couples. At a kitchen table, on a sofa, on a walk. Children stay out, as AGS's rules say. |
+| **People** | A real mix of ages, skin tones and bodies in every set, never one token face. |
+| **Wellbeing, not health** | No clinics, pills, scales or before-and-after pictures. AGS describes; it never diagnoses or promises a fix. |
+| **Colour** | Walls, cushions, blankets and clothes in Butter, Purple, Light chartreuse or Sky, one red accent, warm shadows. |
+
+**Where to find photos with faces**
+
+- **Your own shoots** are the safest: a one-page OK (a model release) from each person.
+- **Paid stock with model releases:** Unsplash+, whose releases are handled by the platform, or Adobe Stock and iStock with their "model released" filter.
+- **Free Unsplash and Pexels photos** are fine for objects, hands and people seen from behind. With a recognisable face, their licences don't guarantee a model release and say not to imply that the person endorses you, so don't use those to promote AGS.
+- **Search words that work:** "woman laughing yellow wall", "friends laughing sofa daylight", "man meditating by window morning", "grandmother and adult granddaughter laughing kitchen", "adult family hug at home", "journal and tea morning light", "couple laughing purple background".
+
+**Six AI subjects without faces.** Use them after the master style block above, and add "faces, candles, incense, statues, crystals" to the avoid list.
+
+1. Over-the-shoulder view of an adult meditating cross-legged on a butter-yellow cushion by a sunny window, a potted plant beside them, face not visible.
+2. Two pairs of hands around mugs of tea on an oat-coloured table, morning light, a purple napkin, one red spoon.
+3. Three adults walking away down a sunny path, holding hands, seen from behind, a pale green field and a clear blue sky.
+4. From above: bare feet on a lilac yoga mat, a butter-yellow towel and a glass of water, daylight.
+5. From above: a hand writing in a journal beside a cup of tea and a sprig of green leaves, oat background.
+6. Two friends seen from behind on a sunny wall, shoulders touching, one with her head tipped back, laughing, blue sky.
+
 ### Three steps that make any photo look like AGS
 
 1. **Brighten it.** Lift exposure a little, keep the whites clean, and warm the white balance slightly. No grain, no fade.
@@ -94,6 +124,7 @@ Planets default to Chartreuse (they're verbs), signs to Purple (modifiers) and h
 
 - **Basic icons:** a simple, classic set for menus, buttons and posts. 24-unit grid, 2-unit stroke, round caps.
 - **House icons:** the twelve houses as plain pictograms.
+- **Wellbeing icons:** 24 pictograms for rest, meditation, smiles, friends, family and daily rituals (tea, a journal, a walk), added on 30 December. Same grid and stroke.
 - **Symbol icons:** every astrology symbol in the AGS library, from the AGS glyph set, as plain lines or on a round tile in its role colour.
 
 ### The glyph set

@@ -21,7 +21,7 @@ The brand book for AGS | Astrology Grammar System, version 1, 26 December 2026.
 | Path | What it is |
 | --- | --- |
 | `kit/index.html` | The whole kit as one page: open it in a browser. The illustration library and the icons are built into it. Every heading has a + Note button: inside the Claude artifact, notes save to your account as you type and a Send to Claude button sends them all; opened elsewhere, they stay on that device. |
-| `tests/index.html` | AGS tests: the choices on one page, each with a pick, a note and Send to Claude. Colours, the lighter green and the logo are decided and in the kit; the serif font finder is still open. |
+| `tests/index.html` | AGS tests: the choices on one page, each with a pick, a note and Send to Claude. Colours, the lighter green and the logo are decided and in the kit; the serif font finder, the people illustration style (three samples in `tests/people/`) and children in family pictures are open. |
 | `book/` | The brand book chapters: reading notes and territories, goal, enemy, voice and stylebook, type, images, illustration and layout, the brand prompt, and the assumptions and open questions. |
 | `copy-bank.md` | Taglines, bios, hooks, calls to engage, hot takes, sample posts, the welcome email, YouTube titles, replies, rewrites and the on-brand checklist. |
 | `brand-prompt.txt` | The brand in one prompt, under 600 words, for future threads. |
@@ -30,7 +30,7 @@ The brand book for AGS | Astrology Grammar System, version 1, 26 December 2026.
 | `marks/` | Logo lockups (light and dark), the lowercase option, avatars (Purple, Chartreuse, Oxblood, Oat) and the bar, all outlined to paths. |
 | `glyphs/` | The AGS glyph set: 62 symbols (planets, signs, 23 aspects, angles, points, elements, modes, retrograde), `sprite.svg` and `glyphs.json`. |
 | `assets/illustrations/` | 90 illustrations in 10 sets (scenes, planets, signs, aspects, houses, angles, points, elements, modes, techniques), plus stickers and patterns, each as `<name>--chartreuse/purple/sky/mono.svg`. |
-| `assets/icons/` | `basic/` (48 everyday icons), `houses/` (the twelve houses), `symbols/` (every glyph, plain and `--tile`). |
+| `assets/icons/` | `basic/` (48 everyday icons), `houses/` (the twelve houses), `wellbeing/` (24 icons for rest, meditation, smiles, friends and family), `symbols/` (every glyph, plain and `--tile`). |
 | `library/` | The sources: `STYLE.md` (the illustration rules), `src/` (one template per illustration, colours as tokens), `src-icons/`, and `tools/build.cjs`, which rebuilds every colourway (`node library/tools/build.cjs --contact`). |
 
 ## Rules that matter most

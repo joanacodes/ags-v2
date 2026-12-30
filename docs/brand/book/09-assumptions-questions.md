@@ -26,6 +26,7 @@
 16. "No birth time, no full reading": without a birth time, a planet in a sign can still be parsed, but never its house.
 17. Every meaning in the samples comes from the AGS definitions library. They were checked on 26 December, and that check changed "Venus values slowly" to "values steadily", because the library says Taurus never means slow.
 18. The serif from your Confession picture is Newsreader. Maison Tarot already uses it, and the brands never share a font, so AGS uses its closest free cousin, Source Serif 4.
+19. Wellbeing pictures show faces only in real photos (your own, with an OK, or stock with a model release). Families are adults only, and meditation pictures have no candles, incense or statues.
 
 ## Open questions
 
@@ -42,6 +43,7 @@
 11. **The AGS app:** it uses Inter today. Should it move to Bricolage Grotesque so the brand and the product look the same?
 12. **Gaps in the definitions library:** five harmonic aspects (decile, duodecile, quindecile, vigintile, novemseptile) have no angle, and tredecile is defined as 1/13 of the circle (27.7°), where most astrologers mean 108°. Their icons use lettered AGS forms (S7, N9, D10…) until the library settles them.
 13. **The serif:** keep Source Serif 4, or take Newsreader itself for AGS? Newsreader is Maison Tarot's title font, so Maison Tarot would then need a different serif.
+14. **Children in family pictures:** AGS's rules leave children out, so the families are adults. Keep it that way?
 
 ## What I'll need from you for the social media strategy
 
