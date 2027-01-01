@@ -12,7 +12,17 @@ Joana's note, in her words: whenever somebody comes on our social media platform
 
 Use this split when the social templates and the strategy are made. The reversed logos (lilac on oxblood) belong to the small dark share.
 
-## Pictures and illustrations
+## Visuals for now: charts, signs and symbols (1 January 2027)
+
+Joana, in her words: the illustrations are a pain right now, so forget about them for now. AGS's visuals are:
+
+- Charts: the chart wheel the AGS app already draws (`src/components/chart/chart-wheel.tsx`, exported by `src/export/wheel-image.ts`).
+- The pictures from Maison Tarot's designs: the twelve signs and the sign illustrations (the myth series, the centaur, the silhouettes).
+- The symbols: planets, aspects and the rest, in eight designs.
+
+The illustration library and the characters (the planets with faces) are on hold: they stay in the kit and the repository for reference, but nothing new is made with them. The templates in the kit still show the characters; when the templates are redone, they use charts, signs and symbols instead.
+
+## Pictures and illustrations (on hold, see above)
 
 Wait until everything else in the kit is tight (Joana, 1 January 2027). Already decided, to apply then:
 
