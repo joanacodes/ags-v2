@@ -1,0 +1,7 @@
+# Logo tools (AGS tests, rounds 2 and 3)
+
+- `logos.py` draws round 2's five logo ideas and the star five ways (`logos.json`, `stars.json`).
+- `family.py` draws round 3: the three stars between pointed rays and the twinkle, and the logo family (the footnote, the seal, the name, the brackets) plain, with one accent and on four colours (`stars3.json`, `family.json`).
+- `measure.js` measures Bricolage Grotesque words in a browser, so the marks are placed exactly.
+
+The SVGs use the font by name, so they show right where the page loads Bricolage Grotesque. The final logo files get their text turned into outlines once the family and its colours are decided.
