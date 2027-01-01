@@ -36,7 +36,7 @@ The voice stays the same; the volume changes.
 
 - Write **AGS** in running text. Say it letter by letter: "A, G, S".
 - On first mention in a long piece: **AGS, the Astrology Grammar System**.
-- **AGS | Astrology Grammar System**, with the bar, only in the logo, mastheads and bios.
+- **AGS | Astrology Grammar System**, with the bar, only in mastheads and bios. The logos spell the name out on their own.
 - Never write Ags, A.G.S. or "the AGS".
 
 ### Words we own

@@ -29,13 +29,15 @@ Everything built goes to `docs/brand/.build/`, which git ignores. Set `AGS_BUILD
 
 | File | Job |
 | --- | --- |
-| `build.py` | Assembles the kit page from the book (`../book`), the copy bank, the marks, the glyphs, the library, the icons and the signs. Writes the kit's files and its ZIP, the preview sheets, and the symbols page. |
+| `build.py` | Assembles the kit page from the book (`../book`), the copy bank, the logo family, the glyphs, the library, the icons and the signs. Writes the kit's files and its ZIP, the preview sheets, and the symbols page. |
 | `page.html` | The kit page template. |
 | `page-symbols.html` | The symbols page template. |
 | `signs.js` | The picture panels: design, ink and ground chips, downloads and ZIPs. Every PNG version is made in the browser from one white-on-black master, by swapping the palette, so the files match Maison Tarot's own versions exactly. |
 | `notes.js` | The notes under every heading and the Send to Claude sheet. |
 | `tokens.py` | The palette, measured contrast and design tokens. |
-| `marks.py` | Redraws the logo files in `../marks`. It needs Bricolage Grotesque as a variable TTF saved as `tools/fonts/Bricolage.font`. Download it from Google Fonts (SIL Open Font License); git ignores that folder. The kit build itself doesn't need it. |
+| `logo_family.py` | Draws the logo family into `../marks/family/`: 21 SVGs with the letters drawn as shapes (HarfBuzz shapes the text, fontTools draws it), and `family.json`, which the kit reads. `--live` also writes live-text copies to `.build/logo-live/` to compare. It needs `pip install fonttools uharfbuzz brotli` and Bricolage Grotesque, the variable font, saved as `tools/fonts/Bricolage.font` (Google Fonts, SIL Open Font License); git ignores that folder. The kit build itself doesn't need the font. |
+| `logo_png.js` | Renders every logo in `../marks/family/` to a 2000 × 2000 PNG in `png/`, transparent outside the circle. Run it after `logo_family.py`. |
+| `marks.py` | Drew the retired logo files, now in `../marks/retired/`. Kept for the record; running it writes them back into `../marks`. |
 | `marks-sheet.html`, `marks-sheet.js` | A review sheet for the logo files. |
 | `publist.py` | Lists the kit's files for an upload, in batches. |
 | `glyph-tools/` | The scripts that drew the astrology glyphs in `../glyphs`. |

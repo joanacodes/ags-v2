@@ -177,7 +177,7 @@ The old woodcut-family symbols (35 symbols and 25 myths in 8 print styles) can s
 
 ### Magazine furniture, as design
 
-- **Logo:** "AGS|" small, bottom left.
+- **Logo:** the footnote (AGS with its star), small, bottom left.
 - **Folio:** "No. 014 · B1" in mono, top left or bottom right.
 - **Section tag:** mono capitals in a pill, top right.
 - **Pull quote:** Bricolage ExtraBold with a Chartreuse bar to its left.

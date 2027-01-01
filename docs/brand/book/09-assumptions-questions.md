@@ -29,25 +29,25 @@
 19. Wellbeing pictures show faces only in real photos (your own, with an OK, or stock with a model release). Families are adults only, and meditation pictures have no candles, incense or statues.
 20. "The signs" means the twelve zodiac signs. Maison Tarot's repository holds only tarot cards; signs in those designs existed only among The Astro Study's files. So AGS got its own signs from Maison Tarot's machine instead, and nothing moved between repositories.
 21. AGS is a Maison Tarot creation, as you said on 1 January, and shares its sign designs. Fonts stay separate until you say otherwise.
+22. **The logo** was chosen on 1 January 2027 in AGS tests: the logo family, four logos used in turn (the seal, the footnote, the name and the brackets). Each comes on lilac, beige or reversed, with a green, beige or lilac accent. It replaces the capitals with the bar.
 
 ## Open questions
 
-1. **The logo:** capitals won on 26 December, but on 1 January you said AGS alone means nothing without its full name. Five new ideas are in AGS tests: the footnote (AGS* with the name piled under it), the seal, the name as the logo, the asterisk (with five ways to draw its star) and the brackets.
-2. **Faces:** the planets and sign animals have small, simple faces. Keep them, or go face-free?
-3. **The website:** does astrostudy.co.uk become AGS, and do you want an AGS domain?
-4. **The editor's name:** your first name, or "The editor" for good?
-5. **The signs' designs:** eight of the twelve are also The Astro Study's social look. Keep all twelve for AGS, or only Maison Tarot's own four? And should the planets and aspects get the same treatment?
-6. **Your face:** on camera for YouTube? The old kit said "your face sometimes".
-7. **Your handwriting:** will you send a sample, so the red-pen notes are in your real hand?
-8. **"Demystify mysticism":** does AGS keep it, or does it go to Maison Tarot? Right now both use it, and both about pages open with the same origin story.
-9. **The names:** do you like readers, Conversation Class, Fluency Club and The Proof?
-10. **The levels:** are A1 to C2 right, or are plain words (beginner, middle, fluent) friendlier?
-11. **The AGS app:** it uses Inter today. Should it move to Bricolage Grotesque so the brand and the product look the same?
-12. **Gaps in the definitions library:** five harmonic aspects (decile, duodecile, quindecile, vigintile, novemseptile) have no angle, and tredecile is defined as 1/13 of the circle (27.7°), where most astrologers mean 108°. Their icons use lettered AGS forms (S7, N9, D10…) until the library settles them.
-13. **The serif:** keep Source Serif 4, or take Newsreader itself for AGS? Newsreader is Maison Tarot's title font, so Maison Tarot would then need a different serif.
-14. **Children in family pictures:** AGS's rules leave children out, so the families are adults. Keep it that way?
-15. **People:** which of the four new ways (hands only, one thin line, cut paper, silhouettes)?
-16. **Line weight:** now, 75%, 55% or 40%?
+1. **Faces:** the planets and sign animals have small, simple faces. Keep them, or go face-free?
+2. **The website:** does astrostudy.co.uk become AGS, and do you want an AGS domain?
+3. **The editor's name:** your first name, or "The editor" for good?
+4. **The signs' designs:** eight of the twelve are also The Astro Study's social look. Keep all twelve for AGS, or only Maison Tarot's own four? And should the planets and aspects get the same treatment?
+5. **Your face:** on camera for YouTube? The old kit said "your face sometimes".
+6. **Your handwriting:** will you send a sample, so the red-pen notes are in your real hand?
+7. **"Demystify mysticism":** does AGS keep it, or does it go to Maison Tarot? Right now both use it, and both about pages open with the same origin story.
+8. **The names:** do you like readers, Conversation Class, Fluency Club and The Proof?
+9. **The levels:** are A1 to C2 right, or are plain words (beginner, middle, fluent) friendlier?
+10. **The AGS app:** it uses Inter today. Should it move to Bricolage Grotesque so the brand and the product look the same?
+11. **Gaps in the definitions library:** five harmonic aspects (decile, duodecile, quindecile, vigintile, novemseptile) have no angle, and tredecile is defined as 1/13 of the circle (27.7°), where most astrologers mean 108°. Their icons use lettered AGS forms (S7, N9, D10…) until the library settles them.
+12. **The serif:** keep Source Serif 4, or take Newsreader itself for AGS? Newsreader is Maison Tarot's title font, so Maison Tarot would then need a different serif.
+13. **Children in family pictures:** AGS's rules leave children out, so the families are adults. Keep it that way?
+14. **People:** which of the four new ways (hands only, one thin line, cut paper, silhouettes)?
+15. **Line weight:** now, 75%, 55% or 40%?
 
 ## What I'll need from you for the social media strategy
 

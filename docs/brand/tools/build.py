@@ -391,6 +391,25 @@ def extras_html():
             '<div class="xwrap"><img class="xsheet" src="myths/x/silhouettes-sheet.png" alt="The 25 silhouettes: the ram, the bull, the twins, the crab, the lion, the maiden, the scales, the scorpion, the centaur archer, the sea-goat, the water bearer, the two fish and the planets’ gods" width="1800" height="1800" loading="lazy">'
             '<div class="sgzips"><button type="button" class="zip xt" data-href="myths/x/ags-myth-silhouettes.zip" data-file="ags-myth-silhouettes.zip">Download all 25 silhouettes (ZIP)</button></div>'
             '<p class="dlnote xmsg" aria-live="polite"></p></div>')
+# ---------- the logo family (tools/logo_family.py draws the files in marks/family) ----------
+LOGOD = D + 'marks/family/'
+def logo_family_html():
+    fam = json.load(open(LOGOD + 'family.json'))
+    titles = {l['id']: l['title'] for l in fam['logos']}
+    out = []
+    for v in fam['versions']:
+        tiles = []
+        for f in v['files']:
+            lid = f.split('-')[2]; png = f.replace('.svg', '.png'); label = html.escape(titles[lid] + ', ' + v['title'].lower())
+            tiles.append(f'<figure class="lgt"><img src="files/logo/{f}" alt="AGS, {label}" width="400" height="400" loading="lazy"><figcaption>{titles[lid]}</figcaption>'
+                         f'<div class="lgb"><button type="button" class="lgx" data-href="files/logo/{f}" data-file="{f}" aria-label="Download {label} as SVG">SVG</button>'
+                         f'<button type="button" class="lgx" data-href="files/logo/png/{png}" data-file="{png}" aria-label="Download {label} as PNG">PNG</button></div></figure>')
+        gb = ' gb' if v.get('ground') == 'beige' else ''   # beige logos sit on oat, so their circle shows
+        out.append(f'<p class="sglab lgrow">{html.escape(v["title"])}</p><div class="lggrid{gb}">{"".join(tiles)}</div>')
+    return ''.join(out)
+def logo_roles_html():
+    fam = json.load(open(LOGOD + 'family.json'))
+    return '<ul class="lgroles">' + ''.join(f'<li><strong>{l["title"]}:</strong> {l["role"]}</li>' for l in fam['logos']) + '</ul>'
 def signs_html():
     return panel_html('sg', 'signs', 'sign', 'signs', SIGN_DESIGNS, [(None, [(sign_slug(i, n), n.capitalize(), '', '') for i, n in enumerate(SIGN_NAMES)])])
 def myths_html():
@@ -410,8 +429,16 @@ def strike(text):
             f'<path d="M1 13 C 22 8, 48 15, 70 9 S 92 8, 99 7"/></svg></span>')
 def br(t):
     return f'<span class="br">{t}</span>'
+# the balanced twinkle, the star of the logo family, for the small marks in templates
+def lstar():
+    pts = []
+    for a, R, hw in [(-90 + i * 90, 142, 27) for i in range(4)] + [(-45 + i * 90, 104, 21) for i in range(4)]:
+        f = 46 / 142; t = math.radians(a); dx, dy = math.cos(t), math.sin(t); px, py = -dy, dx; cx = cy = 50
+        q = [(cx + px * hw * f, cy + py * hw * f), (cx + dx * R * f, cy + dy * R * f), (cx - px * hw * f, cy - py * hw * f), (cx - dx * hw * f * .6, cy - dy * hw * f * .6)]
+        pts.append('M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in q) + 'Z')
+    return f'<svg class="lstar" viewBox="0 0 100 100" aria-hidden="true"><path d="{"".join(pts)}" fill="currentColor" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/></svg>'
 def foot(line='Astrology, parsed.'):
-    return f'<div class="foot"><span class="logo">AGS<i></i></span><span class="fl">{line or ""}</span></div>'
+    return f'<div class="foot"><span class="logo">AGS{lstar()}</span><span class="fl">{line or ""}</span></div>'
 
 def wheel_svg():
     cx = cy = 200; R1, R2 = 182, 120
@@ -521,7 +548,7 @@ def tpl_lower():
 
 def tpl_cover(n, colour, main, lines, ill, sticker, scw='chartreuse'):
     cl = ''.join(f'<li>{l}</li>' for l in lines)
-    return f'''<div class="art r45 {colour} cover"><div class="cv-mast">AGS<i></i></div><p class="cv-issue">No. {n} · January 2027 · Read the whole sentence.</p>
+    return f'''<div class="art r45 {colour} cover"><div class="cv-mast">AGS{lstar()}</div><p class="cv-issue">No. {n} · January 2027 · Read the whole sentence.</p>
 <p class="h cv-main">{main}</p><ul class="cv-lines">{cl}</ul><div class="cv-ill">{lib_img(ill[0], ill[1], ill[2])}</div><div class="cv-stick">{lib_img("stickers", sticker, scw)}</div></div>'''
 
 # ---------- colour data ----------
@@ -543,23 +570,23 @@ banned_html = ''.join(pairrow(f, b, 'Never for text') for f, b in C['banned'])
 
 # ---------- profile kit ----------
 PROFILES = [
- ('Instagram', 'Profile photo', 'Upload 320 × 320 or more; shows as a circle about 110 px wide', 'AGS avatar on Purple'),
+ ('Instagram', 'Profile photo', 'Upload 320 × 320 or more; shows as a circle about 110 px wide', 'The seal, on lilac (green or beige)'),
  ('Instagram', 'Feed post', '4:5, 1080 × 1350. The grid shows 3:4 tiles and trims about 34 px each side', 'Scheduling tools such as Postly use Instagram’s API, which accepts 4:5 at most: 3:4 (1080 × 1440) only when posting in the app'),
  ('Instagram', 'Story', '1080 × 1920', 'Keep the top 250 px and bottom 340 px clear'),
  ('Instagram', 'Reel', '1080 × 1920', 'Keep the top 270 px, bottom 670 px and 65 px each side clear. The grid shows the centred 3:4 area'),
  ('Instagram', 'Highlight covers', '1080 × 1920 canvas', 'Icon inside the central 720 px circle'),
- ('TikTok', 'Profile photo', '200 × 200 or more', 'AGS avatar on Purple'),
+ ('TikTok', 'Profile photo', '200 × 200 or more', 'The seal, on lilac (green or beige)'),
  ('TikTok', 'Video', '1080 × 1920', 'Keep the top 240 px, bottom 660 px and 120 px each side clear, plus the 180 px button column on the right'),
- ('YouTube', 'Profile picture', '800 × 800', 'AGS avatar on Purple'),
+ ('YouTube', 'Profile picture', '800 × 800', 'The seal, on lilac (green or beige)'),
  ('YouTube', 'Channel banner', '2560 × 1440 (minimum 2048 × 1152, under 6 MB)', 'Everything important inside the centred 1546 × 423'),
  ('YouTube', 'Thumbnail', '16:9; 3840 × 2160 recommended since 2025–26, minimum 640 wide', 'Four words at most'),
- ('YouTube', 'Watermark', '150 × 150 or more, under 1 MB', 'The bar alone, or the avatar'),
- ('X', 'Profile photo', '400 × 400', 'AGS avatar on Oxblood'),
+ ('YouTube', 'Watermark', '150 × 150 or more, under 1 MB', 'The footnote, reversed or on lilac'),
+ ('X', 'Profile photo', '400 × 400', 'The seal, reversed'),
  ('X', 'Header', '1500 × 500', 'Avatar overlaps the lower left; keep text right of centre'),
  ('Threads', 'Profile photo', 'Same as Instagram', 'Mirrors Instagram if the account is Meta Verified'),
  ('Facebook', 'Page photo', '320 × 320 or more', 'Circle crop'),
  ('Facebook', 'Page cover', 'Design at 1640 × 720', 'Keep key content in the central 1280 × 624 (desktop and phone crops differ)'),
- ('Pinterest', 'Profile photo', '400 to 600 px square', 'AGS avatar on Chartreuse'),
+ ('Pinterest', 'Profile photo', '400 to 600 px square', 'The seal, on lilac'),
  ('Pinterest', 'Profile cover', '800 × 450 or more (16:9)', ''),
  ('Pinterest', 'Pin', '1000 × 1500 (2:3)', 'Taller pins get cut off'),
  ('LinkedIn', 'Personal photo and banner', '400 × 400 · 1584 × 396', 'The photo overlaps the banner’s lower left'),
@@ -691,11 +718,9 @@ SIGN_MADE, MYTH_MADE = write_sign_assets(), write_myth_assets()
 SYM_MADE = write_sym_assets(); write_extras()
 rep = {
  '{{SPRITE}}': sprite + icon_sprite, '{{MASCOT}}': mascot, '{{PK_SMALL}}': lib_img('planets', 'venus', 'chartreuse'),
- '{{LOCKUP_H}}': svgfile('ags-lockup-horizontal.svg'), '{{LOCKUP_H_DARK}}': svgfile('ags-lockup-horizontal-dark.svg'),
- '{{LOCKUP_C}}': svgfile('ags-lockup-compact.svg'), '{{LOCKUP_S}}': svgfile('ags-lockup-stacked.svg'),
- '{{LOWER}}': svgfile('ags-lowercase-option.svg', 'ags, lowercase option'),
- '{{AV_PURPLE}}': svgfile('ags-avatar-purple.svg', 'AGS avatar on purple'), '{{AV_CHAR}}': svgfile('ags-avatar-chartreuse.svg', 'AGS avatar on chartreuse'),
- '{{AV_INK}}': svgfile('ags-avatar-ink.svg', 'AGS avatar on oxblood'), '{{AV_OAT}}': svgfile('ags-avatar-oat.svg', 'AGS avatar on oat'),
+ '{{LOGO_FAMILY}}': logo_family_html(), '{{LOGO_ROLES}}': logo_roles_html(), '{{LSTAR}}': lstar(), '{{LOGO_N}}': str(len(glob.glob(LOGOD + '*.svg'))),
+ '{{LOGO_HEAD}}': ''.join(f'<img src="files/logo/ags-logo-{k}.svg" alt="AGS, {t}" width="400" height="400">' for k, t in (('seal-lilac-green', 'the seal'), ('footnote-lilac', 'the footnote'), ('name-lilac-green', 'the name'), ('brackets-lilac-green', 'the brackets'))),
+ '{{LOGO_XAV}}': '<img src="files/logo/ags-logo-seal-reversed-green.svg" alt="" width="400" height="400">',
  '{{BOARD}}': ''.join(board),
  '{{T_REDPEN}}': tpl_redpen(), '{{T_PARSE}}': tpl_parse(), '{{T_STORY}}': tpl_story(),
  '{{T_CAR_COVER}}': c_r, '{{T_CAR_INNER}}': c_i, '{{T_CAR_CLOSE}}': c_c,
@@ -736,9 +761,17 @@ print('symbols page', write_companion(), 'bytes')
 import zipfile
 for sub in ('illos', 'files', 'lib'):
     shutil.rmtree(OUT + sub, ignore_errors=True)
-os.makedirs(OUT + 'files/marks')
-for f in glob.glob(D + 'marks/*.svg'):
-    shutil.copy(f, OUT + 'files/marks/')
+os.makedirs(OUT + 'files/logo/png')
+for f in sorted(glob.glob(LOGOD + '*.svg')):
+    shutil.copy(f, OUT + 'files/logo/')
+for f in sorted(glob.glob(LOGOD + 'png/*.png')):
+    shutil.copy(f, OUT + 'files/logo/png/')
+with zipfile.ZipFile(OUT + 'files/ags-logo-family.zip', 'w', zipfile.ZIP_DEFLATED) as lz:
+    for f in sorted(glob.glob(LOGOD + '*.svg')):
+        lz.write(f, 'svg/' + os.path.basename(f))
+    for f in sorted(glob.glob(LOGOD + 'png/*.png')):
+        lz.write(f, 'png/' + os.path.basename(f))
+    lz.writestr('README.txt', 'AGS logo family, chosen 1 January 2027: the seal, the footnote, the name and the brackets, on three grounds: on lilac and reversed with a green or a beige accent, on beige with a green or a lilac accent (the footnote stays two-colour). svg/: letters drawn as shapes. png/: 2000 x 2000, transparent outside the circle. One logo per piece; see the brand kit for the rules.\n')
 shutil.copy(OUT + 'tokens.json', OUT + 'files/tokens.json')
 if os.path.exists(D + 'glyphs/sprite.svg'):
     shutil.copy(D + 'glyphs/sprite.svg', OUT + 'files/glyphs-sprite.svg')
@@ -760,13 +793,15 @@ with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED) as z:
             z.writestr(f'icons/{sub}/{os.path.basename(f)}', open(f).read().replace('currentColor', '#340404'))
     for f in sorted(glob.glob(symd + '/*.svg')):
         z.write(f, f'icons/symbols/{os.path.basename(f)}')
-    for f in sorted(glob.glob(D + 'marks/*.svg')):
-        z.write(f, f'logo/{os.path.basename(f)}')
+    for f in sorted(glob.glob(LOGOD + '*.svg')):
+        z.write(f, f'logo/svg/{os.path.basename(f)}')
+    for f in sorted(glob.glob(LOGOD + 'png/*.png')):
+        z.write(f, f'logo/png/{os.path.basename(f)}')
     for f in ('tokens.json', 'glyphs-sprite.svg', 'brand-prompt.txt', 'copy-bank.md'):
         z.write(OUT + 'files/' + f, f)
     for f in sorted(glob.glob(SIGND + 'silhouettes/*.svg')):
         z.write(f, f'signs/silhouettes/{os.path.basename(f)}')
     nill = sum(len(LIB.get(k, [])) for k, _, _ in SET_ORDER)
-    z.writestr('README.txt', f'AGS | Astrology Grammar System, brand assets, 1 January 2027.\nillustrations/<set>/<name>--<colourway>.svg: {nill} illustrations, plus stickers and patterns, each in chartreuse, purple, sky and mono.\nsigns/silhouettes/: the twelve signs as plain black shapes to recolour. The signs in Maison Tarot\'s twelve designs, every version as 2000 px PNG, download from the kit (The illustration library, The signs) or take them from the repository: docs/brand/assets/signs/. Credit them "Signs by Maison Tarot".\nicons/: basic, houses, wellbeing, symbols (plain and --tile). logo/: lockups and avatars. Colours are the exact palette in tokens.json.\n')
+    z.writestr('README.txt', f'AGS | Astrology Grammar System, brand assets, 1 January 2027.\nillustrations/<set>/<name>--<colourway>.svg: {nill} illustrations, plus stickers and patterns, each in chartreuse, purple, sky and mono.\nsigns/silhouettes/: the twelve signs as plain black shapes to recolour. The signs in Maison Tarot\'s twelve designs, every version as 2000 px PNG, download from the kit (The illustration library, The signs) or take them from the repository: docs/brand/assets/signs/. Credit them "Signs by Maison Tarot".\nicons/: basic, houses, wellbeing, symbols (plain and --tile). logo/: the logo family, SVG (letters as shapes) and 2000 px PNG. Colours are the exact palette in tokens.json.\n')
 nfiles = sum(len(fs) for _, _, fs in os.walk(OUT + 'files'))
 print('built', len(PAGE), 'bytes; unreplaced:', left, '; glyphs:', len(glyphs), '; library:', {k: len(v) for k, v in LIB.items()}, '; files to publish:', nfiles + 1, '; zip KB:', os.path.getsize(zp) // 1024)

@@ -1,0 +1,92 @@
+{
+ "versions": [
+  {
+   "id": "lilac-green",
+   "title": "On lilac, green",
+   "ground": "lilac",
+   "files": [
+    "ags-logo-seal-lilac-green.svg",
+    "ags-logo-footnote-lilac.svg",
+    "ags-logo-name-lilac-green.svg",
+    "ags-logo-brackets-lilac-green.svg"
+   ]
+  },
+  {
+   "id": "lilac-beige",
+   "title": "On lilac, beige",
+   "ground": "lilac",
+   "files": [
+    "ags-logo-seal-lilac-beige.svg",
+    "ags-logo-footnote-lilac.svg",
+    "ags-logo-name-lilac-beige.svg",
+    "ags-logo-brackets-lilac-beige.svg"
+   ]
+  },
+  {
+   "id": "beige-green",
+   "title": "On beige, green",
+   "ground": "beige",
+   "files": [
+    "ags-logo-seal-beige-green.svg",
+    "ags-logo-footnote-beige.svg",
+    "ags-logo-name-beige-green.svg",
+    "ags-logo-brackets-beige-green.svg"
+   ]
+  },
+  {
+   "id": "beige-lilac",
+   "title": "On beige, lilac",
+   "ground": "beige",
+   "files": [
+    "ags-logo-seal-beige-lilac.svg",
+    "ags-logo-footnote-beige.svg",
+    "ags-logo-name-beige-lilac.svg",
+    "ags-logo-brackets-beige-lilac.svg"
+   ]
+  },
+  {
+   "id": "reversed-green",
+   "title": "Reversed, green",
+   "ground": "reversed",
+   "files": [
+    "ags-logo-seal-reversed-green.svg",
+    "ags-logo-footnote-reversed.svg",
+    "ags-logo-name-reversed-green.svg",
+    "ags-logo-brackets-reversed-green.svg"
+   ]
+  },
+  {
+   "id": "reversed-beige",
+   "title": "Reversed, beige",
+   "ground": "reversed",
+   "files": [
+    "ags-logo-seal-reversed-beige.svg",
+    "ags-logo-footnote-reversed.svg",
+    "ags-logo-name-reversed-beige.svg",
+    "ags-logo-brackets-reversed-beige.svg"
+   ]
+  }
+ ],
+ "logos": [
+  {
+   "id": "seal",
+   "title": "The seal",
+   "role": "Profile pictures everywhere: the full name is always in it."
+  },
+  {
+   "id": "footnote",
+   "title": "The footnote",
+   "role": "The corner of posts and carousels, the watermark on videos, the email sign-off."
+  },
+  {
+   "id": "name",
+   "title": "The name",
+   "role": "The website header, the YouTube banner, the newsletter, covers."
+  },
+  {
+   "id": "brackets",
+   "title": "The brackets",
+   "role": "Video thumbnails, the Parse this series, stickers."
+  }
+ ]
+}

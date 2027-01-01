@@ -28,6 +28,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--dpurple);outline-of
 .boardtop{background:#F1EAE0;color:#340404;padding-block:30px 10px}
 .boardtop .wrap{display:flex;align-items:center;justify-content:center;gap:2vw;flex-wrap:wrap}
 .boardtop .lock svg{width:min(560px,82vw);height:auto;display:block}
+.boardtop .lock{display:flex;gap:clamp(8px,1.6vw,14px)}.boardtop .lock img{width:clamp(64px,17vw,124px);height:auto;display:block}
 .boardtop .mascot{width:clamp(90px,14vw,150px)}
 .boardtop .mascot img{width:100%;height:auto;display:block}
 .boardtop .issue{width:100%;text-align:center;font:500 13px 'JetBrains Mono',monospace;color:rgba(52,4,4,.75);margin-top:6px}
@@ -198,6 +199,7 @@ th{font:500 12px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spac
 .foot{position:absolute;left:7cqw;right:7cqw;bottom:5.6cqw;display:flex;justify-content:space-between;align-items:flex-end;gap:3cqw;z-index:4}
 .foot .logo{font-weight:800;font-size:4.6cqw;line-height:1;display:inline-flex;align-items:center;gap:1cqw;letter-spacing:-.02em;font-variation-settings:"opsz" 12}
 .foot .logo i{display:inline-block;width:1.2cqw;height:5.8cqw;border-radius:2cqw;background:#D7DC38;border:.34cqw solid #340404}
+.foot .logo .lstar{width:2.8cqw;height:2.8cqw;align-self:flex-start;margin:-.9cqw 0 0 -.2cqw}
 .inkt .foot .logo i{border:0}
 .foot .fl{font-weight:600;font-size:2.8cqw;line-height:1.2;text-align:right}
 .br{white-space:nowrap;color:var(--brt,#8F69AF)}
@@ -260,6 +262,7 @@ th{font:500 12px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spac
 .lt-n{font-weight:800;font-size:3.2cqw;line-height:1}.lt-r{font:500 1.5cqw/1.4 'JetBrains Mono',monospace}
 .cv-mast{position:absolute;left:6cqw;top:4cqw;font-weight:800;font-size:25cqw;line-height:.8;letter-spacing:-.04em;display:flex;align-items:flex-start;gap:1.8cqw;font-variation-settings:"opsz" 12}
 .cv-mast i{width:3.6cqw;height:21cqw;background:#D7DC38;border:.7cqw solid #340404;border-radius:2cqw;margin-top:.6cqw}
+.cv-mast .lstar{width:11cqw;height:11cqw;margin-top:-2.6cqw}
 .char .cv-mast i{background:#FFF3E7}
 .cv-issue{position:absolute;left:6.6cqw;top:27.5cqw;font:500 2.2cqw 'JetBrains Mono',monospace}
 .cv-main{position:absolute;left:6cqw;right:32%;top:35cqw;font-size:9cqw!important}
@@ -273,13 +276,14 @@ th{font:500 12px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spac
 .banner .safe-area{position:absolute;left:19.8%;right:19.8%;top:35.3%;bottom:35.3%;outline:.3cqw dashed #340404;display:flex;align-items:center;justify-content:center;gap:2.4cqw}
 .banner .bt{font-weight:800;font-size:5.4cqw;line-height:1;color:#340404;letter-spacing:-.03em;font-variation-settings:"opsz" 12;display:flex;align-items:center;gap:.6cqw}
 .banner .bt i{display:inline-block;width:1cqw;height:5.6cqw;background:#D7DC38;border:.3cqw solid #340404;border-radius:1cqw}
+.bt .lstar{width:3.4cqw;height:3.4cqw;align-self:flex-start;margin-top:-.9cqw}
 .banner .bs{font-weight:600;font-size:1.7cqw;line-height:1.3;color:#340404}
 .banner .lab{position:absolute;left:2cqw;top:2cqw;font:500 1.5cqw 'JetBrains Mono',monospace;color:#340404}
 .banner .bpk{position:absolute;right:21%;bottom:0;width:8%}.banner .bpk img{width:100%;display:block}
 .xhead{container-type:inline-size;position:relative;aspect-ratio:3/1;background:#D7DC38;border-radius:12px;overflow:hidden}
 .xhead .xt{position:absolute;right:5cqw;top:50%;transform:translateY(-50%);font-weight:800;font-size:6cqw;line-height:1;color:#340404;text-align:right;letter-spacing:-.03em}
 .xhead .xt del{text-decoration-color:#F14141;text-decoration-thickness:.7cqw}
-.xhead .xav{position:absolute;left:4cqw;bottom:-6cqw;width:22cqw}.xhead .xav svg{width:100%;height:auto;display:block}
+.xhead .xav{position:absolute;left:4cqw;bottom:-6cqw;width:22cqw}.xhead .xav svg,.xav img{width:100%;height:auto;display:block}
 .hls{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px}
 .hlc{text-align:center;font-size:13.5px;width:86px;font-weight:600}
 .hl-circ{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;margin:0 auto 6px;color:#340404}
@@ -342,6 +346,7 @@ html:not(.can-dl) .lcard .dl{display:none}
 .sgart{display:block;width:100%;height:100%}
 .sgpk{position:absolute;display:block;height:auto;aspect-ratio:1}
 .sgname{font:700 13.5px/1.2 'Bricolage Grotesque',sans-serif;text-align:center}.sgname small{display:block;font-weight:500;font-size:11.5px;line-height:1.25;opacity:.75;margin-top:2px}.sgglab{margin-top:18px!important}.xgrid{display:grid;gap:10px;margin-top:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,104px),1fr))}@media(min-width:700px){.xgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}.xt:not(.zip){appearance:none;border:1.5px solid var(--rule);border-radius:16px;padding:7px 7px 9px;background:var(--card);color:var(--fg);cursor:pointer;display:flex;flex-direction:column;gap:6px;font:inherit}.xbox{display:block;aspect-ratio:1;border-radius:11px;background-repeat:no-repeat}.xsheet{display:block;width:100%;max-width:720px;height:auto;margin-top:14px;border-radius:14px;border:1.5px solid var(--rule)}
+.lggrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px;background:#FFF3E7;border-radius:18px;padding:12px}@media(min-width:700px){.lggrid{grid-template-columns:repeat(4,minmax(0,1fr))}}.lgt{margin:0;display:flex;flex-direction:column;gap:6px;align-items:center}.lgt img{display:block;width:100%;height:auto}.lgt figcaption{font:700 13.5px/1.2 'Bricolage Grotesque',sans-serif;color:#340404;text-align:center}.lgb{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.lgb button{font:700 12.5px 'JetBrains Mono',monospace;min-height:36px;padding:0 12px;border-radius:99px;border:1.5px solid rgba(52,4,4,.25);background:#fff;color:#340404;cursor:pointer}.lgb button:focus-visible{outline:3px solid #8F69AF;outline-offset:2px}.lggrid.gb{background:#F1EAE0;box-shadow:inset 0 0 0 1.5px rgba(52,4,4,.12)}.lgrow{margin-top:14px!important}.lgroles li,.lgrules li{margin:4px 0}.lgroles,.lgrules{max-width:46em}
 .sgall{margin-top:12px}.sgzips{display:flex;flex-wrap:wrap;gap:8px}.sgzips .zip{margin-top:6px}.sgall .sglab{margin-top:16px!important}
 button.zip{border:0;cursor:pointer}
 .sgdlg{border:2px solid var(--fg);border-radius:20px;padding:0;background:var(--card);color:var(--fg);width:min(460px,calc(100vw - 24px));max-height:calc(100vh - 24px)}
@@ -420,7 +425,7 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 </head>
 <body>
 {{SPRITE}}
-<header class="boardtop"><div class="wrap"><div class="lock">{{LOCKUP_H}}</div><div class="mascot">{{MASCOT}}</div><p class="issue">Brand kit · No. 001 · 26 December 2026 · Direction: Grammar Club</p></div></header>
+<header class="boardtop"><div class="wrap"><div class="lock">{{LOGO_HEAD}}</div><div class="mascot">{{MASCOT}}</div><p class="issue">Brand kit · No. 001 · 26 December 2026 · Direction: Grammar Club</p></div></header>
 
 <section class="sum" id="summary" style="border-bottom:0"><div class="wrap sum-grid">
 <div>
@@ -458,30 +463,22 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 
 <section id="copy"><div class="wrap"><span class="stag">Copy bank</span><h2>Copy bank</h2><p class="intro">Taglines, bios for every platform, hooks, calls to engage, hot takes, sample posts, the welcome email, YouTube titles, replies and rewrites, all in voice. Every meaning was checked against the AGS definitions library.</p><div class="prose">{{COPY}}</div></div></section>
 
-<section id="marks"><div class="wrap"><span class="stag s">Visuals · identity</span><h2>The logo, the avatar, the bar</h2>
-<p class="intro">The wordmark is AGS in Bricolage Grotesque ExtraBold, at the small optical size, so the little notches (ink traps) show in the G and the S. The bar from the name is a chartreuse cursor, outlined in oxblood on light grounds. It always stands upright after the name.</p>
-<div class="marks">
-<figure class="mk p">{{LOCKUP_H}}<figcaption>Horizontal: banners, website header, newsletter.</figcaption></figure>
-<figure class="mk i">{{LOCKUP_H_DARK}}<figcaption>Horizontal, on Oxblood.</figcaption></figure>
-<figure class="mk c">{{LOCKUP_C}}<figcaption>Compact: when width is short.</figcaption></figure>
-<figure class="mk v">{{LOCKUP_S}}<figcaption>Stacked: covers, square spaces.</figcaption></figure>
-<figure class="mk c">{{LOWER}}<figcaption>Option, not the default: lowercase, closer to your reference. Say if you prefer it.</figcaption></figure>
-</div>
-<h3 class="h3x">Avatar and monogram</h3>
-<p class="intro">AGS and the bar on Purple: the main avatar. Chartreuse and Oxblood are the alternates. It still reads at 40 px.</p>
-<div class="avs"><div class="a160">{{AV_PURPLE}}160 px</div><div class="a96">{{AV_CHAR}}96 px</div><div class="a96">{{AV_INK}}96 px</div><div class="a40">{{AV_PURPLE}}40 px</div><div class="a40">{{AV_CHAR}}40 px</div><div class="a40">{{AV_INK}}40 px</div></div>
-<h3 class="h3x">Clear space and sizes</h3>
-<div class="cs"><div class="box">{{LOCKUP_H}}<span style="left:6px;top:4px">half the cap height</span></div></div>
-<p class="cap">Keep half the cap height of “AGS” free on every side. Smallest sizes: horizontal lockup 120 px wide on screen (30 mm in print), avatar 32 px.</p>
-<h3 class="h3x">Misuse</h3>
-<div class="misuse">
-<div class="mis"><div class="demo" style="background:#FFF3E7;color:#C4BBFE;font-size:42px">AGS</div><p>Purple or Chartreuse letters on Cream or Oat: they vanish (1.6 : 1 and 1.2 : 1).</p></div>
-<div class="mis"><div class="demo" style="background:#F1EAE0;color:#340404;font-size:42px;gap:10px;display:flex;justify-content:center;align-items:center"><i style="width:9px;height:44px;background:#D7DC38;border:2.5px solid #340404;border-radius:6px;transform:rotate(90deg)"></i>AGS</div><p>The bar before the name, or lying down. It’s a cursor: it comes after, upright.</p></div>
-<div class="mis"><div class="demo" style="background:#F1EAE0;color:#340404;font-size:42px"><span style="transform:scaleX(1.6);display:inline-block">AGS</span></div><p>Stretched, squashed or set in another font.</p></div>
-<div class="mis"><div class="demo" style="background:linear-gradient(135deg,#7b3fe4,#e45fbf);color:#fff;font-size:40px">AGS ✨</div><p>Purple gradients, sparkles, moons or stars added.</p></div>
-<div class="mis"><div class="demo" style="background:#F1EAE0;color:#340404;font-size:18px;font-weight:600">Learn with AGS | today</div><p>The bar as punctuation in running text. It belongs to the name and to notation only.</p></div>
-<div class="mis"><div class="demo" style="background:radial-gradient(circle at 30% 40%,#c9a37a,#4a3a33);color:#340404;font-size:42px">AGS</div><p>Oxblood letters straight on a busy photo. Use the avatar, or a Cream panel behind the logo.</p></div>
-</div>
+<section id="marks"><div class="wrap"><span class="stag s">Visuals · identity</span><h2>The logo family</h2>
+<p class="intro">Four logos, used in turn: the seal, the footnote, the name and the brackets. Each comes on three grounds: lilac, beige, and reversed (lilac on oxblood). On lilac and reversed the accent is green or beige; on beige it is green or lilac. The accent is the seal’s thin circle, a highlight behind Grammar and the brackets’ dot. The footnote stays two-colour. The star is the balanced twinkle. Chosen in AGS tests on 1 January 2027.</p>
+<div class="xwrap">{{LOGO_FAMILY}}<p class="dlnote xmsg" aria-live="polite"></p>
+<div class="sgzips"><button type="button" class="zip lgx" data-href="files/ags-logo-family.zip" data-file="ags-logo-family.zip">Download all {{LOGO_N}} logos (SVG and PNG, ZIP)</button></div></div>
+<p class="dlnote">Every SVG has its letters drawn as shapes, so it looks the same without the font. Every PNG is 2000 × 2000 px, transparent outside the circle.</p>
+<h3 class="h3x">Where each one goes</h3>
+{{LOGO_ROLES}}
+<h3 class="h3x">Rules</h3>
+<ul class="lgrules">
+<li>One logo per piece, never two side by side. Use them in turn.</li>
+<li>On light grounds, the lilac or beige versions; on dark grounds and busy photos, the reversed ones. On social media the dark ones stay a small touch.</li>
+<li>One accent per logo: green or beige on lilac and reversed, green or lilac on beige. No other colours, no gradients, no extra stars or sparkles.</li>
+<li>Keep the seal’s circle thin. Letters are never in the accent colour: Grammar keeps its highlight.</li>
+<li>Smallest sizes on screen: 32 px for the seal and the brackets, 48 px for the footnote and the name. Keep a tenth of the logo’s width clear all round.</li>
+<li>Never stretch, squash or redraw the letters.</li>
+</ul>
 </div></section>
 
 <section id="colours"><div class="wrap"><span class="stag">Visuals · colour</span><h2>Colours</h2>
@@ -603,8 +600,8 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 <section id="profiles"><div class="wrap"><span class="stag s">Profile kit</span><h2>Every platform’s profile</h2>
 <p class="intro">Sizes checked in December 2026 against each platform’s help pages, or flagged where only third parties publish them.</p>
 <div class="prof">
-<div><div class="banner"><span class="lab">YouTube banner 2560 × 1440 · dashed: safe area 1546 × 423</span><div class="safe-area"><span class="bt">AGS<i></i></span><span class="bs">Astrology, parsed.<br>New lessons every week.</span></div><div class="bpk">{{PK_SMALL}}</div></div><p class="cap">YouTube banner. TVs show the whole image; phones show only the dashed area.</p></div>
-<div><div class="xhead"><div class="xt"><del>Venus = love.</del><br>Venus evaluates.</div><div class="xav">{{AV_INK}}</div></div><p class="cap">X header 1500 × 500 (LinkedIn 1584 × 396 works the same way). The avatar covers the lower left, so text sits right.</p></div>
+<div><div class="banner"><span class="lab">YouTube banner 2560 × 1440 · dashed: safe area 1546 × 423</span><div class="safe-area"><span class="bt">AGS{{LSTAR}}</span><span class="bs">Astrology, parsed.<br>New lessons every week.</span></div><div class="bpk">{{PK_SMALL}}</div></div><p class="cap">YouTube banner. TVs show the whole image; phones show only the dashed area.</p></div>
+<div><div class="xhead"><div class="xt"><del>Venus = love.</del><br>Venus evaluates.</div><div class="xav">{{LOGO_XAV}}</div></div><p class="cap">X header 1500 × 500 (LinkedIn 1584 × 396 works the same way). The avatar covers the lower left, so text sits right.</p></div>
 </div>
 <h3 class="h3x">Instagram highlight covers</h3>
 <div class="hls">{{HIGHLIGHTS}}</div>
@@ -622,7 +619,7 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 <div class="files">
 <div class="file"><a href="files/tokens.json">tokens.json</a><p>Colours, themes, contrast ratios, fonts, type scale, spacing, line weights.</p></div>
 <div class="file"><a href="files/glyphs-sprite.svg">glyphs-sprite.svg</a><p>Every astrology symbol as an SVG symbol, ready for code.</p></div>
-<div class="file"><a href="files/marks/ags-lockup-horizontal.svg">Logo files</a><p>Horizontal, compact, stacked (light and dark), the lowercase option, avatars (Purple, Chartreuse, Oxblood, Oat), the bar.</p></div>
+<div class="file"><a href="#marks">Logo files</a><p>The logo family: the seal, the footnote, the name and the brackets, every version as SVG and 2000 px PNG, one at a time or as a ZIP.</p></div>
 <div class="file"><a href="files/brand-prompt.txt">brand-prompt.txt</a><p>The prompt above, as plain text.</p></div>
 <div class="file"><a href="files/copy-bank.md">copy-bank.md</a><p>The full copy bank, as Markdown.</p></div>
 <div class="file"><a href="files/ags-brand-assets.zip" download>ags-brand-assets.zip</a><p>Everything in one file: 90 illustrations in four colourways, stickers, patterns, every icon and symbol, and the logo files.</p></div>

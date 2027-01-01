@@ -377,7 +377,7 @@ Nine slides, 1080 × 1350. The brackets build up from slide 3 to slide 5, each n
 
 **0:26 to 0:30**
 
-- On screen: Your Venus has a sentence too. Then the end card: the AGS| mark and "Astrology, parsed." The bar in the mark blinks twice.
+- On screen: Your Venus has a sentence too. Then the end card: the footnote logo and "Astrology, parsed." Its star twinkles once.
 - Voice: Your Venus has a sentence too. Write it in the comments.
 
 The voice is 71 words: about 28 seconds at a calm pace.

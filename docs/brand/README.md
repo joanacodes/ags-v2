@@ -27,7 +27,7 @@ The brand book for AGS | Astrology Grammar System, version 1, 26 December 2026, 
 | `brand-prompt.txt` | The brand in one prompt, under 600 words, for future threads. |
 | `tokens.json` | Colours, themes, measured contrast, fonts, type scale, spacing and line weights. |
 | `contrast.json` | Every colour pair's WCAG contrast ratio. |
-| `marks/` | Logo lockups (light and dark), the lowercase option, avatars (Purple, Chartreuse, Oxblood, Oat) and the bar, all outlined to paths. |
+| `marks/` | The logo family in `marks/family/`: the seal, the footnote, the name and the brackets on lilac, beige and reversed, 21 SVGs with the letters drawn as shapes, 2000 px PNGs in `png/`, and `family.json` for the kit. The retired lockups, avatars and bar are in `marks/retired/`. |
 | `glyphs/` | The AGS glyph set: 62 symbols (planets, signs, 23 aspects, angles, points, elements, modes, retrograde), `sprite.svg` and `glyphs.json`. |
 | `assets/illustrations/` | 78 illustrations in 9 sets (scenes, planets, aspects, houses, angles, points, elements, modes, techniques), plus stickers and patterns, each as `<name>--chartreuse/purple/sky/mono.svg`. The sign emblems were retired on 1 January 2027. |
 | `assets/signs/` | The twelve signs in Maison Tarot's twelve designs, shared with Maison Tarot since 1 January 2027 (credit: "Signs by Maison Tarot"): 672 PNGs at 2000 × 2000 px, in every version, transparent ones included, plus the plain shapes. See its README. |

@@ -171,7 +171,7 @@
   };
   initPanel('sg'); initPanel('my'); initPanel('sy');
   // the extras: files downloaded as they are
-  document.querySelectorAll('.xt').forEach(b => b.addEventListener('click', async () => {
+  document.querySelectorAll('button.xt, button.lgx').forEach(b => b.addEventListener('click', async () => {
     const m = b.closest('.xwrap').querySelector('.xmsg'); b.disabled = true; m.textContent = 'Preparing…';
     try {
       const r = await fetch(b.dataset.href); if (!r.ok) throw new Error('fetch');
