@@ -22,11 +22,10 @@ def avatar(inner, bg, label):
     return f'<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{label}"><circle cx="200" cy="200" r="200" fill="{bg}"/>{inner}</svg>'
 
 def seal(ink, bg, acc, ids):
-    """the inner circle in the accent, drawn wide enough to keep its colour at profile-picture size"""
+    """the inner circle in the accent, at its original thin line (Joana: the first thickness was good)"""
     sep = lambda x: star(x, 200, 13, ink)
-    edge = f'<circle cx="200" cy="200" r="127" fill="none" stroke="{ink}" stroke-width="2"/><circle cx="200" cy="200" r="115" fill="none" stroke="{ink}" stroke-width="2"/>' if bg == LIL else ''
     return avatar(f'<defs><path id="{ids}T" d="M200 336A136 136 0 1 1 200 64A136 136 0 1 1 200 336"/><path id="{ids}B" d="M200 43A157 157 0 1 0 200 357A157 157 0 1 0 200 43"/></defs>'
-        f'<circle cx="200" cy="200" r="121" fill="none" stroke="{acc}" stroke-width="12"/>{edge}'
+        f'<circle cx="200" cy="200" r="121" fill="none" stroke="{acc}" stroke-width="3"/>'
         f'<text font-family="\'Bricolage Grotesque\',sans-serif" font-weight="700" font-size="29" fill="{ink}" style="letter-spacing:.12em"><textPath href="#{ids}T" startOffset="50%" text-anchor="middle">ASTROLOGY · GRAMMAR</textPath></text>'
         f'<text font-family="\'Bricolage Grotesque\',sans-serif" font-weight="700" font-size="29" fill="{ink}" style="letter-spacing:.12em"><textPath href="#{ids}B" startOffset="50%" text-anchor="middle">SYSTEM</textPath></text>'
         + sep(54) + sep(346) + f'<text x="200" y="236" {F} font-size="102" fill="{ink}" text-anchor="middle" {S12}>AGS</text>', bg, 'The seal')
