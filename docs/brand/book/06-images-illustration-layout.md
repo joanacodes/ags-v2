@@ -91,9 +91,9 @@ Smiling people, rest and meditation, families and friends. In AGS these pictures
 | --- | --- |
 | **Subject** | Astrology itself, always. The planets, the signs, the houses, the aspects, the angles and the techniques, drawn so that each picture teaches what the thing does. |
 | **Meaning** | Every idea comes from the AGS definitions library. Each planet acts out its verb: the Sun organizes, the Moon regulates, Mercury processes, Venus evaluates, Mars initiates, Jupiter expands, Saturn establishes structure, Uranus innovates, Neptune imagines, Pluto transforms. Signs show their mode, and never a stereotype. |
-| **Line** | Thin Oxblood outlines: 2.5 on a 240-unit canvas (about 1%), details 1.5 to 2, never more than 3. Smooth, confident, gently hand-drawn. |
+| **Line** | Thin Oxblood outlines: 2.5 on a 240-unit canvas (about 1%), details 1.5 to 2, never more than 3. Smooth, confident, gently hand-drawn. On 1 January you found them too thick: AGS tests shows the same pictures at 75%, 55% and 40%, and the weight you pick goes to every picture. |
 | **Fills** | Flat colours from the palette only. No gradients, no shading, no glitter, no sparkles. |
-| **Characters** | Planets are round, with a small glyph badge, a simple face, thin arms with round hands and short legs. Sign emblems use the same friendly face. People are adults, simple, and never recognisable. |
+| **Characters** | Planets are round, with a small glyph badge, a simple face, thin arms with round hands and short legs. People are adults, simple, and never recognisable. You found the people figures ugly on 1 January: four new ways to show people (hands only, one thin line, cut paper, silhouettes in Maison Tarot's design) are in AGS tests, and the old figures go when you pick. |
 | **Stars** | Only small dots and tiny plus marks. |
 | **Detail** | Every illustration still reads at 64 px. |
 
@@ -112,13 +112,27 @@ Planets default to Chartreuse (they're verbs), signs to Purple (modifiers) and h
 | Set | What's in it |
 | --- | --- |
 | **Planets** | The ten planets, each acting out its verb, plus retrograde: a planet walking backwards to review, not reverse. |
-| **Signs** | The twelve emblems (the ram, the bull, the twins and the rest), each acting out a mode from the library. |
 | **Aspects** | Eleven aspects, drawn as two planets working something out together, from the conjunction's tandem to the square's shared push. |
 | **Angles and points** | The ascendant, descendant, midheaven, IC and vertex as horizon scenes; the nodes, Chiron and Lilith. |
 | **Elements and modes** | Fire, earth, air and water; cardinal, fixed and mutable. |
 | **Houses** | Twelve rooms, one series: the context where each planet acts. |
 | **Techniques** | Synastry, composite, transits, returns, progressions, solar arc, profections, lunations and eclipses. |
 | **Scenes** | Life with AGS: reading a chart, practising with a friend (with their OK), the red pen on a horoscope, the blind test, The Proof, Conversation Class. |
+
+The twelve sign emblems (the ram, the bull, the twins and the rest) were retired on 1 January 2027. The signs now come in Maison Tarot's designs, below.
+
+### The signs, in Maison Tarot's designs
+
+Since 1 January 2027, AGS and Maison Tarot share these designs. AGS is a Maison Tarot creation, so on social media the pictures are credited "Signs by Maison Tarot".
+
+| | |
+| --- | --- |
+| **What** | The twelve signs in Maison Tarot's twelve designs: 144 pictures, each 2000 × 2000 px. |
+| **The designs** | Line, brush, stipple, halftone, mosaic, constellation, woodcut and paper cut (the first eight), then Maison Tarot's own four: contour lines, ruled lines, scratchboard and stencil. The first eight are also the look of The Astro Study's social pictures; Maison Tarot's own pictures use only its four. |
+| **Versions** | White on black, black on white, white ink on a transparent ground, black ink on a transparent ground; Maison Tarot's own four add its gold, on black and on a transparent ground. The kit's signs panel makes any AGS ink on any AGS ground, or on a transparent ground, from the same pixels. |
+| **How they were made** | AGS's own sign shapes (the glyph set), drawn bolder, then rendered with Maison Tarot's own design machine. Maison Tarot's repository was only read, never changed; no file was copied from The Astro Study. |
+| **Files** | `assets/signs/<design>/<number>-<sign>--<version>.png`, and `assets/signs/silhouettes/` for the plain shapes to recolour. |
+| **Use** | One design per post or carousel. One sign per tile, large, with room round it. Oxblood on oat or cream, or cream on oxblood, unless the post's colour says otherwise. |
 
 ### Icons
 
