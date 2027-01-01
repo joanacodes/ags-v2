@@ -1,0 +1,38 @@
+{
+ "parsed": {
+  "title": "Parsed",
+  "caption": "A twelve-scalloped seal stamped \"Parsed\", with the Mercury glyph: Mercury processes information and creates meaning, which is what parsing a placement does.",
+  "symbol": "planet-mercury",
+  "role": "scene"
+ },
+ "practised": {
+  "title": "Practised on a real person",
+  "caption": "A round stamp for homework done on a real chart, with consent: a small chart wheel above \"Practised on a real person\".",
+  "symbol": null,
+  "role": "scene"
+ },
+ "level-a1": {
+  "title": "Level A1",
+  "caption": "A shield for the first level of the AGS ladder (A1, one term), marked with Aries, the first sign of the zodiac.",
+  "symbol": "sign-aries",
+  "role": "scene"
+ },
+ "red-pen": {
+  "title": "Red pen",
+  "caption": "A paper card for Red Pen corrections, underlined in red, with the Saturn glyph: Saturn establishes structure, as the red pen restores the grammar of a sentence.",
+  "symbol": "planet-saturn",
+  "role": "scene"
+ },
+ "hot-take": {
+  "title": "Hot take",
+  "caption": "A burst for a confident one-line opinion, with the Mars glyph: Mars initiates assertion, a take that opens the argument.",
+  "symbol": "planet-mars",
+  "role": "scene"
+ },
+ "field-notes": {
+  "title": "Field notes",
+  "caption": "A ringed notebook for Field Notes, tests published with their misses, with the Moon glyph from the first test: can people spot their own Moon, blind?",
+  "symbol": "planet-moon",
+  "role": "scene"
+ }
+}

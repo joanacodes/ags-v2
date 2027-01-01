@@ -1,0 +1,68 @@
+{
+ "venus": {
+  "title": "Venus evaluates",
+  "caption": "Venus weighs value, taste and preference: here she inspects a gem through a magnifying glass.",
+  "symbol": "planet-venus",
+  "role": "verb"
+ },
+ "sun": {
+  "title": "The Sun organizes",
+  "caption": "The Sun, at the centre, sets each small planet on its orbit: identity, vitality and purpose organized around one living centre.",
+  "symbol": "planet-sun",
+  "role": "verb"
+ },
+ "moon": {
+  "title": "The Moon regulates",
+  "caption": "The crescent Moon pours a calming cup of tea: it tends needs and steadies emotional processing so that security is felt.",
+  "symbol": "planet-moon",
+  "role": "verb"
+ },
+ "mercury": {
+  "title": "Mercury processes",
+  "caption": "Small, winged-footed Mercury reads an incoming letter and puts it into words: information processed, meaning made, communication enabled.",
+  "symbol": "planet-mercury",
+  "role": "verb"
+ },
+ "mars": {
+  "title": "Mars initiates",
+  "caption": "Mars presses the big start button, ready to go: action, effort and directed agency begin here.",
+  "symbol": "planet-mars",
+  "role": "verb"
+ },
+ "jupiter": {
+  "title": "Jupiter expands",
+  "caption": "Big, banded Jupiter unrolls a long map with one route across it: understanding widens and meaning is pieced together.",
+  "symbol": "planet-jupiter",
+  "role": "verb"
+ },
+ "saturn": {
+  "title": "Saturn establishes structure",
+  "caption": "Ringed Saturn builds a brick wall and checks it with a spirit level: structure, responsibility and boundaries made to last.",
+  "symbol": "planet-saturn",
+  "role": "verb"
+ },
+ "uranus": {
+  "title": "Uranus innovates",
+  "caption": "Uranus, with its upright ring, flips the big switch and the bulb lights up: innovation and change, a new idea switched on.",
+  "symbol": "planet-uranus",
+  "role": "verb"
+ },
+ "neptune": {
+  "title": "Neptune imagines",
+  "caption": "Neptune paints clouds on an easel and one drifts past the frame: imagination and symbolic perception, loosening a boundary that isn't needed.",
+  "symbol": "planet-neptune",
+  "role": "verb"
+ },
+ "pluto": {
+  "title": "Pluto transforms",
+  "caption": "Small Pluto holds out a twig as a butterfly leaves its opened chrysalis: transformation and regeneration, the old form left behind.",
+  "symbol": "planet-pluto",
+  "role": "verb"
+ },
+ "retrograde": {
+  "title": "Retrograde reviews",
+  "caption": "A planet with the retrograde sign steps back along its looping path, rereading its map: review and inward processing, not reverse.",
+  "symbol": "marker-retrograde",
+  "role": "direction"
+ }
+}

@@ -1,0 +1,54 @@
+<svg viewBox="0 0 240 240" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- sky dots -->
+  <g fill="#K#">
+    <circle cx="30" cy="40" r="1.6"/><circle cx="210" cy="36" r="1.4"/><circle cx="34" cy="96" r="1.4"/><circle cx="206" cy="150" r="1.8"/>
+  </g>
+  <path d="M196 58.5v11M190.5 64h11" stroke="#K#" stroke-width="1.75"/>
+  <!-- aspect badge -->
+  <circle cx="120" cy="30" r="14" fill="#W#" stroke="#K#" stroke-width="2"/>
+  <g transform="translate(110.4 20.4) scale(0.8)" stroke="#K#" stroke-width="2"><path d="M5 4.5H19M5.75 19.5L12 4.5L18.25 19.5"/></g>
+  <!-- nail and hanging wire -->
+  <path d="M100.41 66.95L120 52L147.94 73.63" stroke="#K#" stroke-width="1.75"/>
+  <circle cx="120" cy="52" r="2.6" fill="#K#"/>
+  <!-- the crooked picture: a crescent in a night sky -->
+  <g transform="rotate(8 120 100)">
+    <rect x="80" y="70" width="80" height="60" rx="2" fill="#D#" stroke="#K#" stroke-width="2.5"/>
+    <rect x="88" y="78" width="64" height="44" fill="#C#" stroke="#K#" stroke-width="2"/>
+    <path d="M120.73 105.37A12 12 0 1 1 109.17 88.03A10.5 10.5 0 1 0 120.73 105.37Z" fill="#W#" stroke="#K#" stroke-width="2"/>
+    <circle cx="136" cy="90" r="1.6" fill="#K#"/><circle cx="142" cy="108" r="1.4" fill="#K#"/><circle cx="128" cy="113" r="1.4" fill="#K#"/>
+    <circle cx="96" cy="70" r="2" fill="#W#" stroke="#K#" stroke-width="1.5"/><circle cx="144" cy="70" r="2" fill="#W#" stroke="#K#" stroke-width="1.5"/>
+  </g>
+  <!-- turn it a little -->
+  <path d="M178 104Q186 88 176 72" stroke="#K#" stroke-width="1.75"/>
+  <path d="M180.11 73.83L176 72L175.22 76.43" stroke="#K#" stroke-width="1.75"/>
+  <!-- planet A (steadies the left corner) -->
+  <g>
+    <path d="M46.33 186.4L44.33 201.4M57.67 186.4L59.67 201.4" stroke="#K#" stroke-width="2.5"/>
+    <ellipse cx="40.33" cy="203.4" rx="7.5" ry="3.8" fill="#K#"/>
+    <ellipse cx="63.67" cy="203.4" rx="7.5" ry="3.8" fill="#K#"/>
+    <circle cx="52" cy="162" r="27" fill="#A#" stroke="#K#" stroke-width="2.5"/>
+    <path d="M35.61 151.39q4.83 -7.72 13.5 -9.64" stroke="#K#" stroke-width="1.75"/>
+    <circle cx="48.61" cy="153.84" r="2.2" fill="#K#"/>
+    <circle cx="65.39" cy="153.84" r="2.2" fill="#K#"/>
+    <path d="M53.13 162.52q3.87 3.25 7.75 0" stroke="#K#" stroke-width="2"/>
+    <path d="M72.5 144.5C74.5 139 75.5 135 76 132.5" stroke="#K#" stroke-width="2.5"/>
+    <circle cx="76" cy="128" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+    <path d="M25.5 158C20 152 19 145 21 139" stroke="#K#" stroke-width="2.5"/>
+    <circle cx="22" cy="136" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+  </g>
+  <!-- planet B (lifts the right corner) -->
+  <g>
+    <path d="M190.33 188.4L188.33 202.4M201.67 188.4L203.67 202.4" stroke="#K#" stroke-width="2.5"/>
+    <ellipse cx="184.33" cy="204.4" rx="7.5" ry="3.8" fill="#K#"/>
+    <ellipse cx="207.67" cy="204.4" rx="7.5" ry="3.8" fill="#K#"/>
+    <circle cx="196" cy="164" r="27" fill="#B#" stroke="#K#" stroke-width="2.5"/>
+    <path d="M179.61 153.39q4.83 -7.72 13.5 -9.64" stroke="#K#" stroke-width="1.75"/>
+    <circle cx="182.61" cy="155.84" r="2.2" fill="#K#"/>
+    <circle cx="199.39" cy="155.84" r="2.2" fill="#K#"/>
+    <path d="M187.13 164.52q3.87 3.25 7.75 0" stroke="#K#" stroke-width="2"/>
+    <path d="M172 153C166 150 162 146 160 142.5" stroke="#K#" stroke-width="2.5"/>
+    <circle cx="157.5" cy="139" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+    <path d="M186 139C182 130 175 122 166 118" stroke="#K#" stroke-width="2.5"/>
+    <circle cx="162" cy="116.5" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+  </g>
+</svg>

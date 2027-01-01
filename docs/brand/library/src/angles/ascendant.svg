@@ -1,0 +1,25 @@
+<svg viewBox="0 0 240 240" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- sky dots -->
+  <g fill="#K#">
+    <circle cx="38" cy="70" r="1.8"/><circle cx="62" cy="40" r="1.4"/><circle cx="184" cy="40" r="1.8"/><circle cx="212" cy="86" r="1.4"/>
+  </g>
+  <path d="M158 22v12M152 28h12" stroke="#K#" stroke-width="1.75"/>
+  <!-- the Sun rising on the eastern horizon -->
+  <path d="M192.4 160.6L206.1 157.7 M179.9 132.5L191.2 124.3 M157 111.9L164 99.8 M83 111.9L76 99.8 M60.1 132.5L48.8 124.3 M47.6 160.6L33.9 157.7" stroke="#K#" stroke-width="2.5"/>
+  <path d="M56 176 A64 64 0 0 1 184 176 Z" fill="#A#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M66 162 q3 -21 18 -34" stroke="#K#" stroke-width="1.75"/>
+  <!-- horizon, doorstep and the path that approaches it -->
+  <path d="M22 176 H218" stroke="#K#" stroke-width="2"/>
+  <path d="M98 182 L101 176 H139 L142 182 Z" fill="#W#" stroke="#K#" stroke-width="2"/>
+  <path d="M98 182 L82 214 M142 182 L158 214" stroke="#K#" stroke-width="2"/>
+  <!-- a door standing open onto it -->
+  <path d="M91 176 V84 H149 V176 H140 V93 H100 V176 Z" fill="#W#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M140 93 L164 86.5 V183.5 L140 176 Z" fill="#B#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M144.3 100.4 L156.8 97.7 V127.4 L144.3 127.7 Z M144.3 136.3 L156.8 136.7 V172 L144.3 168.8 Z" stroke="#K#" stroke-width="1.5"/>
+  <circle cx="160.6" cy="135" r="2.6" fill="#D#" stroke="#K#" stroke-width="1.5"/>
+  <!-- plaque above the door with the ASC glyph -->
+  <circle cx="120" cy="74" r="15" fill="#W#" stroke="#K#" stroke-width="2"/>
+  <g transform="translate(106.2 60.2) scale(1.15)" stroke="#K#" stroke-width="1.3">
+    <path d="M3.12 15.8L5.12 8.2H6.12L8.12 15.8M3.73 13.5H7.52"/><path d="M14.08 9.01A1.9 1.9 0 1 0 12.52 12A1.9 1.9 0 1 1 10.97 14.99"/><path d="M20.88 9.01A1.9 1.9 0 0 0 17.42 10.1V13.9A1.9 1.9 0 0 0 20.88 14.99"/>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+{
+ "synastry": {
+  "title": "Synastry compares two charts",
+  "caption": "Two people look at their birth charts side by side, lines link points across the two and one gives an OK for consent: synastry compares two natal charts to describe how two people interact, not to grade the match.",
+  "symbol": null,
+  "role": "technique"
+ },
+ "composite": {
+  "title": "Composite blends two charts into one",
+  "caption": "Two charts slide together into a single wheel made from their midpoints: the composite is the symbolic chart of the relationship itself, read alongside both natal charts.",
+  "symbol": null,
+  "role": "technique"
+ },
+ "transits": {
+  "title": "Transits move over the birth chart",
+  "caption": "Jupiter walks along the sky's path over a birth chart and lights up the natal point beneath it: transits show today's planets emphasising what the natal chart already holds.",
+  "symbol": null,
+  "role": "technique"
+ },
+ "solar-return": {
+  "title": "Solar return: the Sun comes back to its start",
+  "caption": "The Sun walks the twelve-month track back to its start mark and a little birthday flag: the solar return chart, cast when the Sun reaches its natal degree again, frames the themes of the year ahead.",
+  "symbol": "planet-sun",
+  "role": "technique"
+ },
+ "lunar-return": {
+  "title": "Lunar return: the Moon comes back to its start",
+  "caption": "After a lap of the monthly ring of days, the Moon sits back down on its start mark: the lunar return chart highlights the emotional focus and habits of the coming month.",
+  "symbol": "planet-moon",
+  "role": "technique"
+ },
+ "saturn-return": {
+  "title": "Saturn return: the 29-year lap",
+  "caption": "Ringed Saturn finishes a lap of a track with one tick per year and reaches the 29-year mark: the Saturn return is a season of review, responsibility and restructuring, not a crisis.",
+  "symbol": "planet-saturn",
+  "role": "technique"
+ },
+ "planetary-returns": {
+  "title": "Planetary returns close a cycle",
+  "caption": "Mars, Jupiter and Saturn each come round to their own start mark on their own orbit: a planet's return closes one cycle of its function and opens the next.",
+  "symbol": null,
+  "role": "technique"
+ },
+ "progressions": {
+  "title": "Progressions: a day for a year",
+  "caption": "Calendar pages turn, one day each, while a plant grows slowly beside them: secondary progressions read each day after birth as a year of life, describing gradual inner development.",
+  "symbol": null,
+  "role": "technique"
+ },
+ "solar-arc": {
+  "title": "Solar arc turns the whole chart forward",
+  "caption": "The Sun turns the chart wheel so the inner ring moves forward by the same arc all the way round: solar arc directions advance every natal point by the Sun's arc, about a degree a year.",
+  "symbol": "planet-sun",
+  "role": "technique"
+ },
+ "profections": {
+  "title": "Profections: one house per year",
+  "caption": "A clock hand steps one room on around a ring of twelve houses: annual profections advance the Ascendant one house a year to name the year's topic and its ruling planet.",
+  "symbol": "angle-asc",
+  "role": "technique"
+ },
+ "lunations": {
+  "title": "Lunations: from new to full",
+  "caption": "The Moon waxes from new to full above a strip of the twelve signs, each lunation landing on a degree: new and full moons act as monthly triggers inside periods the chart already has active.",
+  "symbol": "planet-moon",
+  "role": "technique"
+ },
+ "eclipses": {
+  "title": "Eclipses bring a point into focus",
+  "caption": "A hand holds up solar-viewing glasses while the Moon passes in front of the Sun: an eclipse on or opposite a natal point marks a period of emphasis for that point and its house, never an omen.",
+  "symbol": null,
+  "role": "technique"
+ }
+}

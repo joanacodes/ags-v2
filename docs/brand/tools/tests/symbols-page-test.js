@@ -1,0 +1,34 @@
+const { chromium } = require('playwright');
+const { spawn } = require('child_process');
+const OUT = require('path').resolve(__dirname, '../../.build/symbols-page');
+const DL = __dirname + '/dl/'; require('fs').mkdirSync(DL, { recursive: true });
+(async () => {
+  const srv = spawn('python3', ['-m', 'http.server', '8768', '--bind', '127.0.0.1', '--directory', OUT], { stdio: 'ignore' });
+  await new Promise(r => setTimeout(r, 1200));
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: 390, height: 900 }, acceptDownloads: true });
+  const p = await ctx.newPage(); const errs = [], bad = [], ranges = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push(String(e)));
+  
+  p.on('response', r => { if (/\/(myths|signs|symbols)\//.test(r.url()) && ![200, 206].includes(r.status())) bad.push(r.status() + ' ' + r.url()); });
+  await p.goto('http://127.0.0.1:8768/index.html', { waitUntil: 'load' }); await p.waitForTimeout(1000);
+  const out = {};
+  out.tiles = await p.locator('#sy-root .sg').count();
+  out.groups = await p.evaluate(() => [...document.querySelectorAll('#sy-root .sgglab')].map(x => x.textContent));
+  const grab = async (sel, name, timeout = 60000) => { const [d] = await Promise.all([p.waitForEvent('download', { timeout }), p.click(sel)]); await d.saveAs(DL + name); return d.suggestedFilename(); };
+  await p.locator('#sy-root').scrollIntoViewIfNeeded();
+  await p.click('#sy-root [data-sgd="woodcut"]');
+  await p.click('#sy-root .sg[data-s="18-jupiter"]');
+  out.dialog = await p.evaluate(() => [document.getElementById('sy-dlg').open, document.getElementById('syd-title').textContent, document.getElementById('syd-sub').textContent]);
+  out.f1 = await grab('#sy-dlg [data-v="black-transparent"]', 'sy-wc-jupiter-bt.png');
+  await p.click('#syd-x');
+  await p.click('#sy-root [data-sgd="mosaic"]');
+  await p.click('#sy-root .sg[data-s="35-biquintile"]');
+  out.f2 = await grab('#sy-dlg [data-v="white-transparent"]', 'sy-mo-biquintile-wt.png');
+  await p.click('#syd-x');
+  await p.click('#sy-root [data-sgd="line"]');
+  out.zip = await grab('#sy-root .sgzips [data-zv="black-transparent"][data-zall="0"]', 'sy-line-bt.zip');
+  out.ranges = ranges.slice(0, 4); out.errs = errs; out.bad = bad;
+  console.log(JSON.stringify(out, null, 1)); await b.close(); srv.kill();
+})();

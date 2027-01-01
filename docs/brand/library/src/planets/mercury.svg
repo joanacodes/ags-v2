@@ -1,0 +1,36 @@
+<svg viewBox="0 0 240 240" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- sky dots -->
+  <g fill="#K#">
+    <circle cx="124" cy="40" r="1.8"/><circle cx="150" cy="58" r="1.4"/><circle cx="208" cy="44" r="1.8"/><circle cx="26" cy="106" r="1.4"/><circle cx="218" cy="176" r="1.4"/>
+  </g>
+  <path d="M182 64v12M176 70h12" stroke="#K#" stroke-width="1.75"/>
+  <!-- speech bubble: putting it into words -->
+  <path d="M54 32 H86 A16 16 0 0 1 102 48 V52 A16 16 0 0 1 86 68 H84 L90 82 L74 68 H54 A16 16 0 0 1 38 52 V48 A16 16 0 0 1 54 32 Z" fill="#W#" stroke="#K#" stroke-width="2.5"/>
+  <g fill="#K#"><circle cx="56" cy="50" r="3"/><circle cx="70" cy="50" r="3"/><circle cx="84" cy="50" r="3"/></g>
+  <!-- the planet: Mercury, small, with winged feet -->
+  <path d="M95 176 L93 201 M115 175.5 L117 201" stroke="#K#" stroke-width="2.5"/>
+  <ellipse cx="89" cy="203" rx="8" ry="4" fill="#K#"/>
+  <ellipse cx="121" cy="203" rx="8" ry="4" fill="#K#"/>
+  <path d="M94 188 C 89 181, 82 179, 76 181 C 78 183.5, 79 185, 80 185.5 C 82 186.5, 82.5 188, 83 189 C 85 189.5, 86.5 191, 87 192 C 89.5 192.5, 92 192.5, 94 191.5 Z" fill="#W#" stroke="#K#" stroke-width="1.75"/>
+  <path d="M116 188 C 121 181, 128 179, 134 181 C 132 183.5, 131 185, 130 185.5 C 128 186.5, 127.5 188, 127 189 C 125 189.5, 123.5 191, 123 192 C 120.5 192.5, 118 192.5, 116 191.5 Z" fill="#W#" stroke="#K#" stroke-width="1.75"/>
+  <circle cx="104" cy="138" r="40" fill="#A#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M79.7 122.3 q7.1 -11.4 20 -14.3" stroke="#K#" stroke-width="1.75"/>
+  <!-- face: eyes on the letter; small smile -->
+  <circle cx="96" cy="132" r="3" fill="#K#"/><circle cx="116.3" cy="132" r="3" fill="#K#"/>
+  <path d="M99.8 144.5 q6 5 12 0" stroke="#K#" stroke-width="2"/>
+  <!-- name badge with the Mercury glyph -->
+  <circle cx="123" cy="159" r="11" fill="#W#" stroke="#K#" stroke-width="2"/>
+  <g transform="translate(114 150) scale(0.75)" stroke="#K#" stroke-width="2.13" fill="none"><path d="M8.5 3A3.5 3.5 0 0 0 15.5 3"/><circle cx="12" cy="10.75" r="4.25"/><path d="M12 15V21M8.5 18.5H15.5"/></g>
+  <!-- arms: one talks, one holds the open letter -->
+  <path d="M66.9 123 C 58 118, 54 110, 53 103" stroke="#K#" stroke-width="2.5"/>
+  <circle cx="52.5" cy="99.5" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+  <g transform="translate(170 118) rotate(-8)">
+    <path d="M-21 -2 L0 -18 L21 -2 Z" fill="#C#" stroke="#K#" stroke-width="2"/>
+    <rect x="-14" y="-24" width="28" height="30" rx="1.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+    <path d="M-8 -16 H8 M-8 -10 H5 M-8 -4 H8" stroke="#K#" stroke-width="1.5"/>
+    <rect x="-21" y="-2" width="42" height="26" rx="2" fill="#C#" stroke="#K#" stroke-width="2.5"/>
+    <path d="M-21 24 L0 9 L21 24" stroke="#K#" stroke-width="1.5"/>
+  </g>
+  <path d="M142.8 147.7 C 150 150, 143.2 140.8, 148.2 136.8" stroke="#K#" stroke-width="2.5"/>
+  <circle cx="151.2" cy="134.8" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+</svg>

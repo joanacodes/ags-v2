@@ -1,0 +1,49 @@
+<svg viewBox="0 0 240 240" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- sky dots -->
+  <g fill="#K#">
+    <circle cx="30" cy="46" r="1.6"/><circle cx="208" cy="40" r="1.4"/><circle cx="64" cy="30" r="1.4"/><circle cx="182" cy="70" r="1.8"/>
+  </g>
+  <path d="M152 26.5v11M146.5 32h11" stroke="#K#" stroke-width="1.75"/>
+  <!-- aspect badge -->
+  <circle cx="120" cy="66" r="14" fill="#W#" stroke="#K#" stroke-width="2"/>
+  <g transform="translate(110.4 56.4) scale(0.8)" stroke="#K#" stroke-width="2"><path d="M5.75 4.5L12 19.5L18.25 4.5M5 19.5H19"/></g>
+  <path d="M18 206H222" stroke="#K#" stroke-width="2"/>
+  <!-- the bench -->
+  <rect x="36" y="112" width="7" height="48" fill="#C#" stroke="#K#" stroke-width="2"/>
+  <rect x="197" y="112" width="7" height="48" fill="#C#" stroke="#K#" stroke-width="2"/>
+  <rect x="26" y="104" width="188" height="11" rx="5.5" fill="#C#" stroke="#K#" stroke-width="2.5"/>
+  <rect x="34" y="166" width="8" height="40" fill="#C#" stroke="#K#" stroke-width="2"/>
+  <rect x="198" y="166" width="8" height="40" fill="#C#" stroke="#K#" stroke-width="2"/>
+  <rect x="22" y="158" width="196" height="11" rx="5.5" fill="#C#" stroke="#K#" stroke-width="2.5"/>
+  <!-- planet A (sits down) -->
+  <g>
+    <path d="M70 157L65 180M82 157L87 180" stroke="#K#" stroke-width="2.5"/>
+    <ellipse cx="62" cy="182" rx="7.5" ry="3.8" fill="#K#" transform="rotate(-15 62 182)"/>
+    <ellipse cx="90" cy="182" rx="7.5" ry="3.8" fill="#K#" transform="rotate(15 90 182)"/>
+    <circle cx="76" cy="130" r="30" fill="#A#" stroke="#K#" stroke-width="2.5"/>
+    <path d="M57.79 118.21q5.37 -8.58 15 -10.71" stroke="#K#" stroke-width="1.75"/>
+    <path d="M68.62 124.5q3.44 3.44 6.88 0M86.5 124.5q3.44 3.44 6.88 0" stroke="#K#" stroke-width="2"/>
+    <path d="M76.87 134.81q4.13 3.47 8.25 0" stroke="#K#" stroke-width="2"/>
+    <path d="M100.5 113C106 107 108 99 107 92.5" stroke="#K#" stroke-width="2.5"/>
+    <circle cx="106.5" cy="89" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+    <path d="M46.5 136C42 142 40 148 41 153" stroke="#K#" stroke-width="2.5"/>
+    <circle cx="42" cy="157" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+  </g>
+  <!-- B shuffles over a little -->
+  <path d="M131.94 144.46A37 37 0 0 1 131.94 115.54M124.15 143.6A44 44 0 0 1 124.15 116.4" stroke="#K#" stroke-width="2"/>
+  <!-- planet B (makes room) -->
+  <g>
+    <path d="M160 157L155 180M172 157L177 180" stroke="#K#" stroke-width="2.5"/>
+    <ellipse cx="152" cy="182" rx="7.5" ry="3.8" fill="#K#" transform="rotate(-15 152 182)"/>
+    <ellipse cx="180" cy="182" rx="7.5" ry="3.8" fill="#K#" transform="rotate(15 180 182)"/>
+    <circle cx="166" cy="130" r="30" fill="#B#" stroke="#K#" stroke-width="2.5"/>
+    <path d="M147.79 118.21q5.37 -8.58 15 -10.71" stroke="#K#" stroke-width="1.75"/>
+    <circle cx="152.06" cy="125.5" r="2.2" fill="#K#"/>
+    <circle cx="169.94" cy="125.5" r="2.2" fill="#K#"/>
+    <path d="M156.87 134.81q4.13 3.47 8.25 0" stroke="#K#" stroke-width="2"/>
+    <path d="M137 138C133 144 132 150 134 154" stroke="#K#" stroke-width="2.5"/>
+    <circle cx="135" cy="157" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+    <path d="M195 138C199 144 200 150 198 154" stroke="#K#" stroke-width="2.5"/>
+    <circle cx="197" cy="157" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+  </g>
+</svg>

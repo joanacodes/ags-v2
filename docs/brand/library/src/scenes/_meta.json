@@ -1,0 +1,98 @@
+{
+ "reading-a-chart": {
+  "title": "Reading a chart",
+  "caption": "Over a reader’s shoulder: a printed chart wheel on the desk and a red pen in hand, the way AGS teaches you to read a chart line by line.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "practise-with-a-friend": {
+  "title": "Practise with a friend",
+  "caption": "Two friends at a café table with one chart between them; the friend whose chart it is gives an OK, because AGS readers practise only with consent.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "red-pen-horoscope": {
+  "title": "Red pen on a horoscope",
+  "caption": "A newspaper horoscope column with a vague line struck through and queried in red: AGS reads claims critically and asks what a statement actually says.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "chart-on-the-desk": {
+  "title": "Chart on the desk",
+  "caption": "Seen from above: a printed chart wheel with its twelve signs, a mug, an open notebook and highlighters, the everyday kit of an AGS study session.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "rooftop-telescope": {
+  "title": "Rooftop telescope",
+  "caption": "A telescope on a rooftop pointed at the Moon under a dotted sky: the chart is a map of a real sky, and AGS keeps the two connected.",
+  "symbol": "planet-moon",
+  "role": "scene"
+ },
+ "the-ephemeris": {
+  "title": "The ephemeris",
+  "caption": "An open ephemeris, the book of planetary positions, with a magnifying glass on Saturn’s column: AGS checks every placement against the tables.",
+  "symbol": "planet-saturn",
+  "role": "scene"
+ },
+ "parse-this": {
+  "title": "Parse this",
+  "caption": "A notebook page parsing one placement: a planet (the verb), a sign (the modifier) and a house (the context) in brackets, with an arrow to the sentence they make.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "the-definitions-library": {
+  "title": "The definitions library",
+  "caption": "A bookshelf of definitions, each spine marked with a planet or sign glyph: every AGS reading starts from what each term means and what it does not.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "blind-test": {
+  "title": "Blind test",
+  "caption": "One chart and three sealed envelopes, one ticked as the match and two marked as misses: AGS field notes publish the whole test, misses included.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "the-proof-newsletter": {
+  "title": "The Proof",
+  "caption": "An envelope arriving with a ringed-planet stamp and a little red postmark: The Proof, the AGS newsletter, delivered.",
+  "symbol": "planet-saturn",
+  "role": "scene"
+ },
+ "conversation-class": {
+  "title": "Conversation class",
+  "caption": "A small group gathered round a big chart on an easel, one hand up with a question: AGS readers learn the grammar by talking a chart through together.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "homework-sheet": {
+  "title": "Homework sheet",
+  "caption": "A worksheet with a small chart and five tick boxes, three done, and a pencil ready for the fourth: AGS practice comes in short, checkable steps.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "connect-the-stars": {
+  "title": "Connect the stars",
+  "caption": "A hand joining dots on paper into the constellation Leo, one line still to draw: in AGS, aspects are the connectors that join a chart’s parts into a whole.",
+  "symbol": "sign-leo",
+  "role": "scene"
+ },
+ "planet-parade": {
+  "title": "Planet parade",
+  "caption": "The ten AGS planets, the verbs of the grammar, lined up like a family photo, each known by its feature: the Sun’s rays, the Moon’s crescent, Saturn’s rings, Jupiter’s bands, Uranus’s upright ring.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "zodiac-ring": {
+  "title": "Zodiac ring",
+  "caption": "The twelve sign glyphs around the wheel in order from Aries, tinted by element, with a small sun at the centre: the twelve modifiers of the AGS grammar.",
+  "symbol": null,
+  "role": "scene"
+ },
+ "watch-the-lesson": {
+  "title": "Watch the lesson",
+  "caption": "A laptop playing a video lesson on a chart wheel, with a notebook beside it for notes: AGS lessons are made to be watched and then practised.",
+  "symbol": null,
+  "role": "scene"
+ }
+}

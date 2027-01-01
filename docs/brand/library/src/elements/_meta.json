@@ -1,0 +1,26 @@
+{
+ "fire": {
+  "title": "Fire: the element of spark",
+  "caption": "A campfire flame wearing the fire triangle: fire is the element that engages through energy, initiative and warmth (Aries, Leo, Sagittarius).",
+  "symbol": "element-fire",
+  "role": "element"
+ },
+ "earth": {
+  "title": "Earth: the element of substance",
+  "caption": "A sturdy tree rooted in a mound of soil, wearing the earth triangle: earth is the element that engages through the tangible, the practical and steady growth (Taurus, Virgo, Capricorn).",
+  "symbol": "element-earth",
+  "role": "element"
+ },
+ "air": {
+  "title": "Air: the element of connection",
+  "caption": "A kite riding the wind, wearing the air triangle: air is the element that engages through ideas, exchange and perspective (Gemini, Libra, Aquarius).",
+  "symbol": "element-air",
+  "role": "element"
+ },
+ "water": {
+  "title": "Water: the element of feeling",
+  "caption": "A drop landing in its own ripples, wearing the water triangle: water is the element that engages through feeling, sensitivity and response (Cancer, Scorpio, Pisces).",
+  "symbol": "element-water",
+  "role": "element"
+ }
+}

@@ -1,0 +1,50 @@
+<svg viewBox="0 0 240 240" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- sky dots -->
+  <g fill="#K#"><circle cx="30" cy="40" r="1.6"/><circle cx="118" cy="32" r="1.8"/><circle cx="142" cy="54" r="1.4"/><circle cx="214" cy="40" r="1.4"/></g>
+  <path d="M104 42v12M98 48h12" stroke="#K#" stroke-width="1.75"/>
+  <!-- ground -->
+  <path d="M22 208 H218" stroke="#K#" stroke-width="2"/>
+  <!-- the sturdy potted tree -->
+  <path d="M181 172 C186 160 186 140 186 114 H198 C198 140 198 160 203 172 Z" fill="#D#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M186.49 69.35 A15.4 15.4 0 0 1 210.92 77.22 A13.86 13.86 0 0 1 215.43 99.87 A14.88 14.88 0 0 1 195.51 114.65 A15.4 15.4 0 0 1 171.08 106.78 A13.86 13.86 0 0 1 166.57 84.13 A14.88 14.88 0 0 1 186.49 69.35Z" fill="#B#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M192 118 V102 M192 110 L181 101 M192 106 L202 97" stroke="#K#" stroke-width="1.75"/>
+  <path d="M175 85 q4 -8 12 -10" stroke="#K#" stroke-width="1.75"/>
+  <circle cx="207" cy="104" r="4.5" fill="#R#" stroke="#K#" stroke-width="2"/>
+  <path d="M207 99.5 v-3" stroke="#K#" stroke-width="1.5"/>
+  <path d="M168 180 L173 208 H211 L216 180 Z" fill="#W#" stroke="#K#" stroke-width="2.5"/>
+  <rect x="164" y="169" width="56" height="11" rx="3" fill="#W#" stroke="#K#" stroke-width="2.5"/>
+  <path d="M170 192 H214" stroke="#K#" stroke-width="1.5"/>
+  <!-- water -->
+  <path d="M178 148 C179.2 150 180.4 151.6 180.4 153.2 A2.4 2.4 0 0 1 175.6 153.2 C175.6 151.6 176.8 150 178 148Z M179 158 C180.2 160 181.4 161.6 181.4 163.2 A2.4 2.4 0 0 1 176.6 163.2 C176.6 161.6 177.8 160 179 158Z" fill="#C#" stroke="#K#" stroke-width="1.5"/>
+  <!-- the bull -->
+  <g transform="translate(77 137)">
+    <ellipse cx="-50" cy="-19" rx="10.5" ry="6" fill="#A#" stroke="#K#" stroke-width="2.5" transform="rotate(-20 -50 -19)"/>
+    <ellipse cx="50" cy="-19" rx="10.5" ry="6" fill="#A#" stroke="#K#" stroke-width="2.5" transform="rotate(20 50 -19)"/>
+    <path d="M-31 -29 C-44 -34 -50 -48 -43 -64 C-40 -52 -31 -46 -17 -38 Z" fill="#W#" stroke="#K#" stroke-width="2.5"/>
+    <path d="M31 -29 C44 -34 50 -48 43 -64 C40 -52 31 -46 17 -38 Z" fill="#W#" stroke="#K#" stroke-width="2.5"/>
+    <path d="M-12 43 L-14 66 M12 43 L14 66" stroke="#K#" stroke-width="2.5"/>
+    <ellipse cx="-19" cy="68" rx="8" ry="4" fill="#K#"/>
+    <ellipse cx="19" cy="68" rx="8" ry="4" fill="#K#"/>
+    <circle cx="0" cy="0" r="46" fill="#A#" stroke="#K#" stroke-width="2.5"/>
+    <path d="M-17.5 -15 q4.5 4.5 9 0 M8.5 -15 q4.5 4.5 9 0" stroke="#K#" stroke-width="2"/>
+    <ellipse cx="0" cy="9.5" rx="19" ry="12.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+    <ellipse cx="-7.2" cy="7.5" rx="2.2" ry="2.9" fill="#K#"/><ellipse cx="7.2" cy="7.5" rx="2.2" ry="2.9" fill="#K#"/>
+    <path d="M-5.75 15.5 q5.75 4.5 11.5 0" stroke="#K#" stroke-width="2"/>
+    <circle cx="23" cy="26" r="11" fill="#W#" stroke="#K#" stroke-width="2"/>
+  <g transform="translate(15.56 18.56) scale(0.62)" stroke="#K#" stroke-width="2.6"><circle cx="12" cy="15.25" r="5.25"/><path d="M5.5 3.5A6.5 6.5 0 0 0 18.5 3.5"/></g>
+    <path d="M-43 16 C-50 22 -53 29 -53 35" stroke="#K#" stroke-width="2.5"/>
+    <circle cx="-53" cy="38" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+  </g>
+  <!-- arm tipping the watering can -->
+  <path d="M122.5 133 C133 131 151.5 126.08 156.5 123.08" stroke="#K#" stroke-width="2.5"/>
+  <g transform="translate(148 140) rotate(30)">
+    <path d="M-9 -10 C-9 -27 8 -27 8 -10" stroke="#K#" stroke-width="7"/>
+  <path d="M-9 -10 C-9 -27 8 -27 8 -10" stroke="#D#" stroke-width="3.2"/>
+    <path d="M11 5 L27 -11" stroke="#K#" stroke-width="6.5"/>
+  <path d="M11 5 L27 -11" stroke="#C#" stroke-width="2.6"/>
+    <path d="M-11 -10 H11 L13 11 Q13 13 11 13 H-11 Q-13 13 -13 11 Z" fill="#C#" stroke="#K#" stroke-width="2.5"/>
+    <path d="M-11.6 -4 H11.6" stroke="#K#" stroke-width="1.5"/>
+    <circle cx="28.5" cy="-12.5" r="4" fill="#C#" stroke="#K#" stroke-width="2"/>
+  </g>
+  <circle cx="159.5" cy="120.08" r="4.5" fill="#W#" stroke="#K#" stroke-width="2"/>
+</svg>

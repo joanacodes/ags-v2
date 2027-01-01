@@ -1,0 +1,6 @@
+{
+ "north-node": {"title": "The North Node develops", "caption": "A signpost with the North Node glyph points along stepping stones toward the hill ahead: the North Node is a direction of growth, a less familiar capacity built step by step through practice, not a destiny.", "symbol": "point-north-node", "role": "direction"},
+ "south-node": {"title": "The South Node consolidates", "caption": "Well-worn boots stand at the end of a trail of their own footprints: the South Node is familiar ground, the established skill you can draw on consciously.", "symbol": "point-south-node", "role": "direction"},
+ "chiron": {"title": "Chiron adapts", "caption": "A plant grows out of the crack in a low stone and flowers: Chiron adapts to a lasting limitation and builds skill around it, without needing the crack to disappear.", "symbol": "point-chiron", "role": "point"},
+ "lilith": {"title": "Black Moon Lilith claims autonomy", "caption": "Under a dark crescent, a cat walks its own path, tail up: Lilith stands for instinctive autonomy, authenticity and personal boundaries.", "symbol": "point-lilith", "role": "point"}
+}
