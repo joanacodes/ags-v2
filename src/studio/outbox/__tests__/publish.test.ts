@@ -142,6 +142,8 @@ test("a missed slot is not posted late, and a half-posted piece is set aside", a
   const { store, card } = await world();
   const late = await piece(store, card.id, "threads", { scheduled_at: new Date(NOW.getTime() - (LATE_HOURS + 1) * 3600_000).toISOString() });
   const half = await piece(store, card.id, "bluesky", { status: "queued", platform_state: { stage: "publish" } });
+  // the memory store stamps updated_at with the real clock: put it two hours before the test's NOW
+  store.postRows = store.postRows.map((p) => (p.id === half.id ? { ...p, updated_at: new Date(NOW.getTime() - 2 * 3600_000).toISOString() } : p));
   await runPublish(ctx(store, DIRECT), { live: false, fetchImpl: fakeNetwork().fetch });
   assert.match((await one(store, late.id)).error ?? "", /missed its slot/);
   const aside = await one(store, half.id);
