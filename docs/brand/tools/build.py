@@ -771,7 +771,7 @@ with zipfile.ZipFile(OUT + 'files/ags-logo-family.zip', 'w', zipfile.ZIP_DEFLATE
         lz.write(f, 'svg/' + os.path.basename(f))
     for f in sorted(glob.glob(LOGOD + 'png/*.png')):
         lz.write(f, 'png/' + os.path.basename(f))
-    lz.writestr('README.txt', 'AGS logo family, chosen 1 January 2027: the seal, the footnote, the name and the brackets, on three grounds: on lilac and reversed with a green or a beige accent, on beige with a green or a lilac accent (the footnote stays two-colour). svg/: letters drawn as shapes. png/: 2000 x 2000, transparent outside the circle. One logo per piece; see the brand kit for the rules.\n')
+    lz.writestr('README.txt', 'AGS logo family, chosen 1 January 2027: the seal, the footnote, the name and the brackets, on three grounds: on lilac and reversed with a green or a beige accent, and on beige in all four colours (the footnote stays two-colour). svg/: letters drawn as shapes. png/: 2000 x 2000, transparent outside the circle. One logo per piece; see the brand kit for the rules.\n')
 shutil.copy(OUT + 'tokens.json', OUT + 'files/tokens.json')
 if os.path.exists(D + 'glyphs/sprite.svg'):
     shutil.copy(D + 'glyphs/sprite.svg', OUT + 'files/glyphs-sprite.svg')

@@ -419,7 +419,30 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 .sh-btn[disabled]{opacity:.45;cursor:not-allowed}
 .sh-msg{min-height:1.4em;font-size:15px;font-weight:600}
 .sh-fine{font-size:13.5px;color:var(--muted)}
-@media print{.sendfab,.hnote,.hn-btn,.notehint{display:none}}
+.enfab{position:fixed;z-index:60;left:max(14px,env(safe-area-inset-left,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;padding:12px 16px;border-radius:99px;border:2px solid light-dark(#340404,#FFF3E7);background:light-dark(#FFF3E7,#340404);color:light-dark(#340404,#FFF3E7);font:800 16px/1 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.01em;white-space:nowrap;cursor:pointer;box-shadow:0 4px 0 light-dark(rgba(52,4,4,.25),rgba(0,0,0,.4))}
+.enfab[aria-pressed="true"]{background:#D7DC38;border-color:#340404;color:#340404}
+.enfab:focus-visible,.sh-show:focus-visible,.en-badge:focus-visible{outline:3px solid var(--dpurple);outline-offset:3px}
+@media(max-width:430px){.enfab .lg{display:none}}
+.en-on .en-u{outline:1.5px dashed light-dark(rgba(143,105,175,.75),rgba(196,187,254,.65));outline-offset:2px;cursor:pointer}
+@media(hover:hover){.en-on .en-u:hover{outline:2.5px solid #8F69AF;outline-offset:2px}}
+.en-on .en-u.en-has{outline:2.5px solid #8F69AF}
+.en-host{position:relative}
+.en-t{background:light-dark(rgba(196,187,254,.3),rgba(196,187,254,.14));border-radius:6px;box-shadow:0 0 0 3px light-dark(rgba(196,187,254,.3),rgba(196,187,254,.14))}
+.en-badge{position:absolute;z-index:3;top:6px;right:6px;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;padding:0;border-radius:50%;border:2px solid #340404;background:#D7DC38;color:#340404;font:700 13px/1 system-ui,sans-serif;text-transform:none;letter-spacing:0;cursor:pointer;box-shadow:0 2px 0 rgba(52,4,4,.25)}
+.en-badge.in{position:static;vertical-align:middle;width:24px;height:24px;margin:0 0 0 6px;font-size:12px}
+.en-flash{outline:3px solid #D7DC38!important;outline-offset:3px!important}
+.en-toast{position:fixed;z-index:61;left:50%;transform:translateX(-50%);bottom:calc(max(14px,env(safe-area-inset-bottom,0px)) + 64px);width:max-content;max-width:min(92vw,420px);margin:0!important;padding:10px 14px;border-radius:14px;background:#340404;color:#FFF3E7;font:600 15px/1.35 'Bricolage Grotesque',system-ui,sans-serif;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.en-prev{display:flex;gap:12px;align-items:center;min-width:0}
+.en-prev.pic>img,.en-prev.pic>svg{flex:0 0 auto;width:92px;height:92px;object-fit:contain;border-radius:12px;background:var(--bg)}
+.en-sw{flex:0 0 auto;width:56px;height:56px;border-radius:12px;border:1px solid var(--rule)}
+.en-q{margin:0!important;padding:8px 12px;border-left:3px solid #8F69AF;border-radius:8px;background:var(--bg);font-size:15px;line-height:1.45;max-height:7.4em;overflow:auto;min-width:0}
+#en-ta{min-height:124px}
+.sh-det summary{cursor:pointer;font-weight:700;font-size:15px}
+.sh-list{display:flex;flex-direction:column;gap:6px;max-height:32vh;overflow:auto;margin-top:8px}
+.sh-it{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:8px 10px;border:1px solid var(--rule);border-radius:12px;background:var(--bg)}
+.sh-it p{margin:0!important;font-size:14px;line-height:1.4;min-width:0;overflow-wrap:anywhere}
+.sh-show{flex:0 0 auto;font:700 13px 'JetBrains Mono',monospace;min-height:36px;padding:0 12px;border-radius:99px;border:1.5px solid var(--fg);background:transparent;color:var(--fg);cursor:pointer}
+@media print{.sendfab,.hnote,.hn-btn,.notehint,.enfab,.en-badge,.en-toast{display:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -439,7 +462,7 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 <div class="fact"><dt>Palette</dt><dd><div class="chips"><span class="sw"><b style="background:#F1EAE0"></b>Oat</span><span class="sw"><b style="background:#FFF3E7"></b>Cream</span><span class="sw"><b style="background:#340404"></b>Oxblood #340404</span><span class="sw"><b style="background:#D7DC38"></b>Chartreuse #D7DC38</span><span class="sw"><b style="background:#C4BBFE"></b>Purple #C4BBFE</span><span class="sw"><b style="background:#FBE38E"></b>Butter #FBE38E</span><span class="sw"><b style="background:#EDEFA5"></b>Light chartreuse #EDEFA5</span><span class="sw"><b style="background:#8F69AF"></b>Deep purple</span><span class="sw"><b style="background:#9FBBDA"></b>Sky</span><span class="sw"><b style="background:#F14141"></b>Red</span></div></dd></div>
 <div class="fact"><dt>Fonts</dt><dd><div class="fontline"><span class="f1">Bricolage Grotesque</span><span class="f4">Source Serif 4</span><span class="f3">JetBrains Mono</span></div></dd></div>
 </dl>
-<p class="notehint"><strong>Your notes:</strong> every heading has a <span class="hn-demo">+ Note</span> button. Tap it to write right there; it saves as you type. When you’ve been through everything, press <strong>Send to Claude</strong> at the bottom right.</p>
+<p class="notehint"><strong>Your notes:</strong> press <strong>✎ Note anything</strong> at the bottom left, then tap any part of the kit (a logo, a colour, a rule, a line of copy, an icon, a table row) and write what you think of it. A ✎ marks everything you’ve noted. Every heading also has a <span class="hn-demo">+ Note</span> button. Notes save as you type, in your account, so you can stop and come back any time. When you’ve been through everything, press <strong>Send to Claude</strong> at the bottom right.</p>
 </div>
 <figure class="sum-pic">{{T_REDPEN}}<figcaption>The signature post: Venus inspects a gem, the keyword gets struck, and purple brackets hold the real sentence.</figcaption></figure>
 </div></section>
@@ -464,7 +487,7 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 <section id="copy"><div class="wrap"><span class="stag">Copy bank</span><h2>Copy bank</h2><p class="intro">Taglines, bios for every platform, hooks, calls to engage, hot takes, sample posts, the welcome email, YouTube titles, replies and rewrites, all in voice. Every meaning was checked against the AGS definitions library.</p><div class="prose">{{COPY}}</div></div></section>
 
 <section id="marks"><div class="wrap"><span class="stag s">Visuals · identity</span><h2>The logo family</h2>
-<p class="intro">Four logos, used in turn: the seal, the footnote, the name and the brackets. Each comes on three grounds: lilac, beige, and reversed (lilac on oxblood). On lilac and reversed the accent is green or beige; on beige it is green or lilac. The accent is the seal’s thin circle, a highlight behind Grammar and the brackets’ dot. The footnote stays two-colour. The star is the balanced twinkle. Chosen in AGS tests on 1 January 2027.</p>
+<p class="intro">Four logos, used in turn: the seal, the footnote, the name and the brackets. Each comes on three grounds: lilac, beige, and reversed (lilac on oxblood). On lilac and reversed, the accent is green or beige: the seal’s thin circle, a highlight behind Grammar, the brackets’ dot. On beige, all four colours: one colour fills (the seal’s centre, the highlights behind Astrology and System, the brackets’ centre) and the other is the accent. The footnote stays two-colour. The star is the balanced twinkle. Chosen in AGS tests on 1 January 2027.</p>
 <div class="xwrap">{{LOGO_FAMILY}}<p class="dlnote xmsg" aria-live="polite"></p>
 <div class="sgzips"><button type="button" class="zip lgx" data-href="files/ags-logo-family.zip" data-file="ags-logo-family.zip">Download all {{LOGO_N}} logos (SVG and PNG, ZIP)</button></div></div>
 <p class="dlnote">Every SVG has its letters drawn as shapes, so it looks the same without the font. Every PNG is 2000 × 2000 px, transparent outside the circle.</p>
@@ -474,7 +497,7 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 <ul class="lgrules">
 <li>One logo per piece, never two side by side. Use them in turn.</li>
 <li>On light grounds, the lilac or beige versions; on dark grounds and busy photos, the reversed ones. On social media the dark ones stay a small touch.</li>
-<li>One accent per logo: green or beige on lilac and reversed, green or lilac on beige. No other colours, no gradients, no extra stars or sparkles.</li>
+<li>Only the four brand colours: on lilac and reversed, one accent (green or beige); on beige, lilac and green together. No other colours, no gradients, no extra stars or sparkles.</li>
 <li>Keep the seal’s circle thin. Letters are never in the accent colour: Grammar keeps its highlight.</li>
 <li>Smallest sizes on screen: 32 px for the seal and the brackets, 48 px for the footnote and the name. Keep a tenth of the logo’s width clear all round.</li>
 <li>Never stretch, squash or redraw the letters.</li>
@@ -639,9 +662,19 @@ dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
 
 <section id="questions"><div class="wrap"><span class="stag">Before the strategy</span><h2>Assumptions and open questions</h2><div class="prose">{{QUESTIONS}}</div></div></section>
 
+<button type="button" class="enfab" id="en-fab" aria-pressed="false">✎ Note<span class="lg">&nbsp;anything</span></button>
+<p class="en-toast en-ui" id="en-toast" role="status" hidden></p>
+<dialog class="sheet en-ui" id="en-sheet" aria-labelledby="en-title"><div class="sh-in">
+<div class="sh-top"><div><h2 id="en-title">Your note</h2><p class="sh-sum" id="en-where"></p></div><button type="button" class="sh-x" id="en-x" aria-label="Close">×</button></div>
+<div class="en-prev" id="en-prev"></div>
+<textarea class="mn-ta" id="en-ta" rows="5" aria-label="Your note" placeholder="What do you think of it? It saves as you type."></textarea>
+<p class="mn-st" id="en-st" aria-live="polite"></p>
+<div class="sh-act"><button type="button" class="sh-btn pri" id="en-done">Done</button><button type="button" class="sh-btn" id="en-del" hidden>Delete this note</button></div>
+</div></dialog>
 <button type="button" class="sendfab" id="send-fab" aria-haspopup="dialog">Send to Claude <span class="cnt" id="send-count" aria-label="notes">0</span></button>
 <dialog class="sheet" id="send-sheet" aria-labelledby="sh-title"><div class="sh-in">
 <div class="sh-top"><div><h2 id="sh-title">Send your notes to Claude</h2><p class="sh-sum" id="sh-sum"></p></div><button type="button" class="sh-x" id="sh-close" aria-label="Close">×</button></div>
+<details class="sh-det" id="sh-det" hidden><summary>See them one by one</summary><div class="sh-list" id="sh-list"></div></details>
 <textarea class="sh-pre" id="sh-pre" readonly aria-label="All your notes, as they will be sent"></textarea>
 <div class="sh-act"><button type="button" class="sh-btn pri" id="sh-send" hidden>Send to Claude</button><button type="button" class="sh-btn" id="sh-copy">Copy all notes</button></div>
 <p class="sh-msg" id="sh-msg" aria-live="polite"></p>

@@ -23,25 +23,25 @@
    ]
   },
   {
-   "id": "beige-green",
-   "title": "On beige, green",
-   "ground": "beige",
-   "files": [
-    "ags-logo-seal-beige-green.svg",
-    "ags-logo-footnote-beige.svg",
-    "ags-logo-name-beige-green.svg",
-    "ags-logo-brackets-beige-green.svg"
-   ]
-  },
-  {
    "id": "beige-lilac",
-   "title": "On beige, lilac",
+   "title": "On beige, lilac and green",
    "ground": "beige",
    "files": [
     "ags-logo-seal-beige-lilac.svg",
     "ags-logo-footnote-beige.svg",
     "ags-logo-name-beige-lilac.svg",
     "ags-logo-brackets-beige-lilac.svg"
+   ]
+  },
+  {
+   "id": "beige-green",
+   "title": "On beige, green and lilac",
+   "ground": "beige",
+   "files": [
+    "ags-logo-seal-beige-green.svg",
+    "ags-logo-footnote-beige.svg",
+    "ags-logo-name-beige-green.svg",
+    "ags-logo-brackets-beige-green.svg"
    ]
   },
   {

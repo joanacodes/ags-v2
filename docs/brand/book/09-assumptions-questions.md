@@ -29,7 +29,7 @@
 19. Wellbeing pictures show faces only in real photos (your own, with an OK, or stock with a model release). Families are adults only, and meditation pictures have no candles, incense or statues.
 20. "The signs" means the twelve zodiac signs. Maison Tarot's repository holds only tarot cards; signs in those designs existed only among The Astro Study's files. So AGS got its own signs from Maison Tarot's machine instead, and nothing moved between repositories.
 21. AGS is a Maison Tarot creation, as you said on 1 January, and shares its sign designs. Fonts stay separate until you say otherwise.
-22. **The logo** was chosen on 1 January 2027 in AGS tests: the logo family, four logos used in turn (the seal, the footnote, the name and the brackets). Each comes on lilac, beige or reversed, with a green, beige or lilac accent. It replaces the capitals with the bar.
+22. **The logo** was chosen on 1 January 2027 in AGS tests: the logo family, four logos used in turn (the seal, the footnote, the name and the brackets). Each comes on lilac or reversed with a green or a beige accent, and on beige in all four colours. It replaces the capitals with the bar.
 
 ## Open questions
 

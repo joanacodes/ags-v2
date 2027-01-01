@@ -19,3 +19,4 @@ docs/brand/.build/
 docs/brand/library/out/
 docs/brand/tools/fonts/
 docs/brand/tools/tests/dl/
+__pycache__/

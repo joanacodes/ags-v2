@@ -1,9 +1,10 @@
 """The AGS logo family, decided on 1 January 2027 (AGS tests, rounds 3 to 5).
 
 Four logos, each used alone: the seal, the footnote, the name and the brackets.
-Versions, on three grounds: on lilac and reversed (lilac on oxblood), each with a green or a beige accent;
-on beige (oxblood letters, added the same day), with a green or a lilac accent.
+Versions, on three grounds: on lilac and reversed (lilac on oxblood), each with a green or a beige accent.
 The accent is the seal's thin circle, a highlight behind Grammar and the brackets' dot.
+On beige (added the same day), all four colours: oxblood letters, one colour leads and fills (the seal's
+centre, the highlights behind Astrology and System, the brackets' centre) and the other is the accent.
 The footnote stays two-colour, so it has three versions, one per ground.
 
 Writes the final files to ../marks/family/: every SVG with its letters drawn as shapes, so it shows
@@ -92,10 +93,11 @@ def svg(inner, bg, label):
             f'<title>{label}</title><circle cx="200" cy="200" r="200" fill="{bg}"/>{inner}</svg>\n')
 
 # ---------- the four logos ----------
-def seal(ink, bg, acc, live, pid):
+def seal(ink, bg, acc, live, pid, lead=None):
+    disc = f'<circle cx="200" cy="200" r="114" fill="{lead}"/>' if lead else ''   # on beige: the leading colour fills the centre
     t = text_on_circle('ASTROLOGY · GRAMMAR', 200, 200, 136, 90, True, 29, 700, 29, .12, ink, live, pid + 'T')
     b = text_on_circle('SYSTEM', 200, 200, 157, -90, False, 29, 700, 29, .12, ink, live, pid + 'B')
-    return (f'<circle cx="200" cy="200" r="121" fill="none" stroke="{acc}" stroke-width="3"/>{t}{b}'
+    return (f'{disc}<circle cx="200" cy="200" r="121" fill="none" stroke="{acc}" stroke-width="3"/>{t}{b}'
             + star(54, 200, 13, ink) + star(346, 200, 13, ink) + text_run('AGS', 200, 236, 102, 800, 12, -.03, 'middle', ink, live))
 
 def footnote(ink, live):
@@ -103,19 +105,23 @@ def footnote(ink, live):
     lines = ''.join(text_run(w, 141, y, 30, 800, 24, -.02, 'start', ink, live) for w, y in (('Astrology', 258), ('Grammar', 290), ('System', 322)))
     return text_run('AGS', round(x0, 1), 206, fs, 800, 12, -.03, 'start', ink, live) + star(x0 + wA + 24, 116, 24, ink) + star(127, 248, 10, ink) + lines
 
-def name(ink, acc, live):
+def name(ink, acc, live, lead=None):
     band = f'<rect x="40" y="181" width="320" height="58" rx="10" fill="{acc}"/>'
+    if lead:   # on beige: Astrology and System get the leading colour, Grammar the accent, like highlighter strokes
+        band = f'<rect x="36" y="109" width="328" height="58" rx="10" fill="{lead}"/>' + band + f'<rect x="70" y="253" width="260" height="58" rx="10" fill="{lead}"/>'
     return band + ''.join(text_run(w, 200, y, 68, 800, 24, -.02, 'middle', c, live) for w, y, c in (('Astrology', 152.5, ink), ('Grammar', 224.5, INK), ('System', 296.5, ink)))
 
-def brackets(ink, bg, acc):
+def brackets(ink, bg, acc, lead=None):
     t, b, l, r = 105, 295, 82, 318
+    hole = f'<circle cx="200" cy="200" r="41" fill="{lead}"/>' if lead else ''   # on beige: the leading colour fills the ring
     rim = f' stroke="{INK}" stroke-width="4"' if bg != INK else ''   # on light grounds the dot gets an oxblood rim
     return (f'<path d="M126 {t}H{l}V{b}H126" fill="none" stroke="{ink}" stroke-width="30"/><path d="M274 {t}H{r}V{b}H274" fill="none" stroke="{ink}" stroke-width="30"/>'
-            f'<circle cx="200" cy="200" r="50" fill="none" stroke="{ink}" stroke-width="20"/><circle cx="200" cy="200" r="19" fill="{acc}"{rim}/>')
+            f'{hole}<circle cx="200" cy="200" r="50" fill="none" stroke="{ink}" stroke-width="20"/><circle cx="200" cy="200" r="19" fill="{acc}"{rim}/>')
 
-VERSIONS = [('lilac-green', 'On lilac, green', INK, LIL, CH), ('lilac-beige', 'On lilac, beige', INK, LIL, BEIGE),
-            ('beige-green', 'On beige, green', INK, BEIGE, CH), ('beige-lilac', 'On beige, lilac', INK, BEIGE, LIL),
-            ('reversed-green', 'Reversed, green', LIL, INK, CH), ('reversed-beige', 'Reversed, beige', LIL, INK, BEIGE)]
+# (id, title, letters, ground, accent, leading colour on beige)
+VERSIONS = [('lilac-green', 'On lilac, green', INK, LIL, CH, None), ('lilac-beige', 'On lilac, beige', INK, LIL, BEIGE, None),
+            ('beige-lilac', 'On beige, lilac and green', INK, BEIGE, CH, LIL), ('beige-green', 'On beige, green and lilac', INK, BEIGE, LIL, CH),
+            ('reversed-green', 'Reversed, green', LIL, INK, CH, None), ('reversed-beige', 'Reversed, beige', LIL, INK, BEIGE, None)]
 GROUND = {LIL: 'lilac', BEIGE: 'beige', INK: 'reversed'}
 LOGOS = [('seal', 'The seal', 'Profile pictures everywhere: the full name is always in it.'),
          ('footnote', 'The footnote', 'The corner of posts and carousels, the watermark on videos, the email sign-off.'),
@@ -124,14 +130,14 @@ LOGOS = [('seal', 'The seal', 'Profile pictures everywhere: the full name is alw
 
 def family(live=False):
     files, grid = {}, []
-    for vid, vtitle, ink, bg, acc in VERSIONS:
+    for vid, vtitle, ink, bg, acc, lead in VERSIONS:
         row = []
         for lid, ltitle, _ in LOGOS:
             fvid = GROUND[bg] if lid == 'footnote' else vid   # the footnote has no accent
             fname = f'ags-logo-{lid}-{fvid}.svg'
             if fname not in files:
-                inner = {'seal': lambda: seal(ink, bg, acc, live, f'{lid}{fvid}'.replace('-', '')), 'footnote': lambda: footnote(ink, live),
-                         'name': lambda: name(ink, acc, live), 'brackets': lambda: brackets(ink, bg, acc)}[lid]()
+                inner = {'seal': lambda: seal(ink, bg, acc, live, f'{lid}{fvid}'.replace('-', ''), lead), 'footnote': lambda: footnote(ink, live),
+                         'name': lambda: name(ink, acc, live, lead), 'brackets': lambda: brackets(ink, bg, acc, lead)}[lid]()
                 files[fname] = svg(inner, bg, f'AGS, {ltitle.lower()}, {vtitle.lower()}' if lid != 'footnote' else f'AGS, the footnote, {"reversed" if bg == INK else "on " + GROUND[bg]}')
             row.append(fname)
         grid.append(dict(id=vid, title=vtitle, ground=GROUND[bg], files=row))
