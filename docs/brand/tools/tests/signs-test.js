@@ -1,0 +1,65 @@
+const { chromium } = require('playwright');
+const { spawn } = require('child_process');
+const fs = require('fs');
+const OUT = require('path').resolve(__dirname, '../../.build/kit');
+const DL = __dirname + '/dl/'; require('fs').mkdirSync(DL, { recursive: true });
+(async () => {
+  const srv = spawn('python3', ['-m', 'http.server', '8765', '--bind', '127.0.0.1', '--directory', OUT], { stdio: 'ignore' });
+  await new Promise(r => setTimeout(r, 1200));
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: 390, height: 900 }, acceptDownloads: true });
+  const p = await ctx.newPage();
+  const errs = [], bad = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push(String(e)));
+  p.on('response', r => { if (r.url().includes('/signs/') && r.status() !== 200) bad.push(r.status() + ' ' + r.url()); });
+  await p.goto('http://127.0.0.1:8765/index.html', { waitUntil: 'load' });
+  await p.waitForTimeout(800);
+  const out = {};
+  out.tiles = await p.locator('#sggrid .sg').count();
+  out.designs = await p.locator('[data-sgd]').count();
+  const grab = async (clickSel, name) => {
+    const [d] = await Promise.all([p.waitForEvent('download', { timeout: 15000 }), p.click(clickSel)]);
+    const path = DL + name; await d.saveAs(path); return { suggested: d.suggestedFilename(), path };
+  };
+  const pick = async (attr, val) => { await p.click(`[${attr}="${val}"]`); };
+  await p.locator('#signs').scrollIntoViewIfNeeded();
+  // woodcut, oxblood on transparent
+  await pick('data-sgd', 'woodcut');
+  await p.click('#sggrid .sg[data-s="01-aries"]');
+  out.dialogOpen = await p.evaluate(() => document.getElementById('sg-dlg').open);
+  out.goldHiddenForFirst8 = await p.evaluate(() => [...document.querySelectorAll('#sg-dlg .mt')].every(b => b.hidden));
+  out.f1 = await grab('#sg-dlg [data-v="black-transparent"]', 'wc-aries-bt.png');
+  out.f2 = await grab('#sg-dlg [data-v="white-on-black"]', 'wc-aries-wob.png');
+  out.f3 = await grab('#sg-dlg [data-v="black-on-white"]', 'wc-aries-bow.png');
+  out.f4 = await grab('#sg-dlg [data-v="custom"]', 'wc-aries-custom.png');
+  await p.click('#sgd-x');
+  // mosaic transparent, then contour lines (Maison Tarot's own) with gold
+  await pick('data-sgd', 'mosaic');
+  await p.click('#sggrid .sg[data-s="08-scorpio"]');
+  out.f5 = await grab('#sg-dlg [data-v="white-transparent"]', 'mo-scorpio-wt.png');
+  await p.click('#sgd-x');
+  await pick('data-sgd', 'topographic');
+  await p.click('#sggrid .sg[data-s="05-leo"]');
+  out.goldShownForOwn = await p.evaluate(() => [...document.querySelectorAll('#sg-dlg .mt')].every(b => !b.hidden));
+  out.f6 = await grab('#sg-dlg [data-v="gold-on-black"]', 'to-leo-gob.png');
+  out.f7 = await grab('#sg-dlg [data-v="gold-transparent"]', 'to-leo-gt.png');
+  await p.click('#sgd-x');
+  // purple ink on oat, all twelve in stencil
+  await pick('data-sgd', 'stencil'); await pick('data-sgink', '#C4BBFE'); await pick('data-sgbg', '#F1EAE0');
+  out.warnShownPurpleOnOat = await p.evaluate(() => !document.getElementById('sg-warn').hidden);
+  await pick('data-sgink', '#340404');
+  out.warnHiddenInkOnOat = await p.evaluate(() => document.getElementById('sg-warn').hidden);
+  await pick('data-sgink', '#C4BBFE'); await pick('data-sgbg', '#340404');
+  out.zip = await grab('.sgzips [data-zv="custom"][data-zall="0"]', 'stencil-all.zip');
+  out.zipBT = await grab('.sgzips [data-zv="black-transparent"][data-zall="0"]', 'stencil-bt.zip');
+  const [dd] = await Promise.all([p.waitForEvent('download', { timeout: 120000 }), p.click('.sgzips [data-zv="white-transparent"][data-zall="1"]')]); await dd.saveAs(DL + 'every-wt.zip'); out.zipEvery = dd.suggestedFilename();
+  out.nav = await p.evaluate(() => [...document.querySelectorAll('nav.toc a')].map(a => a.textContent).slice(8, 12));
+  out.sectionH2 = await p.evaluate(() => document.querySelector('#signs h2').textContent);
+  out.tintOk = await p.evaluate(() => [document.querySelector('#sggrid .sg image').getAttribute('href'), document.getElementById('sg-flood').getAttribute('flood-color')]);
+  out.carouselSign = await p.evaluate(() => { const e = document.querySelector('.sgpk image'); return e ? [e.getAttribute('href'), e.getBoundingClientRect().width > 0] : null; });
+  await p.screenshot({ path: __dirname + '/signs-390.png', clip: await p.locator('#signs').boundingBox() });
+  out.errs = errs; out.bad = bad;
+  console.log(JSON.stringify(out, null, 1));
+  await b.close(); srv.kill();
+})();

@@ -42,3 +42,5 @@ The brand book for AGS | Astrology Grammar System, version 1, 26 December 2026, 
 - AI images are labelled and never show a face.
 
 The open questions for the next step (the social media strategy) are at the end of `book/09-assumptions-questions.md`.
+
+The scripts that build the kit and the symbols page are in [tools/](tools/README.md), with how to run them.

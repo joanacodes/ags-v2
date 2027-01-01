@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AGS brand kit: the symbols in eight designs</title>
+<meta name="claude:search" content="The AGS brand kit's symbols page: 35 astrology symbols (the twelve zodiac signs, the ten planets, Chiron, Black Moon Lilith and eleven aspects) drawn with Maison Tarot's design machine in eight designs, 280 pictures. Pick a design, an ink and a ground, then download any symbol as a 2000 px transparent PNG or all of them as a ZIP. Shown inside the AGS brand kit. Also called glyphs or icons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+{{ROOT}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 'Bricolage Grotesque',system-ui,sans-serif;overflow-x:clip}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:22px max(16px,4vw) 48px}
+.tag{display:inline-block;font:500 12px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;background:#C4BBFE;color:#340404;border-radius:99px;padding:5px 12px}
+h1{font-weight:800;font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:12px 0 0}
+.intro{max-width:44em;margin-top:10px!important}
+a{color:var(--link)}
+{{CSS}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<span class="tag">AGS brand kit · signs</span>
+<h1>The symbols in eight designs</h1>
+<p class="intro">The twelve signs, the ten planets, Chiron and Black Moon Lilith, and eleven aspects, from the conjunction to the biquintile: 35 symbols in eight designs, 280 pictures, drawn with Maison Tarot’s design machine.</p>
+<p class="intro"><b>Transparent PNGs:</b> leave the ground on Transparent, then tap a symbol, or use the ZIP buttons under the grid. Every file is 2000 × 2000 px.</p>
+{{PANEL}}
+</main>
+<script>
+{
+  // downloads: offered only where the platform provides them
+  let saver = null;
+  if (window.claude && typeof window.claude.use === 'function') {
+    window.claude.use('downloads').then(ns => { saver = ns; }).catch(() => {});
+  }
+  const save = async (filename, data, where) => {
+    if (!saver) return;
+    try { await saver.save({ filename, data }); if (where) where.textContent = 'Saved ' + filename + '.'; }
+    catch (e) { if (where) where.textContent = e && e.code === 'declined' ? 'Download cancelled.' : 'That download didn’t work. Try again.'; }
+  };
+{{SIGNS_JS}}
+}
+</script>
+</body>
+</html>

@@ -13,3 +13,9 @@ dist-test
 .studio-demo/
 .studio-local/
 src/app/studio/studio.generated.css
+
+# AGS brand kit: built output and local-only files (see docs/brand/tools/README.md)
+docs/brand/.build/
+docs/brand/library/out/
+docs/brand/tools/fonts/
+docs/brand/tools/tests/dl/

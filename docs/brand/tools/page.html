@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AGS brand kit</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+<meta name="claude:search" content="The brand book for AGS (Astrology Grammar System), an astrology magazine that teaches astrology as a grammar: planets as verbs, signs as modifiers, houses as contexts. Oat, cream, oxblood, chartreuse and purple, Bricolage Grotesque type. Holds the voice, copy bank, logo, colours with measured contrast, fonts, a thin-line illustration library, the twelve signs in twelve textured designs with PNG downloads in any colour, icons, post templates and a brand prompt. Notes under every heading save as you type. Also called a brand guidelines document or style guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=JetBrains+Mono:wght@400;500;700&family=Caveat:wght@700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--oat:#F1EAE0;--cream:#FFF3E7;--ink:#340404;--char:#D7DC38;--purple:#C4BBFE;--dpurple:#8F69AF;--sky:#9FBBDA;--red:#F14141;--butter:#FBE38E;--lchar:#EDEFA5;--serif:'Source Serif 4',Georgia,serif;
+--bg:light-dark(#F1EAE0,#340404);--fg:light-dark(#340404,#FFF3E7);--muted:light-dark(rgba(52,4,4,.75),rgba(255,243,231,.78));--card:light-dark(#FFF3E7,#441716);--rule:light-dark(rgba(52,4,4,.13),rgba(255,243,231,.15));--chip:light-dark(rgba(52,4,4,.08),rgba(255,243,231,.1));--link:light-dark(#340404,#C4BBFE)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 'Bricolage Grotesque',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.02}
+a{color:var(--link)}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.asm{font:500 13px 'JetBrains Mono',monospace;background:var(--char);color:var(--ink);padding:1px 7px;border-radius:99px;white-space:nowrap}
+.pending{color:var(--muted);font-style:italic}
+a:focus-visible,button:focus-visible{outline:3px solid var(--dpurple);outline-offset:2px}
+/* the board: a printed object, the same in light and dark */
+.boardtop{background:#F1EAE0;color:#340404;padding-block:30px 10px}
+.boardtop .wrap{display:flex;align-items:center;justify-content:center;gap:2vw;flex-wrap:wrap}
+.boardtop .lock svg{width:min(560px,82vw);height:auto;display:block}
+.boardtop .mascot{width:clamp(90px,14vw,150px)}
+.boardtop .mascot img{width:100%;height:auto;display:block}
+.boardtop .issue{width:100%;text-align:center;font:500 13px 'JetBrains Mono',monospace;color:rgba(52,4,4,.75);margin-top:6px}
+.board{background:#F1EAE0;padding-block:16px 40px}
+.bgrid{display:grid;gap:clamp(10px,2vw,24px);grid-template-columns:repeat(3,minmax(0,1fr));max-width:1080px;margin:0 auto}
+@media(max-width:700px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.board .cap{color:rgba(52,4,4,.75);text-align:center;max-width:46em;margin:16px auto 0}
+/* summary */
+.sum{padding-block:34px 40px}
+.sum-grid{display:grid;gap:26px 44px;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:start}
+@media(max-width:860px){.sum-grid{grid-template-columns:minmax(0,1fr)}}
+.sum h1{font-size:clamp(40px,6vw,66px)}
+.sum .lead{margin-top:12px;color:var(--muted);font-size:18px;max-width:34em}
+.facts{display:grid;margin-top:22px}
+.fact{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 18px;padding:14px 0;border-top:2px solid var(--rule)}
+.fact dt{font:500 12.5px 'JetBrains Mono',monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;padding-top:5px}
+.fact dd{margin:0}
+.fact .big{font-weight:800;font-size:clamp(21px,2.5vw,27px);line-height:1.15;letter-spacing:-.02em}
+@media(max-width:520px){.fact{grid-template-columns:minmax(0,1fr)}}
+.rules{margin:0;padding-left:20px}.rules li{margin:3px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.sw{display:inline-flex;align-items:center;gap:7px;padding:5px 11px 5px 5px;border-radius:99px;background:var(--card);border:1px solid var(--rule);font:500 12.5px 'JetBrains Mono',monospace}
+.sw b{width:22px;height:22px;border-radius:50%;display:inline-block;border:1.5px solid rgba(52,4,5,.35)}
+.fontline{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+.fontline .f1{font-weight:800;font-size:28px;letter-spacing:-.02em}.fontline .f2{font-weight:500;font-size:19px}.fontline .f3{font:500 15px 'JetBrains Mono',monospace}.fontline .f4{font-family:var(--serif);font-style:italic;font-size:25px;font-variation-settings:"opsz" 60}
+.sum-pic{position:sticky;top:76px;margin:0}
+.sum-pic figcaption,.tgrid figcaption{font-size:14.5px;color:var(--muted);margin-top:8px}
+/* nav */
+nav.toc{border-block:2px solid var(--rule);background:var(--bg)}
+@media(min-width:901px){nav.toc{position:sticky;top:0;z-index:10}}
+.scroll{display:flex;gap:2px;overflow-x:auto;padding-block:6px;scrollbar-width:thin}
+.scroll a{flex:none;text-decoration:none;font-weight:700;font-size:14.5px;color:var(--muted);padding:10px 11px;min-height:44px;display:inline-flex;align-items:center;border-radius:99px}
+.scroll a:hover{color:var(--fg);background:var(--chip)}
+/* sections */
+section{padding-block:46px;border-bottom:2px solid var(--rule)}
+.stag{display:inline-block;font:500 12.5px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;padding:6px 13px;border-radius:99px;background:var(--char);color:#340404;margin-bottom:12px}
+.stag.l{background:var(--purple)}.stag.s{background:var(--sky)}.stag.c{background:#FFF3E7;box-shadow:inset 0 0 0 2px #340404}
+section h2{font-size:clamp(34px,4.6vw,54px)}
+.intro{color:var(--muted);max-width:50em;margin-top:10px;font-size:17.5px}
+.prose{max-width:860px;margin-top:18px}
+.prose h3{font-size:clamp(25px,2.9vw,31px);margin:36px 0 10px}
+.prose h4{font-size:18.5px;font-weight:800;margin:22px 0 8px;letter-spacing:-.01em}
+.prose p{margin:10px 0}
+.prose ul,.prose ol{padding-left:22px;margin:10px 0}.prose li{margin:4px 0}
+.prose blockquote{margin:14px 0;padding:12px 16px;border-left:5px solid var(--char);background:var(--card);border-radius:0 12px 12px 0}
+.prose del{text-decoration-color:var(--red);text-decoration-thickness:2px}
+.prose code{font:500 .88em 'JetBrains Mono',monospace;background:var(--chip);padding:1px 5px;border-radius:5px}
+.h3x{font-size:clamp(24px,2.7vw,29px);margin-top:30px}
+.tw{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+th{font:500 12px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.wide{max-width:none}
+.cap{font-size:14.5px;color:var(--muted);margin-top:8px}
+/* marks */
+.marks{display:grid;gap:14px;margin-top:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.mk{border-radius:16px;padding:22px;display:grid;place-items:center;min-height:170px;margin:0}
+.mk svg{width:100%;height:auto;max-height:170px}
+.mk.p{background:#F1EAE0;box-shadow:inset 0 0 0 1px rgba(52,4,4,.13)}.mk.c{background:#FFF3E7;box-shadow:inset 0 0 0 1px rgba(52,4,4,.13)}.mk.i{background:#340404}.mk.v{background:#C4BBFE}
+.mk figcaption{font-size:14px;color:rgba(52,4,4,.75);margin-top:10px;text-align:center}
+.mk.i figcaption{color:rgba(255,243,231,.78)}
+.avs{display:flex;flex-wrap:wrap;gap:20px;align-items:end;margin-top:14px}
+.avs div{text-align:center;font:500 12px 'JetBrains Mono',monospace;color:var(--muted)}
+.avs svg{display:block;margin:0 auto 6px}
+.misuse{display:grid;gap:12px;margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+.mis{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px;position:relative}
+.mis .demo{height:76px;display:grid;place-items:center;margin-bottom:8px;border-radius:10px;overflow:hidden;font-weight:800;letter-spacing:-.02em}
+.mis p{font-size:14.5px}
+.mis::after{content:"";position:absolute;top:12px;right:12px;width:22px;height:22px;background:linear-gradient(45deg,transparent 43%,var(--red) 43% 57%,transparent 57%),linear-gradient(-45deg,transparent 43%,var(--red) 43% 57%,transparent 57%)}
+.cs{display:grid;place-items:center;background:#F1EAE0;border-radius:16px;padding:30px;margin-top:14px;box-shadow:inset 0 0 0 1px rgba(52,4,4,.13)}
+.cs .box{position:relative;padding:30px;outline:2px dashed #8F69AF;outline-offset:0}
+.cs .box svg{width:min(440px,68vw);height:auto;display:block}
+.cs .box span{position:absolute;font:500 11px 'JetBrains Mono',monospace;color:#340404}
+/* colours */
+.swg{display:grid;gap:12px;margin-top:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.swc{background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+.swc b{display:block;height:86px;border-bottom:1px solid var(--rule)}
+.swc p{padding:10px 12px;font-size:14px;line-height:1.45}
+.swc span{font:400 12px 'JetBrains Mono',monospace;color:var(--muted)}
+.swc em{font-style:normal;color:var(--muted)}
+.prop{display:flex;height:30px;border-radius:99px;overflow:hidden;margin-top:12px;border:1px solid var(--rule)}
+.prop b{display:grid;place-items:center;font:500 11px 'JetBrains Mono',monospace;color:#340404;white-space:nowrap;overflow:hidden}
+.roles{display:grid;gap:10px;margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.role{border-radius:16px;padding:14px 16px;color:#340404}
+.role strong{display:block;font-weight:800;font-size:23px;letter-spacing:-.02em}
+.modes{display:grid;gap:12px;margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.mode{border-radius:16px;padding:18px}
+.mode.l{background:#F1EAE0;color:#340404;box-shadow:inset 0 0 0 1px rgba(52,4,4,.13)}.mode.d{background:#340404;color:#FFF3E7}
+.mode .t{font-weight:800;font-size:26px;line-height:1.05;letter-spacing:-.02em}
+.pp{display:inline-grid;place-items:center;width:48px;height:34px;border-radius:8px;font-weight:800;font-size:18px;border:1px solid rgba(52,4,5,.15)}
+/* type */
+.specs{display:grid;gap:12px;margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.spec{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:18px}
+.spec .s1{font-weight:800;font-size:44px;line-height:1;letter-spacing:-.03em}
+.spec .s0{font-weight:800;font-size:76px;line-height:.9;letter-spacing:-.03em;font-variation-settings:"opsz" 12}
+.spec .s2{font-weight:500;font-size:24px;line-height:1.25}
+.spec .s3{font:500 22px 'JetBrains Mono',monospace}
+.spec .s4{font:700 36px Caveat,cursive;color:var(--red)}
+.spec .s5{font-family:var(--serif);font-style:italic;font-weight:400;font-size:40px;line-height:1.04;letter-spacing:-.015em;font-variation-settings:"opsz" 60}
+.spec .alpha{font-size:14.5px;color:var(--muted);margin-top:8px;overflow-wrap:anywhere}
+/* illustrations */
+.ggrid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));margin:8px 0 18px}
+.gc{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:10px 6px 8px;text-align:center}
+.gc svg{width:40px;height:40px;display:block;margin:0 auto 4px;color:inherit}
+.gc span{font:400 11.5px 'JetBrains Mono',monospace;color:var(--muted)}
+.ggrid.planet .gc{background:#D7DC38;border-color:#D7DC38}.ggrid.sign .gc{background:#C4BBFE;border-color:#C4BBFE}.ggrid.aspect .gc{background:#340404;border-color:#340404;color:#FFF3E7}.ggrid.angle .gc{background:#FFF3E7;border:2px solid #340404}
+.ggrid.planet .gc,.ggrid.sign .gc,.ggrid.angle .gc{color:#340404}
+.ggrid.planet .gc span,.ggrid.sign .gc span,.ggrid.angle .gc span{color:#340404}
+.ggrid.aspect .gc span{color:rgba(255,243,231,.8)}
+.cast{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));margin-top:12px}
+.spot{margin:0;background:#FFF3E7;border-radius:16px;padding:12px;text-align:center;color:#340404}
+.spot img,.pat img{width:100%;height:auto;display:block}
+.spot figcaption{font-size:14px;margin-top:6px;font-weight:700}
+.spot figcaption span{display:block;font-weight:400;color:rgba(52,4,4,.75);font-size:13px}
+.spot.char{background:#D7DC38}.spot.lav{background:#C4BBFE}.spot.sky{background:#9FBBDA}
+.stks{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));margin-top:12px}
+.stk{background:#C4BBFE;border-radius:16px;padding:12px;display:grid;place-items:center}
+.stk:nth-child(3n+2){background:#D7DC38}.stk:nth-child(3n){background:#9FBBDA}
+.stk svg{width:100%;height:auto;max-width:150px}
+.pats{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:12px}
+.pat{margin:0;border-radius:16px;overflow:hidden;background:#F1EAE0;padding:0 0 8px;color:rgba(52,4,4,.75);font-size:13.5px;text-align:center;box-shadow:inset 0 0 0 1px rgba(52,4,4,.13)}
+.patsw{height:230px;background-repeat:repeat;background-size:240px 240px;background-color:#F1EAE0}
+.illo-missing{aspect-ratio:1;display:grid;place-items:center;font-size:13px;color:rgba(52,4,4,.75);background:repeating-linear-gradient(45deg,#efe5d6,#efe5d6 6px,#f6eee2 6px,#f6eee2 12px);border-radius:10px;padding:8px}
+.diag{display:grid;gap:14px;margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.dg{background:#FFF3E7;color:#340404;border-radius:16px;padding:18px}
+.dg h4{font-size:15px;font-weight:800;margin-bottom:10px}
+.wheel{width:100%;height:auto;display:block}
+.w-ring{fill:none;stroke:#340404;stroke-width:3}.w-cusp{stroke:#340404;stroke-width:1.4}.w-frame{stroke:#340404;stroke-width:4;stroke-linecap:round}
+.w-axis{stroke:#340404;stroke-width:1.4;stroke-dasharray:4 5}
+.w-num{font:500 13px 'JetBrains Mono',monospace;text-anchor:middle;fill:rgba(52,4,4,.75)}
+.w-lab{font:700 12px 'JetBrains Mono',monospace;fill:#340404}
+.w-conn{stroke:#340404;stroke-width:5;stroke-linecap:round}
+.w-connlab{font:700 13.5px 'Bricolage Grotesque',sans-serif;fill:#340404}
+.w-dot{fill:#D7DC38;stroke:#340404;stroke-width:3}
+.w-gl{color:#340404;--ags-stroke:2.2}
+.w-glf{font:20px 'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif;text-anchor:middle;fill:#340404}
+.w-verb{font:800 15px 'Bricolage Grotesque',sans-serif;fill:#340404}
+.dstrip{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.dchip{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:99px;border:2.5px solid #340404;font-weight:700;font-size:15px;color:#340404}
+.dchip.v{background:#D7DC38}.dchip.m{background:#C4BBFE}.dchip.c{background:#9FBBDA}.dchip.k{background:#340404;color:#FFF3E7}
+.dchip .gl{width:18px;height:18px}
+.dbar{display:inline-block;width:7px;height:34px;background:#D7DC38;border:2.5px solid #340404;border-radius:6px;margin:0 8px -10px 0}
+.dsent{font-weight:700;font-size:17px;margin-top:10px}
+.conn{display:flex;align-items:center;flex-wrap:wrap;gap:0;margin-top:30px}
+.conn .band{height:12px;flex:1 1 44px;min-width:44px;background:#340404;position:relative}
+.conn .band span{position:absolute;left:50%;transform:translateX(-50%);top:-27px;font:800 13.5px 'Bricolage Grotesque',sans-serif;white-space:nowrap;color:#340404}
+.gl{width:1em;height:1em;vertical-align:-.12em}
+.glf{font-family:'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif;font-weight:400}
+/* artboards: real proportions, sized in container units */
+.tgrid{display:grid;gap:20px;margin-top:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));align-items:start}
+.tgrid.w{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+.tgrid figure{margin:0}
+.art{container-type:inline-size;position:relative;overflow:hidden;border-radius:16px;color:#340404;font-family:'Bricolage Grotesque',sans-serif;font-weight:400;line-height:1.2}
+.art p{margin:0}
+.r45{aspect-ratio:4/5}.r11{aspect-ratio:1/1}.r916{aspect-ratio:9/16}.r169{aspect-ratio:16/9}.r31{aspect-ratio:3/1}
+.cream{background:#FFF3E7}.oat{background:#F1EAE0}.char{background:#D7DC38}.lav{background:#C4BBFE}.sky{background:#9FBBDA}.inkt{background:#340404;color:#FFF3E7}.butter{background:#FBE38E}.lchar{background:#EDEFA5}
+.art .folio{position:absolute;left:7cqw;top:6.6cqw;font:500 2.5cqw/1 'JetBrains Mono',monospace;letter-spacing:.02em;z-index:4}
+.art .tag{position:absolute;right:7cqw;top:5.4cqw;font:500 2.4cqw/1 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;padding:1.3cqw 2.3cqw;border-radius:99cqw;border:.35cqw solid;z-index:4}
+.tg-red{color:#340404;background:#FFF3E7;border-color:#F14141}.tg-char{background:#D7DC38;color:#340404;border-color:#D7DC38}
+.tg-ink{background:#340404;color:#FFF3E7;border-color:#340404}.tg-lav{background:#C4BBFE;color:#340404;border-color:#C4BBFE}
+.tg-cream{background:#FFF3E7;color:#340404;border-color:#340404}.tg-butter{background:#FBE38E;color:#340404;border-color:#FBE38E}
+.art .h{font-weight:800;font-size:9.6cqw;line-height:1;letter-spacing:-.025em}
+.art .h.sm{font-size:7.2cqw}.art .h.md{font-size:8.4cqw}.art .h.xl{font-size:11.4cqw}.art .h.xxl{font-size:13.4cqw}
+.art .b{font-weight:500;font-size:3.7cqw;line-height:1.25;margin-top:2.6cqw}.art .b.sm{font-size:3.2cqw}
+.art .mid{position:absolute;left:7cqw;right:7cqw;top:19cqw;z-index:3}
+.art .low{position:absolute;left:7cqw;right:7cqw;bottom:17cqw;z-index:3}
+.art .cen{position:absolute;left:8cqw;right:8cqw;top:50%;transform:translateY(-50%);z-index:3}
+.foot{position:absolute;left:7cqw;right:7cqw;bottom:5.6cqw;display:flex;justify-content:space-between;align-items:flex-end;gap:3cqw;z-index:4}
+.foot .logo{font-weight:800;font-size:4.6cqw;line-height:1;display:inline-flex;align-items:center;gap:1cqw;letter-spacing:-.02em;font-variation-settings:"opsz" 12}
+.foot .logo i{display:inline-block;width:1.2cqw;height:5.8cqw;border-radius:2cqw;background:#D7DC38;border:.34cqw solid #340404}
+.inkt .foot .logo i{border:0}
+.foot .fl{font-weight:600;font-size:2.8cqw;line-height:1.2;text-align:right}
+.br{white-space:nowrap;color:var(--brt,#8F69AF)}
+.br::before{content:"[";color:var(--brk,inherit)}.br::after{content:"]";color:var(--brk,inherit)}
+.inkt .br{--brt:#C4BBFE}
+.char .br,.lav .br,.sky .br{--brt:#340404}
+.x{position:relative;display:inline-block}
+.x svg{position:absolute;left:-4%;top:30%;width:108%;height:46%;overflow:visible}
+.x path{fill:none;stroke:#F14141;stroke-width:1.2cqw;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.note-red{font:700 5.8cqw/1 Caveat,cursive;color:#F14141;transform:rotate(-4deg);margin:1.4cqw 0 3.4cqw 26%!important}
+.inkt .note-red{color:#F14141}
+.lav .note-red,.char .note-red,.butter .note-red{background:#FFF3E7;padding:.1em .38em .16em;border-radius:.22em;display:inline-block}
+.strip{display:flex;flex-wrap:wrap;gap:1.6cqw}
+.chip{display:inline-flex;align-items:center;gap:.5cqw;padding:1.4cqw 2.6cqw;border-radius:99cqw;border:.42cqw solid #340404;font-weight:700;font-size:3.4cqw;line-height:1;color:#340404;white-space:nowrap}
+.chip.v{background:#D7DC38}.chip.m{background:#C4BBFE}.chip.c{background:#9FBBDA}.chip.k{background:#340404;color:#FFF3E7}.chip.ghost{background:transparent;border-style:dashed}
+.inkt .chip{border-color:#FFF3E7}.inkt .chip.ghost{color:#FFF3E7}
+.chip .gl{width:3.9cqw;height:3.9cqw;--ags-stroke:2.3}
+.barin{display:inline-block;width:1.3cqw;height:1em;background:#D7DC38;border-radius:2cqw;margin-right:1.6cqw;vertical-align:-.12em}
+.pk{position:absolute;pointer-events:none;z-index:2}
+.pk img{width:100%;height:auto;display:block}
+.pk-r{right:3cqw;bottom:14cqw;width:31%}
+.pk-bot{right:5cqw;bottom:-7cqw;width:46%}
+.pk-top{left:50%;top:-1cqw;width:40%;transform:translateX(-50%)}
+.pk-c{left:50%;top:44%;width:62%;transform:translate(-50%,-50%)}
+.stkr{position:absolute;z-index:3}
+.stkr svg{width:100%;height:auto;display:block}
+.ph{position:absolute;border-radius:3.4cqw;border:.55cqw dashed rgba(52,4,5,.4);display:grid;place-items:center;text-align:center;padding:4cqw;font:500 2.7cqw/1.35 'JetBrains Mono',monospace;color:#340404;background:rgba(255,255,255,.3)}
+.safe{position:absolute;left:0;right:0;font:500 2.6cqw 'JetBrains Mono',monospace;color:#340404;display:grid;place-items:center;background:repeating-linear-gradient(45deg,rgba(239,62,62,.30),rgba(239,62,62,.30) 1.2cqw,rgba(239,62,62,.12) 1.2cqw,rgba(239,62,62,.12) 2.4cqw);z-index:5}
+.safe.top{top:0;height:13%}.safe.bot{bottom:0;height:17.7%}
+.story{position:absolute;left:7cqw;right:7cqw;top:15%;z-index:3}
+.story .b{font-size:5cqw}
+.pill{display:inline-block;margin-top:4cqw;font:500 3.2cqw/1 'JetBrains Mono',monospace;background:#340404;color:#FFF3E7;padding:2cqw 3.2cqw;border-radius:99cqw;text-transform:uppercase}
+.qbar{position:absolute;left:-4.6cqw;top:1cqw;bottom:1cqw;width:1.8cqw;background:#D7DC38;border:.4cqw solid #340404;border-radius:2cqw}
+.ticks{list-style:none;padding:0;margin:3.4cqw 0 0;counter-reset:t}
+.ticks li{counter-increment:t;display:flex;gap:2.4cqw;align-items:center;font-weight:600;font-size:3.4cqw;line-height:1.2;padding:1.7cqw 0;border-top:.3cqw solid rgba(52,4,5,.18)}
+.ticks i{flex:none;width:4.6cqw;height:4.6cqw;border:.45cqw solid #340404;border-radius:1.2cqw;background:#fff}
+.ticks li::before{content:counter(t);font:500 2.8cqw 'JetBrains Mono',monospace;width:3cqw;color:rgba(52,4,4,.75)}
+.nl{display:flex;align-items:center;justify-content:space-between;padding:0 5cqw;border-bottom:1.2cqw solid #D7DC38}
+.nl-name{font-family:var(--serif);font-style:italic;font-weight:500;font-size:9.4cqw;line-height:1;letter-spacing:-.02em;font-variation-settings:"opsz" 60}
+.stmt .st-lab{font-weight:800;font-size:9cqw;line-height:1;letter-spacing:-.03em;color:#C4BBFE}
+.stmt .st-line{font-family:var(--serif);font-style:italic;font-weight:400;font-size:10.4cqw;line-height:1.02;letter-spacing:-.015em;font-variation-settings:"opsz" 60;color:#FFF3E7;margin-top:3.4cqw!important}
+.nl-sub{font:500 1.8cqw/1.3 'JetBrains Mono',monospace;margin-top:1.3cqw!important;color:rgba(52,4,4,.75)}
+.nl-right{display:flex;align-items:center;gap:2cqw;height:100%}
+.nl-mark{font-weight:800;font-size:5.6cqw;line-height:1;display:flex;align-items:center;gap:.8cqw;font-variation-settings:"opsz" 12}
+.nl-mark i{width:1.2cqw;height:6.4cqw;background:#D7DC38;border:.38cqw solid #340404;border-radius:1cqw}
+.nl-pk{width:16cqw;align-self:center}.nl-pk img{width:100%;display:block}
+.th-left{position:absolute;left:5cqw;top:11%;width:56%;z-index:3}
+.h.th{font-size:8.4cqw!important;line-height:.98!important}
+.th-ph{right:4cqw;top:8%;bottom:8%;width:36%}
+.th-tag{position:absolute;left:5cqw;bottom:7%;font:500 1.8cqw 'JetBrains Mono',monospace;text-transform:uppercase;z-index:3}
+.th-stk{right:30%;bottom:6%;width:15%;transform:rotate(-8deg)}
+.tc-in{position:absolute;inset:0;display:flex;align-items:center;gap:5cqw;padding:0 8cqw}
+.gl.big{width:22cqw;height:22cqw;--ags-stroke:1.7;color:#340404;flex:none}
+.tc-in .glf{font-size:22cqw}
+.tc-k{font:500 2.6cqw 'JetBrains Mono',monospace;text-transform:uppercase}
+.tc-h{font-size:13cqw!important}
+.tc-pk{right:5cqw;bottom:-4cqw;width:17%}
+.lt .lower{position:absolute;left:5cqw;bottom:9%;display:flex;align-items:center;gap:1.6cqw;background:#FFF3E7;padding:1.6cqw 3.2cqw 1.6cqw 1.8cqw;border-radius:99cqw;z-index:3}
+.lbar{width:.9cqw;height:5.6cqw;background:#D7DC38;border:.3cqw solid #340404;border-radius:1cqw}
+.lt-n{font-weight:800;font-size:3.2cqw;line-height:1}.lt-r{font:500 1.5cqw/1.4 'JetBrains Mono',monospace}
+.cv-mast{position:absolute;left:6cqw;top:4cqw;font-weight:800;font-size:25cqw;line-height:.8;letter-spacing:-.04em;display:flex;align-items:flex-start;gap:1.8cqw;font-variation-settings:"opsz" 12}
+.cv-mast i{width:3.6cqw;height:21cqw;background:#D7DC38;border:.7cqw solid #340404;border-radius:2cqw;margin-top:.6cqw}
+.char .cv-mast i{background:#FFF3E7}
+.cv-issue{position:absolute;left:6.6cqw;top:27.5cqw;font:500 2.2cqw 'JetBrains Mono',monospace}
+.cv-main{position:absolute;left:6cqw;right:32%;top:35cqw;font-size:9cqw!important}
+.cv-lines{position:absolute;left:6cqw;bottom:6cqw;margin:0;padding:0;list-style:none;width:48%}
+.cv-lines li{font-weight:700;font-size:3cqw;line-height:1.2;padding:1.5cqw 0;border-top:.35cqw solid #340404}
+.cv-ill{position:absolute;right:2cqw;bottom:4cqw;width:42%}.cv-ill img{width:100%;display:block}
+.cv-stick{position:absolute;right:4cqw;top:30cqw;width:23%;transform:rotate(10deg)}.cv-stick svg{width:100%;height:auto;display:block}
+/* profiles */
+.prof{display:grid;gap:14px;margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.banner{container-type:inline-size;position:relative;aspect-ratio:16/9;background:#C4BBFE;border-radius:12px;overflow:hidden}
+.banner .safe-area{position:absolute;left:19.8%;right:19.8%;top:35.3%;bottom:35.3%;outline:.3cqw dashed #340404;display:flex;align-items:center;justify-content:center;gap:2.4cqw}
+.banner .bt{font-weight:800;font-size:5.4cqw;line-height:1;color:#340404;letter-spacing:-.03em;font-variation-settings:"opsz" 12;display:flex;align-items:center;gap:.6cqw}
+.banner .bt i{display:inline-block;width:1cqw;height:5.6cqw;background:#D7DC38;border:.3cqw solid #340404;border-radius:1cqw}
+.banner .bs{font-weight:600;font-size:1.7cqw;line-height:1.3;color:#340404}
+.banner .lab{position:absolute;left:2cqw;top:2cqw;font:500 1.5cqw 'JetBrains Mono',monospace;color:#340404}
+.banner .bpk{position:absolute;right:21%;bottom:0;width:8%}.banner .bpk img{width:100%;display:block}
+.xhead{container-type:inline-size;position:relative;aspect-ratio:3/1;background:#D7DC38;border-radius:12px;overflow:hidden}
+.xhead .xt{position:absolute;right:5cqw;top:50%;transform:translateY(-50%);font-weight:800;font-size:6cqw;line-height:1;color:#340404;text-align:right;letter-spacing:-.03em}
+.xhead .xt del{text-decoration-color:#F14141;text-decoration-thickness:.7cqw}
+.xhead .xav{position:absolute;left:4cqw;bottom:-6cqw;width:22cqw}.xhead .xav svg{width:100%;height:auto;display:block}
+.hls{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px}
+.hlc{text-align:center;font-size:13.5px;width:86px;font-weight:600}
+.hl-circ{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;margin:0 auto 6px;color:#340404}
+.hl-circ.char{background:#D7DC38}.hl-circ.lav{background:#C4BBFE}.hl-circ.sky{background:#9FBBDA}.hl-circ.cream{background:#FFF3E7;box-shadow:inset 0 0 0 2px #340404}.hl-circ.inkc{background:#340404;color:#FFF3E7}
+.hl-g{width:34px;height:34px;--ags-stroke:2.2}
+.hl-circ .glf{font-size:30px}
+.hl-circ img{width:44px;height:44px;object-fit:contain}
+/* prompt + files */
+.promptbox{position:relative;background:#340404;color:#FFF3E7;border-radius:16px;padding:22px;margin-top:16px}
+.promptbox pre{white-space:pre-wrap;font:400 14px/1.6 'JetBrains Mono',monospace;margin:14px 0 0;max-height:520px;overflow:auto}
+.copy{font:700 15px 'Bricolage Grotesque',sans-serif;background:#D7DC38;color:#340404;border:0;border-radius:99px;min-height:44px;padding:0 20px;cursor:pointer}
+.copied{font:500 13px 'JetBrains Mono',monospace;color:rgba(255,243,231,.78);margin-left:10px}
+.files{display:grid;gap:10px;margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.file{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px}
+.file a{font-weight:800;display:inline-flex;align-items:center;min-height:44px}
+.file p{font-size:14.5px;color:var(--muted)}
+/* appendix mocks */
+.alts{display:grid;gap:14px;margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.alts figure{margin:0}
+.alt-b{background:#F5EFE4;color:#141638}
+.alt-b .ab{position:absolute;left:8cqw;right:8cqw;top:30%;font:900 9cqw/1 Georgia,serif}
+.alt-b .ab s{text-decoration-color:#E8432F;text-decoration-thickness:1cqw}
+.alt-b .ab em{font-style:normal;background:#D7F25B;padding:0 .1em}
+.alt-c{background:#0C0D22;color:#fff}
+.alt-c .ac{position:absolute;left:8cqw;right:8cqw;top:34%;font:700 6.4cqw/1.2 'JetBrains Mono',monospace}
+.alt-c .ac b{color:#D7F25B;font-weight:700}
+
+/* library + icons */
+.libbar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:18px}
+.chipset{display:flex;flex-wrap:wrap;gap:6px}
+.chipset button{font:700 14px 'Bricolage Grotesque',sans-serif;min-height:44px;padding:0 14px;border-radius:99px;border:1.5px solid var(--rule);background:var(--card);color:var(--fg);cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.chipset button b{width:16px;height:16px;border-radius:50%;display:inline-block;border:1px solid rgba(52,4,4,.3)}
+.chipset button[aria-pressed=true]{background:#340404;color:#FFF3E7;border-color:#340404}
+.chipset button[aria-pressed=true] b{border-color:rgba(255,243,231,.75)}
+.lgrid{display:grid;gap:12px;margin-top:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr))}
+.lcard{margin:0;background:#FFF3E7;border-radius:16px;padding:10px 10px 12px;color:#340404;display:flex;flex-direction:column}
+.lcard[hidden]{display:none}
+.lcard.mono{background:#F1EAE0}
+.lcard img{width:100%;aspect-ratio:1;height:auto;display:block}
+.lcard figcaption{font-size:13.5px;line-height:1.35;margin-top:4px;flex:1}
+.lcard figcaption b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.01em}
+.lcard figcaption span{color:rgba(52,4,4,.75)}
+.lcard .dl{align-self:flex-start;margin-top:8px;font:500 12px 'JetBrains Mono',monospace;color:#340404;min-height:36px;display:inline-flex;align-items:center;padding:0 12px;border-radius:99px;background:#F1EAE0;border:0;cursor:pointer}
+.lcard.mono .dl{background:#FFF3E7}
+html:not(.can-dl) .lcard .dl{display:none}
+.dlnote{font-size:14px;color:var(--muted);margin-top:8px}
+.signs{margin-top:10px}
+.sgbar{display:grid;gap:6px;margin-top:6px}
+.sglab{font:500 12px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:8px!important}
+.chipset button small{font:500 10px/1 'JetBrains Mono',monospace;background:#F14141;color:#fff;border-radius:99px;padding:3px 5px}
+.chipset button b.chkb{background-color:#fff;background-image:conic-gradient(#c9c0b4 25%,transparent 0 50%,#c9c0b4 0 75%,transparent 0);background-size:8px 8px}
+.sgwarn{margin-top:10px!important;padding:8px 12px;border-radius:12px;border:2px solid #F14141;font-size:14.5px;max-width:36em}
+.sggrid{display:grid;gap:10px;margin-top:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,104px),1fr))}
+@media(min-width:700px){.sggrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.sg{appearance:none;border:1.5px solid var(--rule);border-radius:16px;padding:7px 7px 9px;background:var(--card);color:var(--fg);cursor:pointer;display:flex;flex-direction:column;align-items:stretch;gap:6px;font:inherit}
+.sg:focus-visible,.sgd-btns button:focus-visible,.sgd-x:focus-visible{outline:3px solid #8F69AF;outline-offset:3px}
+.sgbox{display:block;border-radius:11px;aspect-ratio:1;padding:6%}
+.sgbox.chk{background-color:#F6F0E7;background-image:conic-gradient(#E4DBCF 25%,transparent 0 50%,#E4DBCF 0 75%,transparent 0);background-size:14px 14px}
+.sgbox.chk.dk{background-color:#4A1E1C;background-image:conic-gradient(#3A1412 25%,transparent 0 50%,#3A1412 0 75%,transparent 0)}
+.sgart{display:block;width:100%;height:100%}
+.sgpk{position:absolute;display:block;height:auto;aspect-ratio:1}
+.sgname{font:700 13.5px/1.2 'Bricolage Grotesque',sans-serif;text-align:center}.sgname small{display:block;font-weight:500;font-size:11.5px;line-height:1.25;opacity:.75;margin-top:2px}.sgglab{margin-top:18px!important}.xgrid{display:grid;gap:10px;margin-top:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,104px),1fr))}@media(min-width:700px){.xgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}.xt:not(.zip){appearance:none;border:1.5px solid var(--rule);border-radius:16px;padding:7px 7px 9px;background:var(--card);color:var(--fg);cursor:pointer;display:flex;flex-direction:column;gap:6px;font:inherit}.xbox{display:block;aspect-ratio:1;border-radius:11px;background-repeat:no-repeat}.xsheet{display:block;width:100%;max-width:720px;height:auto;margin-top:14px;border-radius:14px;border:1.5px solid var(--rule)}
+.sgall{margin-top:12px}.sgzips{display:flex;flex-wrap:wrap;gap:8px}.sgzips .zip{margin-top:6px}.sgall .sglab{margin-top:16px!important}
+button.zip{border:0;cursor:pointer}
+.sgdlg{border:2px solid var(--fg);border-radius:20px;padding:0;background:var(--card);color:var(--fg);width:min(460px,calc(100vw - 24px));max-height:calc(100vh - 24px)}
+.sgdlg::backdrop{background:rgba(52,4,4,.55)}
+.sgd-in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px}
+.sgd-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sgd-top h4{font-weight:800;font-size:26px;letter-spacing:-.02em;margin:0}
+.sgd-x{border:0;background:transparent;color:var(--fg);font:800 28px/1 'Bricolage Grotesque',sans-serif;cursor:pointer;padding:2px 8px;border-radius:10px}
+.sgd-prev{width:min(100%,260px);align-self:center}
+.sgd-sub{font:500 12.5px 'JetBrains Mono',monospace;color:var(--muted);text-align:center}
+.sgd-btns{display:grid;gap:8px}
+.sgd-btns button{border:2px solid var(--fg);border-radius:14px;padding:11px 14px;font:800 15px/1.2 'Bricolage Grotesque',sans-serif;cursor:pointer;background:transparent;color:var(--fg);text-align:left;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.sgd-btns button.pri{background:light-dark(#340404,#FFF3E7);color:light-dark(#FFF3E7,#340404)}
+.sgd-btns button small{font:500 11px 'JetBrains Mono',monospace;opacity:.75}
+.sgd-btns button[disabled]{opacity:.5;cursor:progress}
+.sgd-msg{min-height:1.3em;font-size:14.5px;font-weight:600}
+html.can-dl .dlnote.nodl{display:none}
+html:not(.can-dl) .ic,html:not(.can-dl) .sym{cursor:default}
+.zip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;background:#340404;color:#FFF3E7!important;text-decoration:none;font-weight:700;margin-top:14px}
+.dlmsg{font:500 12.5px 'JetBrains Mono',monospace;color:var(--muted);min-height:18px;margin-top:6px}
+.igrid{display:grid;gap:8px;margin-top:12px;grid-template-columns:repeat(auto-fill,minmax(108px,1fr))}
+.ic{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px 10px;border-radius:12px;background:var(--card);border:1px solid var(--rule);color:var(--fg);min-height:44px;font:inherit;cursor:pointer;width:100%}
+.ic svg{width:32px;height:32px}
+.ic span{font:400 11.5px 'JetBrains Mono',monospace;color:var(--muted);text-align:center;hyphens:auto;overflow-wrap:break-word;max-width:100%}
+.symcat{font-weight:800;margin:18px 0 6px;font-size:16px}
+.symgrid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(108px,1fr))}
+.sym{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px 10px;border-radius:12px;background:var(--card);border:1px solid var(--rule);color:var(--fg);font:inherit;cursor:pointer;width:100%}
+.sym .disc{width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+.sym .disc svg{width:30px;height:30px}
+.sym span{font:400 11.5px 'JetBrains Mono',monospace;color:var(--muted);text-align:center;hyphens:auto;overflow-wrap:break-word;max-width:100%}
+.sym-tile .sym .disc{background:var(--tile,#FFF3E7);color:var(--tfg,#340404);box-shadow:inset 0 0 0 var(--ring,0) #340404}
+.sym-line .sym .disc{background:transparent}
+.patsw{height:200px;background-repeat:repeat;background-size:200px 200px;background-color:#F1EAE0}
+footer{padding-block:34px 60px;color:var(--muted);font-size:14.5px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(max-width:600px){table{font-size:14.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--muted);font-size:13px}.stack td:empty{display:none}}
+
+/* your notes */
+.notehint{margin-top:18px!important;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--rule);font-size:15.5px;max-width:40em}
+.hn-btn{display:inline-flex;align-items:center;margin-left:.45em;vertical-align:middle;transform:translateY(-.08em);font:500 12px/1 'JetBrains Mono',monospace;letter-spacing:.02em;text-transform:none;white-space:nowrap;padding:5px 9px;border-radius:99px;border:1.5px solid light-dark(rgba(52,4,4,.4),rgba(255,243,231,.45));background:transparent;color:var(--muted);cursor:pointer}
+.hn-btn:hover{border-color:var(--fg);color:var(--fg)}
+.hn-btn.has{background:#D7DC38;border-color:#D7DC38;color:#340404}
+.hn-btn:focus-visible{outline:3px solid var(--dpurple);outline-offset:2px}
+.hn-demo{font:500 12px/1 'JetBrains Mono',monospace;padding:3px 8px;border-radius:99px;border:1.5px solid light-dark(rgba(52,4,4,.4),rgba(255,243,231,.45));white-space:nowrap}
+.hn-row{margin:12px 0 0!important;text-align:center}.hn-row .hn-btn{margin-left:0}
+.board .hn-btn{color:rgba(52,4,4,.75);border-color:rgba(52,4,4,.4)}
+.hnote{margin:10px 0 16px;border:2px dashed light-dark(rgba(52,4,4,.32),rgba(255,243,231,.32));border-radius:14px;padding:8px 10px 4px;background:var(--card);color:var(--fg);max-width:46em;font-size:16px;letter-spacing:0;line-height:1.5;text-align:left}
+.hnote.has{border-style:solid;border-color:light-dark(#340404,#C4BBFE)}
+.sum-grid .hnote{grid-column:1/-1}
+.board .hnote{max-width:720px;margin-left:auto;margin-right:auto}
+.mn-ta{display:block;width:100%;margin-top:2px;min-height:62px;resize:vertical;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--fg);font:400 16px/1.5 'Bricolage Grotesque',system-ui,sans-serif;overflow:hidden}
+.mn-ta::placeholder{color:var(--muted);opacity:1}
+.mn-ta:focus-visible{outline:3px solid var(--dpurple);outline-offset:1px}
+.mn-st{min-height:1.4em;margin-top:6px!important;font:500 12.5px/1.4 'JetBrains Mono',monospace;color:var(--muted)}
+.sendfab{position:fixed;z-index:60;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:10px;padding:12px 14px 12px 18px;border-radius:99px;border:2px solid light-dark(#340404,#FFF3E7);background:light-dark(#340404,#FFF3E7);color:light-dark(#FFF3E7,#340404);font:800 16px/1 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.01em;cursor:pointer;box-shadow:0 4px 0 light-dark(rgba(52,4,4,.25),rgba(0,0,0,.4))}
+.sendfab .cnt{min-width:26px;text-align:center;font:500 13px/1 'JetBrains Mono',monospace;background:#D7DC38;color:#340404;border-radius:99px;padding:5px 7px}
+.sendfab:focus-visible,.sh-btn:focus-visible,.sh-x:focus-visible{outline:3px solid var(--dpurple);outline-offset:3px}
+footer{padding-bottom:88px}
+dialog.sheet{width:min(560px,calc(100vw - 24px));max-height:min(86vh,760px);border:2px solid var(--fg);border-radius:20px;padding:0;background:var(--card);color:var(--fg)}
+dialog.sheet::backdrop{background:rgba(52,4,4,.5)}
+.sh-in{display:flex;flex-direction:column;gap:12px;padding:20px 20px 16px;max-height:min(86vh,760px)}
+.sh-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.sh-top h2{font-size:clamp(24px,5vw,30px)}
+.sh-sum{color:var(--muted);font-size:15px;margin-top:6px!important}
+.sh-x{flex:none;border:0;background:transparent;color:var(--fg);font:800 28px/1 'Bricolage Grotesque',sans-serif;cursor:pointer;padding:2px 8px;border-radius:10px}
+.sh-pre{flex:1 1 auto;min-height:150px;width:100%;resize:none;border:1px solid var(--rule);border-radius:12px;padding:12px;background:var(--bg);color:var(--fg);font:400 13.5px/1.55 'JetBrains Mono',monospace}
+.sh-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sh-btn{border:2px solid var(--fg);border-radius:99px;padding:11px 18px;font:800 15px/1 'Bricolage Grotesque',sans-serif;cursor:pointer;background:transparent;color:var(--fg)}
+.sh-btn.pri{background:light-dark(#340404,#FFF3E7);color:light-dark(#FFF3E7,#340404)}
+.sh-btn[disabled]{opacity:.45;cursor:not-allowed}
+.sh-msg{min-height:1.4em;font-size:15px;font-weight:600}
+.sh-fine{font-size:13.5px;color:var(--muted)}
+@media print{.sendfab,.hnote,.hn-btn,.notehint{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+{{SPRITE}}
+<header class="boardtop"><div class="wrap"><div class="lock">{{LOCKUP_H}}</div><div class="mascot">{{MASCOT}}</div><p class="issue">Brand kit · No. 001 · 26 December 2026 · Direction: Grammar Club</p></div></header>
+
+<section class="sum" id="summary" style="border-bottom:0"><div class="wrap sum-grid">
+<div>
+<span class="stag">The kit in 30 seconds</span>
+<h1>Astrology, parsed.</h1>
+<p class="lead">AGS reads a chart the way you read a language. Planets are verbs, signs are modifiers, houses are contexts, aspects are connectors. The parts of speech are a cast of characters, and AGS is their club.</p>
+<dl class="facts">
+<div class="fact"><dt>Purpose</dt><dd class="big">Teach people to read a whole chart as sentences, then practise on the people they love, with their OK.</dd></div>
+<div class="fact"><dt>Enemy</dt><dd class="big">Phrasebook astrology: keywords and Sun-sign one-liners with no grammar behind them.</dd></div>
+<div class="fact"><dt>Voice</dt><dd><ol class="rules"><li><strong>Correct the sentence, never the person.</strong></li><li><strong>Every claim parses:</strong> name the verb, the modifier, the context.</li><li><strong>Show the test,</strong> misses included. Never claim accuracy.</li></ol></dd></div>
+<div class="fact"><dt>Palette</dt><dd><div class="chips"><span class="sw"><b style="background:#F1EAE0"></b>Oat</span><span class="sw"><b style="background:#FFF3E7"></b>Cream</span><span class="sw"><b style="background:#340404"></b>Oxblood #340404</span><span class="sw"><b style="background:#D7DC38"></b>Chartreuse #D7DC38</span><span class="sw"><b style="background:#C4BBFE"></b>Purple #C4BBFE</span><span class="sw"><b style="background:#FBE38E"></b>Butter #FBE38E</span><span class="sw"><b style="background:#EDEFA5"></b>Light chartreuse #EDEFA5</span><span class="sw"><b style="background:#8F69AF"></b>Deep purple</span><span class="sw"><b style="background:#9FBBDA"></b>Sky</span><span class="sw"><b style="background:#F14141"></b>Red</span></div></dd></div>
+<div class="fact"><dt>Fonts</dt><dd><div class="fontline"><span class="f1">Bricolage Grotesque</span><span class="f4">Source Serif 4</span><span class="f3">JetBrains Mono</span></div></dd></div>
+</dl>
+<p class="notehint"><strong>Your notes:</strong> every heading has a <span class="hn-demo">+ Note</span> button. Tap it to write right there; it saves as you type. When you’ve been through everything, press <strong>Send to Claude</strong> at the bottom right.</p>
+</div>
+<figure class="sum-pic">{{T_REDPEN}}<figcaption>The signature post: Venus inspects a gem, the keyword gets struck, and purple brackets hold the real sentence.</figcaption></figure>
+</div></section>
+
+<section class="board" id="board"><div class="wrap">
+<div class="bgrid">{{BOARD}}</div>
+<p class="cap">The brand board: nine posts in the system, laid out the way your reference lays out its own.</p>
+</div></section>
+
+<nav class="toc" aria-label="Sections"><div class="wrap scroll">
+<a href="#notes">Reading notes</a><a href="#goal">Goal</a><a href="#enemy">Enemy</a><a href="#voice">Voice</a><a href="#copy">Copy bank</a><a href="#marks">Logo</a><a href="#colours">Colours</a><a href="#type">Fonts</a><a href="#images">Images</a><a href="#signs">Signs</a><a href="#myths">Sign illustrations</a><a href="#symbols8">Symbols</a><a href="#library">Illustrations</a><a href="#icons">Icons</a><a href="#layout">Layout</a><a href="#templates">Templates</a><a href="#profiles">Profiles</a><a href="#prompt">Brand prompt</a><a href="#files">Files</a><a href="#appendix">Appendix</a><a href="#questions">Open questions</a>
+</div></nav>
+
+<section id="notes"><div class="wrap"><span class="stag l">Stage 1</span><h2>What I read, what I saw, what I chose</h2><div class="prose">{{NOTES}}</div></div></section>
+
+<section id="goal"><div class="wrap"><span class="stag">Brand book · goal</span><h2>Goal</h2><div class="prose">{{GOAL}}</div></div></section>
+
+<section id="enemy"><div class="wrap"><span class="stag s">Brand book · enemy</span><h2>Enemy</h2><div class="prose">{{ENEMY}}</div></div></section>
+
+<section id="voice"><div class="wrap"><span class="stag l">Brand book · voice</span><h2>Voice and copywriting</h2><div class="prose">{{VOICE}}</div></div></section>
+
+<section id="copy"><div class="wrap"><span class="stag">Copy bank</span><h2>Copy bank</h2><p class="intro">Taglines, bios for every platform, hooks, calls to engage, hot takes, sample posts, the welcome email, YouTube titles, replies and rewrites, all in voice. Every meaning was checked against the AGS definitions library.</p><div class="prose">{{COPY}}</div></div></section>
+
+<section id="marks"><div class="wrap"><span class="stag s">Visuals · identity</span><h2>The logo, the avatar, the bar</h2>
+<p class="intro">The wordmark is AGS in Bricolage Grotesque ExtraBold, at the small optical size, so the little notches (ink traps) show in the G and the S. The bar from the name is a chartreuse cursor, outlined in oxblood on light grounds. It always stands upright after the name.</p>
+<div class="marks">
+<figure class="mk p">{{LOCKUP_H}}<figcaption>Horizontal: banners, website header, newsletter.</figcaption></figure>
+<figure class="mk i">{{LOCKUP_H_DARK}}<figcaption>Horizontal, on Oxblood.</figcaption></figure>
+<figure class="mk c">{{LOCKUP_C}}<figcaption>Compact: when width is short.</figcaption></figure>
+<figure class="mk v">{{LOCKUP_S}}<figcaption>Stacked: covers, square spaces.</figcaption></figure>
+<figure class="mk c">{{LOWER}}<figcaption>Option, not the default: lowercase, closer to your reference. Say if you prefer it.</figcaption></figure>
+</div>
+<h3 class="h3x">Avatar and monogram</h3>
+<p class="intro">AGS and the bar on Purple: the main avatar. Chartreuse and Oxblood are the alternates. It still reads at 40 px.</p>
+<div class="avs"><div class="a160">{{AV_PURPLE}}160 px</div><div class="a96">{{AV_CHAR}}96 px</div><div class="a96">{{AV_INK}}96 px</div><div class="a40">{{AV_PURPLE}}40 px</div><div class="a40">{{AV_CHAR}}40 px</div><div class="a40">{{AV_INK}}40 px</div></div>
+<h3 class="h3x">Clear space and sizes</h3>
+<div class="cs"><div class="box">{{LOCKUP_H}}<span style="left:6px;top:4px">half the cap height</span></div></div>
+<p class="cap">Keep half the cap height of “AGS” free on every side. Smallest sizes: horizontal lockup 120 px wide on screen (30 mm in print), avatar 32 px.</p>
+<h3 class="h3x">Misuse</h3>
+<div class="misuse">
+<div class="mis"><div class="demo" style="background:#FFF3E7;color:#C4BBFE;font-size:42px">AGS</div><p>Purple or Chartreuse letters on Cream or Oat: they vanish (1.6 : 1 and 1.2 : 1).</p></div>
+<div class="mis"><div class="demo" style="background:#F1EAE0;color:#340404;font-size:42px;gap:10px;display:flex;justify-content:center;align-items:center"><i style="width:9px;height:44px;background:#D7DC38;border:2.5px solid #340404;border-radius:6px;transform:rotate(90deg)"></i>AGS</div><p>The bar before the name, or lying down. It’s a cursor: it comes after, upright.</p></div>
+<div class="mis"><div class="demo" style="background:#F1EAE0;color:#340404;font-size:42px"><span style="transform:scaleX(1.6);display:inline-block">AGS</span></div><p>Stretched, squashed or set in another font.</p></div>
+<div class="mis"><div class="demo" style="background:linear-gradient(135deg,#7b3fe4,#e45fbf);color:#fff;font-size:40px">AGS ✨</div><p>Purple gradients, sparkles, moons or stars added.</p></div>
+<div class="mis"><div class="demo" style="background:#F1EAE0;color:#340404;font-size:18px;font-weight:600">Learn with AGS | today</div><p>The bar as punctuation in running text. It belongs to the name and to notation only.</p></div>
+<div class="mis"><div class="demo" style="background:radial-gradient(circle at 30% 40%,#c9a37a,#4a3a33);color:#340404;font-size:42px">AGS</div><p>Oxblood letters straight on a busy photo. Use the avatar, or a Cream panel behind the logo.</p></div>
+</div>
+</div></section>
+
+<section id="colours"><div class="wrap"><span class="stag">Visuals · colour</span><h2>Colours</h2>
+<p class="intro">Every colour but two is sampled pixel-exact from your main reference: the oat ground, the cream tiles, the oxblood that writes and draws everything, the chartreuse, the purple, the deep purple of its props, the sky of its photo, and the red of its bows. The two exceptions joined on 30 December, at your request: Butter and Light chartreuse. Small text is always Oxblood; the light colours never carry small text.</p>
+<h3 class="h3x">Core</h3><div class="swg">{{CORE}}</div>
+<h3 class="h3x">Extended</h3><div class="swg">{{EXT}}</div>
+<h3 class="h3x">Accents, added 30 December</h3><div class="swg">{{ACC}}</div>
+<h3 class="h3x">How much of each</h3>
+<div class="prop"><b style="flex:34;background:#F1EAE0">Oat, Cream 34%</b><b style="flex:18;background:#C4BBFE">Purple 18%</b><b style="flex:14;background:#D7DC38">Chartreuse 14%</b><b style="flex:16;background:#340404;color:#FFF3E7">Oxblood 16%</b><b style="flex:8;background:#FBE38E">Butter 8%</b><b style="flex:4;background:#EDEFA5"></b><b style="flex:4;background:linear-gradient(90deg,#9FBBDA 50%,#8F69AF 50%)"></b><b style="flex:2;background:#F14141"></b></div>
+<p class="cap">Purple and Chartreuse share the lead, as in your reference. Sky and Deep purple stay small, about 4%. Red stays around 2%: a strike, a circle, one note. If a post is mostly red, it’s shouting. Butter, about 8%, warms a tile, a sticker or a tag; Light chartreuse, about 4%, softens a tile next to full Chartreuse.</p>
+<h3 class="h3x">One colour per grammatical role</h3>
+<p class="intro">Every diagram, chip and character uses these, so the posts quietly teach the system.</p>
+<div class="roles"><div class="role" style="background:#D7DC38"><strong>Verb</strong>Planets: what happens. Chartreuse.</div><div class="role" style="background:#C4BBFE"><strong>Modifier</strong>Signs: how it happens. Purple.</div><div class="role" style="background:#9FBBDA"><strong>Context</strong>Houses: where in life. Sky.</div><div class="role" style="background:#340404;color:#FFF3E7"><strong>Connector</strong>Aspects: how two verbs relate. Oxblood.</div><div class="role" style="background:#FFF3E7;box-shadow:inset 0 0 0 3px #340404"><strong>Frame</strong>Angles: an oxblood outline, no fill.</div></div>
+<p class="cap">Butter and Light chartreuse carry no grammar. Use them for tiles, stickers, tags and name plates, never for a verb, a modifier or a context.</p>
+<h3 class="h3x">Light and dark</h3>
+<div class="modes"><div class="mode l"><p class="t">Light: oat and oxblood.</p><p style="margin-top:8px">Ground Oat, tiles Cream, text Oxblood, captions Oxblood at 75%, accents Chartreuse and Purple, bracketed words Deep purple (large only).</p></div><div class="mode d" style="background:#340404"><p class="t">Dark: oxblood and cream.</p><p style="margin-top:8px">Ground Oxblood, tiles a touch lighter, text Cream, accents Chartreuse and Purple, bracketed words Purple, corrections Red.</p></div></div>
+<h3 class="h3x">Approved pairs, measured</h3>
+<p class="intro">Contrast ratios calculated with the WCAG formula, not estimated. AA needs 4.5 : 1 for text, 3 : 1 for large text and graphics.</p>
+<div class="tw"><table><thead><tr><th>Sample</th><th>Pair</th><th>Ratio</th><th>Use</th></tr></thead><tbody>{{PAIRS}}</tbody></table></div>
+<h3 class="h3x">Banned pairs</h3>
+<div class="tw"><table><thead><tr><th>Sample</th><th>Pair</th><th>Ratio</th><th>Use</th></tr></thead><tbody>{{BANNED}}</tbody></table></div>
+</div></section>
+
+<section id="type"><div class="wrap"><span class="stag l">Visuals · type</span><h2>Fonts</h2>
+<div class="specs">
+<div class="spec"><p class="s0">AGS</p><p class="alpha">The logo cut · Bricolage Grotesque ExtraBold, optical size 12: see the notches in the G and S</p></div>
+<div class="spec"><p class="s1">Venus isn’t love.</p><p class="alpha">Headlines · Bricolage Grotesque ExtraBold · Aa Bb Cc 0123456789</p></div>
+<div class="spec"><p class="s5">Your Sun sign was never the whole sentence.</p><p class="alpha">Editorial lines · Source Serif 4 Italic, display optical size: statements, quotes, the newsletter’s name</p></div>
+<div class="spec"><p class="s2">The verb is evaluates. The modifier is how.</p><p class="alpha">Text · Bricolage Grotesque Regular and Medium</p></div>
+<div class="spec"><p class="s3">♀︎ ♉︎ 7 · No. 014 · B1</p><p class="alpha">Notation · JetBrains Mono NL: tags, folios, levels, glyph codes</p></div>
+<div class="spec"><p class="s4">A keyword, not a sentence.</p><p class="alpha">Optional hand · Caveat Bold, until your own handwriting replaces it</p></div>
+</div>
+<div class="prose wide">{{TYPEMD}}</div>
+</div></section>
+
+<section id="images"><div class="wrap"><span class="stag s">Visuals · images</span><h2>Photos, found images and AI prompts</h2><div class="prose">{{IMAGES}}</div></div></section>
+
+<section id="signs"><div class="wrap"><span class="stag s">Visuals · signs</span><h2>The signs, in Maison Tarot’s designs</h2>
+<p class="intro">The twelve signs, drawn with Maison Tarot’s own design machine from AGS’s sign shapes, in all twelve of its designs (MT marks Maison Tarot’s own four). AGS and Maison Tarot share them since 1 January 2027: when you post one, credit it “Signs by Maison Tarot”.</p>
+<p class="intro"><b>Transparent PNGs:</b> leave the ground on Transparent, then tap a sign, or use the ZIP buttons under the grid. Every file is 2000 × 2000 px.</p>
+{{SIGNS}}
+</div></section>
+
+<section id="myths"><div class="wrap"><span class="stag l">Visuals · signs</span><h2>The sign illustrations</h2>
+<p class="intro">The pictures of the signs: the golden ram for Aries, the bull, the twins, the crab, the lion, the maiden, the scales, the scorpion, the centaur archer for Sagittarius, the sea-goat, the water bearer and the two fish. Then the planets and points, told through their gods: Helios, Selene, Hermes, Aphrodite, Ares, Zeus, Saturn, Caelus, Poseidon, Hades, Chiron, Lilith and Atlas. From the myth series, drawn with Maison Tarot’s design machine in eight of its designs.</p>
+<p class="intro"><b>Transparent PNGs:</b> leave the ground on Transparent, then tap a picture, or use the ZIP buttons under the grid. Every file is 2000 × 2000 px.</p>
+{{MYTHS}}
+{{MYTH_EXTRAS}}
+</div></section>
+
+<section id="symbols8"><div class="wrap"><span class="stag s">Visuals · signs</span><h2>The symbols in eight designs</h2>
+<p class="intro">The twelve signs, the ten planets, Chiron and Black Moon Lilith, and eleven aspects: 35 symbols in eight designs, 280 pictures, drawn with Maison Tarot’s design machine. They have a page of their own, shown here, with the same transparent downloads.</p>
+{{SYMBOLS2}}
+</div></section>
+
+<section id="library"><div class="wrap"><span class="stag">Visuals · illustration</span><h2>The illustration library</h2>
+<p class="intro">The pictures, drawn with thin oxblood lines, where every idea comes from the AGS definitions library. The signs have their own section above.</p>
+<p class="intro">{{LIB_COUNT}} Pick a set, pick a colourway. Each card downloads the SVG in the colourway shown. The old illustrated signs left on 1 January: the Signs section replaces them.</p>
+<a class="zip" href="files/ags-brand-assets.zip" download>Download everything (ZIP)</a>
+<p class="dlnote nodl">Single downloads work when the kit is open in Claude. The ZIP holds every picture in all four colourways, the signs as plain shapes, every icon and the logo files.</p>
+<div class="libbar">
+<div class="chipset" role="group" aria-label="Show a set">{{LIB_SETS}}</div>
+<div class="chipset cw" role="group" aria-label="Colourway"><button type="button" data-cw="auto" aria-pressed="true">Role colours</button><button type="button" data-cw="chartreuse" aria-pressed="false"><b style="background:#D7DC38"></b>Chartreuse</button><button type="button" data-cw="purple" aria-pressed="false"><b style="background:#C4BBFE"></b>Purple</button><button type="button" data-cw="sky" aria-pressed="false"><b style="background:#9FBBDA"></b>Sky</button><button type="button" data-cw="mono" aria-pressed="false"><b style="background:#FFF3E7"></b>Mono</button></div>
+</div>
+<div class="lgrid" id="lgrid">{{LIB_CARDS}}</div>
+<h3 class="h3x">Stickers</h3><div class="stks">{{STICKERS}}</div>
+<h3 class="h3x">Patterns</h3><div class="pats">{{PATTERNS}}</div>
+<h3 class="h3x">The diagram language</h3>
+<div class="diag">
+<div class="dg"><h4>A chart</h4>{{WHEEL}}<p class="cap" style="color:rgba(52,4,4,.75)">Twelve contexts, the frame in heavy oxblood, verbs as chartreuse dots, the connector as an oxblood line, named in words.</p></div>
+<div class="dg"><h4>A placement is a sentence</h4><div class="dstrip"><span class="dchip v">[{{GL_VENUS}} Venus]</span><span class="dchip m">[{{GL_TAURUS}} in Taurus]</span><span class="dchip c">[in the 7th]</span></div><p class="dsent"><span class="dbar"></span>values steadily, in one-to-one partnership.</p>
+<h4 style="margin-top:26px">Two factors, one connector</h4><div class="conn"><span class="dchip v">{{GL_VENUS}} what you value</span><span class="band"><span>{{GL_SQUARE}} argues with</span></span><span class="dchip v">{{GL_MARS}} how you act on it</span></div><p class="dsent">Venus square Mars: constructive friction between what you value and how you act on it.</p>
+<h4 style="margin-top:22px">A practice exercise</h4><p class="cap" style="color:rgba(52,4,4,.75)">Five ticked steps and a sticker: see the Homework template below.</p></div>
+</div>
+<div class="prose">{{ILLUS}}</div>
+</div></section>
+
+<section id="icons"><div class="wrap"><span class="stag l">Visuals · icons</span><h2>Icons</h2>
+<p class="intro">Simple and classic: a 24-unit grid, a 2-unit stroke, round ends. They take the colour of the text around them. Click one to download it as an SVG; the ZIP above holds them all.</p><p class="dlmsg" id="dlmsg" aria-live="polite"></p>
+<h3 class="h3x">Basic icons</h3><div class="igrid">{{ICONS_BASIC}}</div>
+<h3 class="h3x">The twelve houses</h3><div class="igrid">{{ICONS_HOUSES}}</div>
+<h3 class="h3x">Wellbeing and people</h3><p class="intro">Added 30 December: rest, meditation, smiles, friends, family and small daily rituals, in the same simple line as the others.</p><div class="igrid">{{ICONS_WELL}}</div>
+<h3 class="h3x">Every astrology symbol</h3>
+<p class="intro">{{SYM_COUNT}} Plain lines for text and diagrams, or on a round tile in the symbol’s role colour for posts and highlights.</p>
+<div class="chipset" role="group" aria-label="Symbol style" style="margin-top:12px"><button type="button" data-symstyle="line" aria-pressed="true">Lines</button><button type="button" data-symstyle="tile" aria-pressed="false">On tiles</button></div>
+<div id="symbols" class="symwrap sym-line">{{SYMBOLS}}</div>
+</div></section>
+
+<section id="layout"><div class="wrap"><span class="stag l">Visuals · layout</span><h2>Grid, furniture, motion</h2><div class="prose">{{LAYOUT}}<h3>Motion and sound</h3>{{MOTION}}</div></div></section>
+
+<section id="templates"><div class="wrap"><span class="stag">Templates</span><h2>Templates, filled with real copy</h2>
+<p class="intro">Every template is drawn at its true proportions and scales to any size. Dashed boxes are photo spaces, for your own photos.</p>
+<div class="tgrid">
+<figure>{{T_REDPEN}}<figcaption>Feed post 4:5 · Red Pen</figcaption></figure>
+<figure>{{T_PARSE}}<figcaption>Square post · Parse This</figcaption></figure>
+<figure>{{T_STORY}}<figcaption>Story or reel cover 9:16, safe zones shown</figcaption></figure>
+<figure>{{T_QUOTE}}<figcaption>Quote card</figcaption></figure>
+<figure>{{T_STATEMENT}}<figcaption>Statement post 4:5 · Correction</figcaption></figure>
+<figure>{{T_CAR_COVER}}<figcaption>Carousel · cover</figcaption></figure>
+<figure>{{T_CAR_INNER}}<figcaption>Carousel · inner slide</figcaption></figure>
+<figure>{{T_CAR_CLOSE}}<figcaption>Carousel · closing slide</figcaption></figure>
+<figure>{{T_PRACTICE}}<figcaption>Practice-exercise card · Homework</figcaption></figure>
+</div>
+<div class="tgrid w">
+<figure>{{T_THUMB}}<figcaption>YouTube thumbnail 16:9</figcaption></figure>
+<figure>{{T_TITLE}}<figcaption>Title card 16:9</figcaption></figure>
+<figure>{{T_LOWER}}<figcaption>Lower third</figcaption></figure>
+<figure>{{T_NEWSLETTER}}<figcaption>Newsletter header · The Proof</figcaption></figure>
+</div>
+<h3 class="h3x">Three covers: the cover system</h3>
+<p class="intro">A huge masthead, the issue line, one big correction, three cover lines, one character, one sticker.</p>
+<div class="tgrid">
+<figure>{{T_COVER1}}<figcaption>No. 001</figcaption></figure>
+<figure>{{T_COVER2}}<figcaption>No. 002</figcaption></figure>
+<figure>{{T_COVER3}}<figcaption>No. 003</figcaption></figure>
+</div>
+</div></section>
+
+<section id="profiles"><div class="wrap"><span class="stag s">Profile kit</span><h2>Every platform’s profile</h2>
+<p class="intro">Sizes checked in December 2026 against each platform’s help pages, or flagged where only third parties publish them.</p>
+<div class="prof">
+<div><div class="banner"><span class="lab">YouTube banner 2560 × 1440 · dashed: safe area 1546 × 423</span><div class="safe-area"><span class="bt">AGS<i></i></span><span class="bs">Astrology, parsed.<br>New lessons every week.</span></div><div class="bpk">{{PK_SMALL}}</div></div><p class="cap">YouTube banner. TVs show the whole image; phones show only the dashed area.</p></div>
+<div><div class="xhead"><div class="xt"><del>Venus = love.</del><br>Venus evaluates.</div><div class="xav">{{AV_INK}}</div></div><p class="cap">X header 1500 × 500 (LinkedIn 1584 × 396 works the same way). The avatar covers the lower left, so text sits right.</p></div>
+</div>
+<h3 class="h3x">Instagram highlight covers</h3>
+<div class="hls">{{HIGHLIGHTS}}</div>
+<h3 class="h3x">Sizes</h3>
+{{PROFILES}}
+</div></section>
+
+<section id="prompt"><div class="wrap"><span class="stag">Brand prompt</span><h2>The brand, in one prompt</h2>
+<p class="intro">Paste this into any future thread (the social media strategy comes next) to get on-brand work without explaining again. {{PROMPT_WORDS}} words.</p>
+<div class="promptbox"><button type="button" class="copy" id="copy-prompt">Copy the prompt</button><span class="copied" id="copied-prompt" aria-live="polite"></span><pre id="prompt-text">{{PROMPT}}</pre></div>
+</div></section>
+
+<section id="files"><div class="wrap"><span class="stag l">Files</span><h2>The kit as files</h2>
+<p class="intro">Everything reusable, also saved in the AGS repository under docs/brand.</p>
+<div class="files">
+<div class="file"><a href="files/tokens.json">tokens.json</a><p>Colours, themes, contrast ratios, fonts, type scale, spacing, line weights.</p></div>
+<div class="file"><a href="files/glyphs-sprite.svg">glyphs-sprite.svg</a><p>Every astrology symbol as an SVG symbol, ready for code.</p></div>
+<div class="file"><a href="files/marks/ags-lockup-horizontal.svg">Logo files</a><p>Horizontal, compact, stacked (light and dark), the lowercase option, avatars (Purple, Chartreuse, Oxblood, Oat), the bar.</p></div>
+<div class="file"><a href="files/brand-prompt.txt">brand-prompt.txt</a><p>The prompt above, as plain text.</p></div>
+<div class="file"><a href="files/copy-bank.md">copy-bank.md</a><p>The full copy bank, as Markdown.</p></div>
+<div class="file"><a href="files/ags-brand-assets.zip" download>ags-brand-assets.zip</a><p>Everything in one file: 90 illustrations in four colourways, stickers, patterns, every icon and symbol, and the logo files.</p></div>
+<div class="file"><a href="#symbols8">Symbols</a><p>Signs, planets, points and aspects in eight designs: 280 transparent PNGs.</p></div>
+<div class="file"><a href="#myths">Sign illustrations</a><p>The ram, the bull, the centaur archer and the rest, with the planets’ gods: transparent PNGs in eight designs.</p></div>
+<div class="file"><a href="#signs">Signs</a><p>The twelve signs in Maison Tarot’s twelve designs: transparent PNGs in any ink, one at a time or as a ZIP.</p></div>
+<div class="file"><a href="#library">Illustrations</a><p>Browse the library, switch colourways and download any single card.</p></div>
+<div class="file"><a href="#icons">Icons</a><p>Basic icons, house icons and every astrology symbol, plain or on tiles.</p></div>
+</div></div></section>
+
+<section id="appendix"><div class="wrap"><span class="stag s">Appendix</span><h2>The two territories I parked</h2>
+<p class="intro">Kept for the record. Their full descriptions are in the reading notes.</p>
+<div class="alts">
+<figure><div class="art r45 alt-b"><p class="ab"><s>Venus = love.</s><br>Venus <em>evaluates.</em></p></div><figcaption class="cap">B · Red Pen: the first build, a marked-up page in navy on cream. You rejected its colours; its corrections live on as a format.</figcaption></figure>
+<figure><div class="art r45 alt-c"><p class="ac"><b>♀︎ □︎ ♂︎</b> | what you value argues with how you act on it.</p></div><figcaption class="cap">C · Live Translation: a dark text editor, a lime cursor, notation on the left.</figcaption></figure>
+</div></div></section>
+
+<section id="questions"><div class="wrap"><span class="stag">Before the strategy</span><h2>Assumptions and open questions</h2><div class="prose">{{QUESTIONS}}</div></div></section>
+
+<button type="button" class="sendfab" id="send-fab" aria-haspopup="dialog">Send to Claude <span class="cnt" id="send-count" aria-label="notes">0</span></button>
+<dialog class="sheet" id="send-sheet" aria-labelledby="sh-title"><div class="sh-in">
+<div class="sh-top"><div><h2 id="sh-title">Send your notes to Claude</h2><p class="sh-sum" id="sh-sum"></p></div><button type="button" class="sh-x" id="sh-close" aria-label="Close">×</button></div>
+<textarea class="sh-pre" id="sh-pre" readonly aria-label="All your notes, as they will be sent"></textarea>
+<div class="sh-act"><button type="button" class="sh-btn pri" id="sh-send" hidden>Send to Claude</button><button type="button" class="sh-btn" id="sh-copy">Copy all notes</button></div>
+<p class="sh-msg" id="sh-msg" aria-live="polite"></p>
+<p class="sh-fine" id="sh-fine"></p>
+</div></dialog>
+<footer><div class="wrap"><p>AGS | Astrology Grammar System · brand kit No. 001 · 26 December 2026. Built from the AGS specification, glossary and definitions library, The Astro Study’s brand kit and your answers, and your reference pictures (style only; nothing copied). Fonts: Bricolage Grotesque, Source Serif 4, JetBrains Mono, Caveat (SIL Open Font License 1.1).</p></div></footer>
+
+<script type="application/json" id="libdata">{{LIBDATA}}</script>
+<script>
+{
+  const btn = document.getElementById('copy-prompt');
+  const out = document.getElementById('copied-prompt');
+  btn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(document.getElementById('prompt-text').textContent); out.textContent = 'Copied.'; }
+    catch (e) { out.textContent = 'Select the text and copy it by hand.'; }
+  });
+  const size = (sel, n) => document.querySelectorAll(sel).forEach(s => { s.setAttribute('width', n); s.setAttribute('height', n); });
+  size('.a160 svg', 160); size('.a96 svg', 96); size('.a40 svg', 40);
+  const DATA = JSON.parse(document.getElementById('libdata').textContent);
+  const colour = (t, cw) => { for (const [k, v] of Object.entries(DATA.cw[cw])) t = t.split('#' + k + '#').join(v); return t.includes('xmlns=') ? t : t.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"'); };
+  const svgFor = (set, name, cw) => DATA.lib[set] && DATA.lib[set][name] ? colour(DATA.lib[set][name], cw) : '';
+  const uri = svg => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  let curSet = 'all', curCw = 'auto';
+  const cards = [...document.querySelectorAll('.lcard')];
+  const cwOf = c => curCw === 'auto' ? c.dataset.def : curCw;
+  const applyLib = () => cards.forEach(c => {
+    c.hidden = !(curSet === 'all' || c.dataset.set === curSet);
+    const cw = cwOf(c), key = c.dataset.set + '/' + c.dataset.name + '/' + cw;
+    const img = c.querySelector('img');
+    if (!c.hidden && img.dataset.key !== key) { img.src = uri(svgFor(c.dataset.set, c.dataset.name, cw)); img.dataset.key = key; }
+    c.classList.toggle('mono', cw === 'mono');
+  });
+  const press = (btns, btn) => btns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+  const setBtns = [...document.querySelectorAll('[data-set]')].filter(b => b.tagName === 'BUTTON'), cwBtns = [...document.querySelectorAll('[data-cw]')], styleBtns = [...document.querySelectorAll('[data-symstyle]')];
+  setBtns.forEach(b => b.addEventListener('click', () => { curSet = b.dataset.set; press(setBtns, b); applyLib(); }));
+  cwBtns.forEach(b => b.addEventListener('click', () => { curCw = b.dataset.cw; press(cwBtns, b); applyLib(); }));
+  applyLib();
+  const symWrap = document.getElementById('symbols');
+  let symStyle = 'line';
+  styleBtns.forEach(b => b.addEventListener('click', () => { symStyle = b.dataset.symstyle; press(styleBtns, b); symWrap.classList.toggle('sym-tile', symStyle === 'tile'); symWrap.classList.toggle('sym-line', symStyle !== 'tile'); }));
+  // downloads: offered only where the platform provides them
+  let saver = null;
+  const msg = document.getElementById('dlmsg');
+  if (window.claude && typeof window.claude.use === 'function') {
+    window.claude.use('downloads').then(ns => { saver = ns; document.documentElement.classList.toggle('can-dl', !!ns); }).catch(() => {});
+  }
+  const save = async (filename, data, where) => {
+    if (!saver) return;
+    try { await saver.save({ filename, data }); if (where) where.textContent = 'Saved ' + filename + '.'; }
+    catch (e) { if (where) where.textContent = e && e.code === 'declined' ? 'Not saved.' : e && e.code === 'rate_limited' ? 'One moment, then try again.' : 'Download isn’t available here: use the ZIP.'; }
+  };
+  document.querySelectorAll('a[href^="files/"]').forEach(link => link.addEventListener('click', async ev => {
+    if (!saver) return;
+    ev.preventDefault();
+    const href = link.getAttribute('href');
+    try { const r = await fetch(href); if (!r.ok) throw new Error('fetch'); await saver.save({ filename: href.split('/').pop(), data: await r.blob() }); }
+    catch (e) { if (e && e.code && e.code !== 'declined' && e.code !== 'rate_limited') location.href = href; }
+  }));
+  cards.forEach(c => c.querySelector('.dl').addEventListener('click', () => { const cw = cwOf(c); save(`ags-${c.dataset.set}-${c.dataset.name}-${cw}.svg`, svgFor(c.dataset.set, c.dataset.name, cw)); }));
+  const symbolSvg = (b, tile) => {
+    const sym = document.getElementById(b.dataset.sym); if (!sym) return '';
+    const inner = sym.innerHTML, a = 'fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"';
+    if (!tile) return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48" ${a} stroke="#340404">${inner}</svg>`;
+    const ring = b.dataset.ring && b.dataset.ring !== '0' ? '<circle cx="24" cy="24" r="23" fill="none" stroke="#340404" stroke-width="2"/>' : '';
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96"><circle cx="24" cy="24" r="24" fill="${b.dataset.bg}"/>${ring}<g transform="translate(9 9) scale(1.25)" ${a} stroke="${b.dataset.fg}">${inner}</g></svg>`;
+  };
+  document.querySelectorAll('button.ic').forEach(b => b.addEventListener('click', () => save(b.dataset.file + '.svg', symbolSvg(b, false), msg)));
+  document.querySelectorAll('button.sym').forEach(b => b.addEventListener('click', () => save(b.dataset.file + (symStyle === 'tile' ? '-tile' : '') + '.svg', symbolSvg(b, symStyle === 'tile'), msg)));
+{{SIGNS_JS}}
+}
+</script>
+<script>
+{{KITNOTES_JS}}
+</script>
+<script type="module">
+// the symbols page, shown live inside the Symbols section (an artifact version holds at most 512 files)
+const syEl = document.getElementById('sy-embed');
+if (syEl && window.claude && typeof window.claude.use === 'function') {
+  try {
+    const embed = await window.claude.use('embed');
+    await embed?.render?.(syEl, { server: 'Artifacts', tool: 'render_artifact', input: { slug: 'https://claude.ai/artifact/MzdaLPef7KzH52aJfNT6My' } });
+  } catch (e) { /* the link inside the element stays */ }
+}
+</script>
+</body>
+</html>
