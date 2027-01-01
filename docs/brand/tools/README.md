@@ -33,7 +33,7 @@ Everything built goes to `docs/brand/.build/`, which git ignores. Set `AGS_BUILD
 | `page.html` | The kit page template. |
 | `page-symbols.html` | The symbols page template. |
 | `signs.js` | The picture panels: design, ink and ground chips, downloads and ZIPs. Every PNG version is made in the browser from one white-on-black master, by swapping the palette, so the files match Maison Tarot's own versions exactly. |
-| `notes.js` | The notes under every heading and the Send to Claude sheet. |
+| `notes.js` | The notes: "+ Note" under every heading, and "✎ Note anything", which lets you tap any part of the kit and write a note on it. Both save as you type (the viewer's account and the device) and go out together with the Send to Claude sheet. |
 | `tokens.py` | The palette, measured contrast and design tokens. |
 | `logo_family.py` | Draws the logo family into `../marks/family/`: 21 SVGs with the letters drawn as shapes (HarfBuzz shapes the text, fontTools draws it), and `family.json`, which the kit reads. `--live` also writes live-text copies to `.build/logo-live/` to compare. It needs `pip install fonttools uharfbuzz brotli` and Bricolage Grotesque, the variable font, saved as `tools/fonts/Bricolage.font` (Google Fonts, SIL Open Font License); git ignores that folder. The kit build itself doesn't need the font. |
 | `logo_png.js` | Renders every logo in `../marks/family/` to a 2000 × 2000 PNG in `png/`, transparent outside the circle. Run it after `logo_family.py`. |
@@ -42,7 +42,7 @@ Everything built goes to `docs/brand/.build/`, which git ignores. Set `AGS_BUILD
 | `publist.py` | Lists the kit's files for an upload, in batches. |
 | `glyph-tools/` | The scripts that drew the astrology glyphs in `../glyphs`. |
 | `illo-tools/` | The scripts that drew the illustrations in `../illos`. |
-| `tests/` | Browser checks: the page at four widths in light and dark mode (`check-http.js`, with the page's file URL as its argument), the notes (`notes-test.js`), the three picture panels and their downloads (`signs-test.js`, `myths-test.js`, `symbols-page-test.js`), and the centaur and silhouette downloads (`extras-test.js`). |
+| `tests/` | Browser checks: the page at four widths in light and dark mode (`check-http.js`, with the page's file URL as its argument), the notes (`notes-test.js` for the heading notes, `el-notes-test.js` for notes on any part of the kit), the logo family and its downloads (`logo-test.js`), the three picture panels and their downloads (`signs-test.js`, `myths-test.js`, `symbols-page-test.js`), and the centaur and silhouette downloads (`extras-test.js`). |
 
 The icon, pattern and sticker scripts are in `../library/src-icons/_tools/`. The script that renders the signs in Maison Tarot's designs is `../assets/signs/render-signs.mjs`.
 
