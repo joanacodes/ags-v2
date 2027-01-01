@@ -3,8 +3,9 @@
 Four logos, each used alone: the seal, the footnote, the name and the brackets.
 Versions, on three grounds: on lilac and reversed (lilac on oxblood), each with a green or a beige accent.
 The accent is the seal's thin circle, a highlight behind Grammar and the brackets' dot.
-On beige (added the same day), all four colours: oxblood letters, one colour leads and fills (the seal's
-centre, the highlights behind Astrology and System, the brackets' centre) and the other is the accent.
+On beige (added the same day, picked in chat), all four colours: oxblood letters, the accent in green or lilac
+(the thin circle, the highlight behind Grammar, the dot) and a small touch of the other (the seal's two stars,
+a shadow under the highlight, the centre of the brackets' ring).
 The footnote stays two-colour, so it has three versions, one per ground.
 
 Writes the final files to ../marks/family/: every SVG with its letters drawn as shapes, so it shows
@@ -93,34 +94,34 @@ def svg(inner, bg, label):
             f'<title>{label}</title><circle cx="200" cy="200" r="200" fill="{bg}"/>{inner}</svg>\n')
 
 # ---------- the four logos ----------
-def seal(ink, bg, acc, live, pid, lead=None):
-    disc = f'<circle cx="200" cy="200" r="114" fill="{lead}"/>' if lead else ''   # on beige: the leading colour fills the centre
+def seal(ink, bg, acc, live, pid, touch=None):
+    sc = touch or ink   # on beige the two stars take the touch colour
     t = text_on_circle('ASTROLOGY · GRAMMAR', 200, 200, 136, 90, True, 29, 700, 29, .12, ink, live, pid + 'T')
     b = text_on_circle('SYSTEM', 200, 200, 157, -90, False, 29, 700, 29, .12, ink, live, pid + 'B')
-    return (f'{disc}<circle cx="200" cy="200" r="121" fill="none" stroke="{acc}" stroke-width="3"/>{t}{b}'
-            + star(54, 200, 13, ink) + star(346, 200, 13, ink) + text_run('AGS', 200, 236, 102, 800, 12, -.03, 'middle', ink, live))
+    return (f'<circle cx="200" cy="200" r="121" fill="none" stroke="{acc}" stroke-width="3"/>{t}{b}'
+            + star(54, 200, 13, sc) + star(346, 200, 13, sc) + text_run('AGS', 200, 236, 102, 800, 12, -.03, 'middle', ink, live))
 
 def footnote(ink, live):
     fs = 112; wA = 1.991 * fs; x0 = 200 - (wA + 40) / 2
     lines = ''.join(text_run(w, 141, y, 30, 800, 24, -.02, 'start', ink, live) for w, y in (('Astrology', 258), ('Grammar', 290), ('System', 322)))
     return text_run('AGS', round(x0, 1), 206, fs, 800, 12, -.03, 'start', ink, live) + star(x0 + wA + 24, 116, 24, ink) + star(127, 248, 10, ink) + lines
 
-def name(ink, acc, live, lead=None):
+def name(ink, acc, live, touch=None):
     band = f'<rect x="40" y="181" width="320" height="58" rx="10" fill="{acc}"/>'
-    if lead:   # on beige: Astrology and System get the leading colour, Grammar the accent, like highlighter strokes
-        band = f'<rect x="36" y="109" width="328" height="58" rx="10" fill="{lead}"/>' + band + f'<rect x="70" y="253" width="260" height="58" rx="10" fill="{lead}"/>'
+    if touch:   # on beige: a second highlight in the touch colour sits just under and to the right of the first
+        band = f'<rect x="48" y="188" width="320" height="58" rx="10" fill="{touch}"/>' + band
     return band + ''.join(text_run(w, 200, y, 68, 800, 24, -.02, 'middle', c, live) for w, y, c in (('Astrology', 152.5, ink), ('Grammar', 224.5, INK), ('System', 296.5, ink)))
 
-def brackets(ink, bg, acc, lead=None):
+def brackets(ink, bg, acc, touch=None):
     t, b, l, r = 105, 295, 82, 318
-    hole = f'<circle cx="200" cy="200" r="41" fill="{lead}"/>' if lead else ''   # on beige: the leading colour fills the ring
+    hole = f'<circle cx="200" cy="200" r="41" fill="{touch}"/>' if touch else ''   # on beige: the touch colour fills the ring
     rim = f' stroke="{INK}" stroke-width="4"' if bg != INK else ''   # on light grounds the dot gets an oxblood rim
     return (f'<path d="M126 {t}H{l}V{b}H126" fill="none" stroke="{ink}" stroke-width="30"/><path d="M274 {t}H{r}V{b}H274" fill="none" stroke="{ink}" stroke-width="30"/>'
             f'{hole}<circle cx="200" cy="200" r="50" fill="none" stroke="{ink}" stroke-width="20"/><circle cx="200" cy="200" r="19" fill="{acc}"{rim}/>')
 
-# (id, title, letters, ground, accent, leading colour on beige)
+# (id, title, letters, ground, accent, touch colour on beige)
 VERSIONS = [('lilac-green', 'On lilac, green', INK, LIL, CH, None), ('lilac-beige', 'On lilac, beige', INK, LIL, BEIGE, None),
-            ('beige-lilac', 'On beige, lilac and green', INK, BEIGE, CH, LIL), ('beige-green', 'On beige, green and lilac', INK, BEIGE, LIL, CH),
+            ('beige-green', 'On beige, green and lilac', INK, BEIGE, CH, LIL), ('beige-lilac', 'On beige, lilac and green', INK, BEIGE, LIL, CH),
             ('reversed-green', 'Reversed, green', LIL, INK, CH, None), ('reversed-beige', 'Reversed, beige', LIL, INK, BEIGE, None)]
 GROUND = {LIL: 'lilac', BEIGE: 'beige', INK: 'reversed'}
 LOGOS = [('seal', 'The seal', 'Profile pictures everywhere: the full name is always in it.'),
@@ -130,14 +131,14 @@ LOGOS = [('seal', 'The seal', 'Profile pictures everywhere: the full name is alw
 
 def family(live=False):
     files, grid = {}, []
-    for vid, vtitle, ink, bg, acc, lead in VERSIONS:
+    for vid, vtitle, ink, bg, acc, touch in VERSIONS:
         row = []
         for lid, ltitle, _ in LOGOS:
             fvid = GROUND[bg] if lid == 'footnote' else vid   # the footnote has no accent
             fname = f'ags-logo-{lid}-{fvid}.svg'
             if fname not in files:
-                inner = {'seal': lambda: seal(ink, bg, acc, live, f'{lid}{fvid}'.replace('-', ''), lead), 'footnote': lambda: footnote(ink, live),
-                         'name': lambda: name(ink, acc, live, lead), 'brackets': lambda: brackets(ink, bg, acc, lead)}[lid]()
+                inner = {'seal': lambda: seal(ink, bg, acc, live, f'{lid}{fvid}'.replace('-', ''), touch), 'footnote': lambda: footnote(ink, live),
+                         'name': lambda: name(ink, acc, live, touch), 'brackets': lambda: brackets(ink, bg, acc, touch)}[lid]()
                 files[fname] = svg(inner, bg, f'AGS, {ltitle.lower()}, {vtitle.lower()}' if lid != 'footnote' else f'AGS, the footnote, {"reversed" if bg == INK else "on " + GROUND[bg]}')
             row.append(fname)
         grid.append(dict(id=vid, title=vtitle, ground=GROUND[bg], files=row))
